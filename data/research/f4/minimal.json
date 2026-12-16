@@ -1,0 +1,468 @@
+{
+  "finding": "F4",
+  "analysis": "minimal_T1.2",
+  "run_at": "2026-11-24T18:23:18+08:00",
+  "script": "正式研究/code/f4/network.py",
+  "script_sha256": "2bd30fd4be23cd9997500d6c4105f1832e6964f2b87ea3e4d04898c4a634b115",
+  "replication_command": "PYTHONUTF8=1 ./.venv/Scripts/python.exe 正式研究/code/f4/network.py",
+  "plan_ref": "config/analysis_plan.yaml#findings.F4（plan_version v1）",
+  "status": "descriptive",
+  "can_enter_text": "partial（只可进『可辨供受结构描述』与案例；HHI/effective 数值不得作趋势结论）",
+  "status_reason": "DG-F4-1：证据完整边远 <100，且每个快照边数 <20；按 plan 只做描述性，不执行 5000 次置换、不报显著性。",
+  "graph": {
+    "nodes": 6,
+    "edges_multidigraph": 7,
+    "n_providers": 3,
+    "n_receivers": 3,
+    "provider_list": [
+      "传播大脑科技（浙江）股份有限公司",
+      "百度",
+      "百度公司"
+    ],
+    "receiver_list": [
+      "广州日报报业集团",
+      "江西日报社、西藏日报社、宁波日报报业集团、盐阜大众报报业集团、阜阳市融媒体中心",
+      "潮新闻（浙江日报报业集团）"
+    ]
+  },
+  "edge_build": {
+    "candidate_pairs_with_both_sides": 13,
+    "main_edges_receiver_identifiable": 7,
+    "edges_in_window": 3,
+    "own_path_edges_same_group": 2,
+    "independent_edges_in_window": 1,
+    "unknown_direction_pairs": 35,
+    "receiver_unidentifiable_pairs": 6,
+    "before_window_edges": [
+      "P35-372929-E2",
+      "P35-493195-E2",
+      "P35-525501-E2",
+      "P35-466529-E2"
+    ]
+  },
+  "functions": {
+    "edge_function_primary_counts": {
+      "F_EDIT": 5,
+      "F_ASSET": 0,
+      "F_OPS": 2,
+      "F_CONTENT": 0,
+      "F_TRAINING": 0,
+      "F_UNKNOWN": 0
+    },
+    "note": "功能由引句+notes+event_type 关键词按 plan priority 顺序唯一归属；无法判定的记 F_UNKNOWN 并单列"
+  },
+  "snapshots": [
+    {
+      "quarter": "2024Q1",
+      "n_edges_stock": 0,
+      "n_providers": 0,
+      "provider_shares": {},
+      "C_max_share": null,
+      "HHI": null,
+      "effective_suppliers": null,
+      "k_i_independent": 0,
+      "k_self_path": 0,
+      "n_edges_gte20": false,
+      "inference_allowed": false
+    },
+    {
+      "quarter": "2024Q2",
+      "n_edges_stock": 0,
+      "n_providers": 0,
+      "provider_shares": {},
+      "C_max_share": null,
+      "HHI": null,
+      "effective_suppliers": null,
+      "k_i_independent": 0,
+      "k_self_path": 0,
+      "n_edges_gte20": false,
+      "inference_allowed": false
+    },
+    {
+      "quarter": "2024Q3",
+      "n_edges_stock": 0,
+      "n_providers": 0,
+      "provider_shares": {},
+      "C_max_share": null,
+      "HHI": null,
+      "effective_suppliers": null,
+      "k_i_independent": 0,
+      "k_self_path": 0,
+      "n_edges_gte20": false,
+      "inference_allowed": false
+    },
+    {
+      "quarter": "2024Q4",
+      "n_edges_stock": 0,
+      "n_providers": 0,
+      "provider_shares": {},
+      "C_max_share": null,
+      "HHI": null,
+      "effective_suppliers": null,
+      "k_i_independent": 0,
+      "k_self_path": 0,
+      "n_edges_gte20": false,
+      "inference_allowed": false
+    },
+    {
+      "quarter": "2025Q1",
+      "n_edges_stock": 3,
+      "n_providers": 1,
+      "provider_shares": {
+        "传播大脑科技（浙江）股份有限公司": 1.0
+      },
+      "C_max_share": 1.0,
+      "HHI": 1.0,
+      "effective_suppliers": 1.0,
+      "k_i_independent": 1,
+      "k_self_path": 1,
+      "n_edges_gte20": false,
+      "inference_allowed": false
+    },
+    {
+      "quarter": "2025Q2",
+      "n_edges_stock": 3,
+      "n_providers": 1,
+      "provider_shares": {
+        "传播大脑科技（浙江）股份有限公司": 1.0
+      },
+      "C_max_share": 1.0,
+      "HHI": 1.0,
+      "effective_suppliers": 1.0,
+      "k_i_independent": 1,
+      "k_self_path": 1,
+      "n_edges_gte20": false,
+      "inference_allowed": false
+    },
+    {
+      "quarter": "2025Q3",
+      "n_edges_stock": 3,
+      "n_providers": 1,
+      "provider_shares": {
+        "传播大脑科技（浙江）股份有限公司": 1.0
+      },
+      "C_max_share": 1.0,
+      "HHI": 1.0,
+      "effective_suppliers": 1.0,
+      "k_i_independent": 1,
+      "k_self_path": 1,
+      "n_edges_gte20": false,
+      "inference_allowed": false
+    },
+    {
+      "quarter": "2025Q4",
+      "n_edges_stock": 3,
+      "n_providers": 1,
+      "provider_shares": {
+        "传播大脑科技（浙江）股份有限公司": 1.0
+      },
+      "C_max_share": 1.0,
+      "HHI": 1.0,
+      "effective_suppliers": 1.0,
+      "k_i_independent": 1,
+      "k_self_path": 1,
+      "n_edges_gte20": false,
+      "inference_allowed": false
+    },
+    {
+      "quarter": "2026Q1",
+      "n_edges_stock": 3,
+      "n_providers": 1,
+      "provider_shares": {
+        "传播大脑科技（浙江）股份有限公司": 1.0
+      },
+      "C_max_share": 1.0,
+      "HHI": 1.0,
+      "effective_suppliers": 1.0,
+      "k_i_independent": 1,
+      "k_self_path": 1,
+      "n_edges_gte20": false,
+      "inference_allowed": false
+    },
+    {
+      "quarter": "2026Q2",
+      "n_edges_stock": 3,
+      "n_providers": 1,
+      "provider_shares": {
+        "传播大脑科技（浙江）股份有限公司": 1.0
+      },
+      "C_max_share": 1.0,
+      "HHI": 1.0,
+      "effective_suppliers": 1.0,
+      "k_i_independent": 1,
+      "k_self_path": 1,
+      "n_edges_gte20": false,
+      "inference_allowed": false
+    },
+    {
+      "quarter": "2026Q3",
+      "n_edges_stock": 3,
+      "n_providers": 1,
+      "provider_shares": {
+        "传播大脑科技（浙江）股份有限公司": 1.0
+      },
+      "C_max_share": 1.0,
+      "HHI": 1.0,
+      "effective_suppliers": 1.0,
+      "k_i_independent": 1,
+      "k_self_path": 1,
+      "n_edges_gte20": false,
+      "inference_allowed": false
+    }
+  ],
+  "snapshots_note": "11 个完整季（2024Q1—2026Q3）；n_edges_stock 为当期运行边存量；每季边数均 <20，故 HHI/effective 只列数值不作解释",
+  "estimates": {
+    "HHI_2026Q3": 1.0,
+    "effective_suppliers_2026Q3": 1.0,
+    "C_trend": null,
+    "C_trend_reason": "DG-F4-1b：无快照达推断门槛，按要求不报趋势斜率（C-F4-1 不成立）",
+    "permutation_test": null,
+    "permutation_reason": "plan inference 要求快照级 n≥20 边才报；本数据全部 <20，置换检验未执行（不是执行后无结果）"
+  },
+  "min_acceptance": {
+    "total_edges_gte100": false,
+    "two_snapshots_gte20_edges_gte3_providers": false,
+    "fixed_nodes_gte20": false,
+    "met": false
+  },
+  "deg_rules_triggered": [
+    {
+      "rule": "DG-F4-1",
+      "trigger": "证据完整边 7 < 100",
+      "action": "网络指标只作描述不做显著性；置换检验不执行",
+      "triggered": true
+    },
+    {
+      "rule": "DG-F4-1b",
+      "trigger": "无任何快照达到 n≥20 边且 ≥3 供给方",
+      "action": "HHI/effective 只描述、不报趋势斜率、不做置换",
+      "triggered": true
+    }
+  ],
+  "competing_explanations_status": {
+    "CE-F4-1 自述偏差": "reported（边全部来自媒体自述，无采购/合同/工商证据）",
+    "CE-F4-2 集团内供给": "reported（own_path 单列，不计独立供给）",
+    "CE-F4-3 群体接收方": "reported（不可辨识对单列，不进主图）",
+    "CE-F4-4 覆盖漂移": "reported（分母应为当期可观测供给方，本轮无供给方覆盖数据，未校正）"
+  },
+  "limitations": [
+    "小试 63 篇只覆盖 6 项目，跨机构供受边几乎不可见：可辨识边全部为传播大脑同集团内（潮新闻）或 2023 年窗口外的百度→广州日报。",
+    "67 个媒体供应商/集团无法从 media 表恢复控制关系（Q4 已知），所以『独立供给方』只能按字面名称计数。",
+    "HHI 等指标在 1—3 条边时无统计意义，本轮只验证管线可算。"
+  ],
+  "cannot_enter_paper": [
+    "HHI / effective_suppliers / k_i 的任何趋势或比较结论不得进正文。",
+    "不得声称『供给集中于少数技术公司』或『网络收缩』。",
+    "不得报告置换检验 p 值（未执行）。"
+  ],
+  "edges": [
+    {
+      "event_id": "P35-372929-E2",
+      "project_id": "P35",
+      "provider": "百度",
+      "receiver": "广州日报报业集团",
+      "event_type": "deployed",
+      "date": "2023-03-01",
+      "in_window": false,
+      "groups": [
+        "F_EDIT",
+        "F_OPS"
+      ],
+      "function_primary": "F_EDIT",
+      "receiver_unidentifiable": false,
+      "same_group_own_path": false
+    },
+    {
+      "event_id": "P35-493195-E2",
+      "project_id": "P35",
+      "provider": "百度",
+      "receiver": "广州日报报业集团",
+      "event_type": "deployed",
+      "date": "2023-03-01",
+      "in_window": false,
+      "groups": [
+        "F_EDIT",
+        "F_OPS"
+      ],
+      "function_primary": "F_EDIT",
+      "receiver_unidentifiable": false,
+      "same_group_own_path": false
+    },
+    {
+      "event_id": "P35-525501-E2",
+      "project_id": "P35",
+      "provider": "百度公司",
+      "receiver": "广州日报报业集团",
+      "event_type": "deployed",
+      "date": "2023-03-01",
+      "in_window": false,
+      "groups": [
+        "F_EDIT",
+        "F_OPS"
+      ],
+      "function_primary": "F_EDIT",
+      "receiver_unidentifiable": false,
+      "same_group_own_path": false
+    },
+    {
+      "event_id": "P58-1952528-E1",
+      "project_id": "P58",
+      "provider": "浙江日报报业集团",
+      "receiver": "浙江省内近百家媒体",
+      "event_type": "onward_supply",
+      "date": "2024-09-03",
+      "in_window": true,
+      "groups": [
+        "F_OPS",
+        "F_CONTENT"
+      ],
+      "function_primary": "F_OPS",
+      "receiver_unidentifiable": true,
+      "same_group_own_path": false
+    },
+    {
+      "event_id": "P58-1981566-E2",
+      "project_id": "P58",
+      "provider": "传播大脑科技（浙江）股份有限公司",
+      "receiver": "浙江省81个区县及省市级媒体",
+      "event_type": "onward_supply",
+      "date": "2025-01-18",
+      "in_window": true,
+      "groups": [
+        "F_UNKNOWN"
+      ],
+      "function_primary": "F_UNKNOWN",
+      "receiver_unidentifiable": true,
+      "same_group_own_path": false
+    },
+    {
+      "event_id": "P58-1981566-E3",
+      "project_id": "P58",
+      "provider": "传播大脑科技（浙江）股份有限公司",
+      "receiver": "江西、广西、福建、西藏、重庆、贵州等省域机构",
+      "event_type": "onward_supply",
+      "date": "2025-01-18",
+      "in_window": true,
+      "groups": [
+        "F_OPS",
+        "F_CONTENT"
+      ],
+      "function_primary": "F_OPS",
+      "receiver_unidentifiable": true,
+      "same_group_own_path": false
+    },
+    {
+      "event_id": "P58-1461514-E1",
+      "project_id": "P58",
+      "provider": "传播大脑科技（浙江）股份有限公司",
+      "receiver": "潮新闻（浙江日报报业集团）",
+      "event_type": "operating",
+      "date": "2025-02-19",
+      "in_window": true,
+      "groups": [
+        "F_OPS",
+        "F_CONTENT"
+      ],
+      "function_primary": "F_OPS",
+      "receiver_unidentifiable": false,
+      "same_group_own_path": true
+    },
+    {
+      "event_id": "P58-1461514-E2",
+      "project_id": "P58",
+      "provider": "传播大脑科技（浙江）股份有限公司",
+      "receiver": "潮新闻（浙江日报报业集团）",
+      "event_type": "deployed",
+      "date": "2025-02-19",
+      "in_window": true,
+      "groups": [
+        "F_EDIT",
+        "F_OPS",
+        "F_CONTENT"
+      ],
+      "function_primary": "F_EDIT",
+      "receiver_unidentifiable": false,
+      "same_group_own_path": true
+    },
+    {
+      "event_id": "P35-466529-E2",
+      "project_id": "P35",
+      "provider": "百度",
+      "receiver": "广州日报报业集团",
+      "event_type": "deployed",
+      "date": "2023-03-01",
+      "in_window": false,
+      "groups": [
+        "F_EDIT",
+        "F_OPS"
+      ],
+      "function_primary": "F_EDIT",
+      "receiver_unidentifiable": false,
+      "same_group_own_path": false
+    },
+    {
+      "event_id": "P36-1941727-E2",
+      "project_id": "P36",
+      "provider": "广西日报传媒集团",
+      "receiver": "国内各级媒体和海外媒体",
+      "event_type": "onward_supply",
+      "date": "2024-07-06",
+      "in_window": true,
+      "groups": [
+        "F_OPS",
+        "F_CONTENT"
+      ],
+      "function_primary": "F_OPS",
+      "receiver_unidentifiable": true,
+      "same_group_own_path": false
+    },
+    {
+      "event_id": "P58-1447872-E2",
+      "project_id": "P58",
+      "provider": "浙江日报报业集团",
+      "receiver": "浙江省内90多家市县融媒体中心",
+      "event_type": "onward_supply",
+      "date": "2024-11-09",
+      "in_window": true,
+      "groups": [
+        "F_OPS",
+        "F_CONTENT"
+      ],
+      "function_primary": "F_OPS",
+      "receiver_unidentifiable": true,
+      "same_group_own_path": false
+    },
+    {
+      "event_id": "P58-1981492-E3",
+      "project_id": "P58",
+      "provider": "传播大脑科技（浙江）股份有限公司",
+      "receiver": "江西日报社、西藏日报社、宁波日报报业集团、盐阜大众报报业集团、阜阳市融媒体中心",
+      "event_type": "signed",
+      "date": "2025-01-18",
+      "in_window": true,
+      "groups": [
+        "F_OPS",
+        "F_CONTENT"
+      ],
+      "function_primary": "F_OPS",
+      "receiver_unidentifiable": false,
+      "same_group_own_path": false
+    },
+    {
+      "event_id": "P58-2002136-E2",
+      "project_id": "P58",
+      "provider": "传播大脑科技（浙江）股份有限公司",
+      "receiver": "浙江省内90余家媒体单位",
+      "event_type": "deployed",
+      "date": "2025-01-19",
+      "in_window": true,
+      "groups": [
+        "F_OPS",
+        "F_CONTENT"
+      ],
+      "function_primary": "F_OPS",
+      "receiver_unidentifiable": true,
+      "same_group_own_path": false
+    }
+  ]
+}

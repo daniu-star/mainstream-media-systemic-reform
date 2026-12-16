@@ -1,0 +1,81 @@
+{
+  "n_rows": 7476,
+  "n_docs": 5394,
+  "n_providers_observed": 10,
+  "n_direction_known_rows": 404,
+  "n_distinct_pairs_raw": 168,
+  "n_clean_rows": 326,
+  "n_distinct_pairs_clean": 148,
+  "n_receiver_orgs_clean": 65,
+  "noise_excluded": 2060,
+  "noise_by_reason": {
+    "other_sector:汽车": 389,
+    "other_sector:学院": 345,
+    "other_sector:大学": 322,
+    "other_sector:学校": 204,
+    "expo_or_forum": 141,
+    "ad_or_market": 77,
+    "other_sector:银行": 75,
+    "other_sector:物流": 69,
+    "other_sector:工厂": 61,
+    "other_sector:农业": 54,
+    "recruit": 47,
+    "other_sector:医院": 40,
+    "academic": 36,
+    "other_sector:景区": 34,
+    "other_sector:智慧城市": 31,
+    "other_sector:电网": 29,
+    "stock": 27,
+    "other_sector:公安": 22,
+    "other_sector:制造业": 15,
+    "other_sector:酒店": 15,
+    "other_sector:保险": 8,
+    "other_sector:煤矿": 6,
+    "other_sector:政务云": 6,
+    "other_sector:证券": 4,
+    "other_sector:教育局": 2,
+    "other_sector:税务": 1
+  },
+  "direction": {
+    "unknown": 7072,
+    "provider_to_receiver": 404
+  },
+  "granularity": {
+    "unknown": 7002,
+    "org": 404,
+    "collective": 70
+  },
+  "event_type": {
+    "deployed": 2914,
+    "signed": 2327,
+    "joint_rnd": 2204,
+    "operating": 31
+  },
+  "confidence": {
+    "low": 7072,
+    "medium": 280,
+    "high": 124
+  },
+  "by_provider_rows": {
+    "huawei": 2752,
+    "bytedance": 1494,
+    "tencent": 1028,
+    "alibaba": 906,
+    "baidu": 620,
+    "iflytek": 560,
+    "h3c": 63,
+    "chuanbo": 40,
+    "tianmu": 8,
+    "xinhua_zhiyun": 5
+  },
+  "by_provider_pairs_clean": {
+    "alibaba": 19,
+    "baidu": 10,
+    "bytedance": 39,
+    "chuanbo": 3,
+    "h3c": 1,
+    "huawei": 37,
+    "iflytek": 13,
+    "tencent": 26
+  }
+}

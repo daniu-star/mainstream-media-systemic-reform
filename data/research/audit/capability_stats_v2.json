@@ -1,0 +1,224 @@
+{
+  "script": "code/retrieve.py",
+  "script_version": "1.0.0",
+  "caliber_version": "2.0.0",
+  "run_at": "2026-11-24T17:52:02+08:00",
+  "flags": {
+    "exclude_anchor_ids": [
+      1951603
+    ],
+    "alias_risk_allow": [
+      "low",
+      "medium"
+    ],
+    "legacy_caliber": false
+  },
+  "calibers": {
+    "strict": {
+      "label": "严格（仅项目全称）",
+      "note": "只认项目全称（alias_type=全称）在标题/正文出现且共现约束通过"
+    },
+    "curated": {
+      "label": "精选别名（全称 + risk∈{low,medium}）",
+      "note": "项目全称 + 低/中风险别名；high 风险别名（看见/我们的节日/学习时间等）排除"
+    },
+    "all": {
+      "label": "全别名（含 high，v1 范围）",
+      "note": "项目全称 + 全部别名（含 high），等价于 v1 的别名范围，仅作敏感性"
+    }
+  },
+  "main_caliber": "curated",
+  "v2_log_rows": 4059,
+  "v2_log_path": "outputs\\staged\\retrieval_log_v2.parquet",
+  "filtered_rows": 6716,
+  "caliber_batch_id": "b955134a9b6858cc5",
+  "q1": {
+    "strict": {
+      "projects_with_hit": 27,
+      "docs_distinct": 73,
+      "docs_sum_by_project": 114,
+      "docs_ge3": 15,
+      "docs_ge10": 3,
+      "traceable": 2,
+      "docs_in_pool": 53
+    },
+    "curated": {
+      "projects_with_hit": 39,
+      "docs_distinct": 217,
+      "docs_sum_by_project": 293,
+      "docs_ge3": 23,
+      "docs_ge10": 10,
+      "traceable": 9,
+      "docs_in_pool": 148
+    },
+    "all": {
+      "projects_with_hit": 41,
+      "docs_distinct": 272,
+      "docs_sum_by_project": 352,
+      "docs_ge3": 25,
+      "docs_ge10": 11,
+      "traceable": 10,
+      "docs_in_pool": 188
+    }
+  },
+  "q2": {
+    "strict": {
+      "部署": {
+        "rows": 31,
+        "pairs": 19,
+        "docs": 16,
+        "projects": 13
+      },
+      "采用": {
+        "rows": 2,
+        "pairs": 2,
+        "docs": 2,
+        "projects": 2
+      },
+      "合计": {
+        "rows": 33,
+        "pairs": 19,
+        "docs": 16,
+        "projects": 13
+      }
+    },
+    "curated": {
+      "部署": {
+        "rows": 75,
+        "pairs": 32,
+        "docs": 27,
+        "projects": 17
+      },
+      "采用": {
+        "rows": 5,
+        "pairs": 4,
+        "docs": 3,
+        "projects": 4
+      },
+      "合计": {
+        "rows": 80,
+        "pairs": 32,
+        "docs": 27,
+        "projects": 17
+      }
+    },
+    "all": {
+      "部署": {
+        "rows": 85,
+        "pairs": 38,
+        "docs": 33,
+        "projects": 18
+      },
+      "采用": {
+        "rows": 9,
+        "pairs": 6,
+        "docs": 5,
+        "projects": 5
+      },
+      "合计": {
+        "rows": 94,
+        "pairs": 38,
+        "docs": 33,
+        "projects": 18
+      }
+    }
+  },
+  "q3": {
+    "strict": {
+      "rows": 92,
+      "pairs": 27,
+      "docs": 17,
+      "projects": 19
+    },
+    "curated": {
+      "rows": 288,
+      "pairs": 81,
+      "docs": 61,
+      "projects": 31
+    },
+    "all": {
+      "rows": 344,
+      "pairs": 96,
+      "docs": 74,
+      "projects": 33
+    }
+  },
+  "q4_q6_from_legacy": {
+    "Q4_media_distinct": 177,
+    "Q4_media_in_pool": 144,
+    "Q4_group_keys": 177,
+    "Q4_supervisor_nonnull": 0,
+    "Q4_former_names_nonnull": 0,
+    "Q4_level_counts": {
+      "central": 7,
+      "province": 60,
+      "city": 110
+    },
+    "Q4_media_type_counts": {
+      "newspaper": 104,
+      "website": 50,
+      "broadcast": 23
+    },
+    "Q4_project_applicants_distinct": 58,
+    "Q4_names_with_jituan": 1,
+    "Q4_note": "控制集团不可直接观测：media 表无集团字段、supervisor/former_names 全空",
+    "Q5_base_window": {
+      "start": "2024-01-01",
+      "end": "2024-06-30",
+      "docs": 1277
+    },
+    "Q5_later_window": {
+      "start": "2025-01-01",
+      "end": "2025-06-30",
+      "docs": 807
+    },
+    "Q5_media_per_function_base": {
+      "智能采编": 4,
+      "媒资管理": 19,
+      "技术运维": 33,
+      "内容供给": 32,
+      "培训": 74
+    },
+    "Q5_media_per_function_2025H1": {
+      "智能采编": 12,
+      "媒资管理": 15,
+      "技术运维": 30,
+      "内容供给": 16,
+      "培训": 37
+    },
+    "Q5_functions_detectable": 5,
+    "Q5_note": "机构数=该功能词表命中的去重 media_id 数；功能集稳定性=F5 基期覆盖比例（U 的可行性前提）",
+    "Q6_panel_media_2024H1": 95,
+    "Q6_panel_media_2024H1_docs": 1277,
+    "Q6_panel_media_with_2025H1_docs": 49,
+    "Q6_all_media_in_pool": 144,
+    "Q6_note": "固定面板 = 2024H1 有 ≥1 篇筛选池稿件的媒体；规模远小于 144 家（覆盖漂移已由 01 报告标注）"
+  },
+  "q6_full_corpus_panel": 109,
+  "q7": {
+    "strict": {
+      "hit_docs_in_pool": 53,
+      "unhit_pool": 6663
+    },
+    "curated": {
+      "hit_docs_in_pool": 148,
+      "unhit_pool": 6568
+    },
+    "all": {
+      "hit_docs_in_pool": 188,
+      "unhit_pool": 6528
+    }
+  },
+  "q7_judged": {
+    "related": 0,
+    "unsure": 7,
+    "n": 100,
+    "miss_low": 0.0,
+    "miss_high": 0.07
+  },
+  "alias_sample_rows": 50,
+  "alias_sample_path": "outputs\\audit\\alias_precision_sample.csv",
+  "alias_sample_method": "每项目最多 3 篇、title 命中优先、跨项目轮转、正文摘录前 400 字",
+  "runtime_seconds": 8.6,
+  "legacy_reproduction": "运行 --caliber-v2 --legacy-caliber 可复现 v1 的 60/60 与 133 对（含锚点、不过滤 high）"
+}

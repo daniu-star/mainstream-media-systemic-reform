@@ -1,0 +1,11 @@
+﻿provider_key,provider_name,control_group_id,basis
+bytedance,字节跳动,CG_BYTE,provider_lexicon.PROVIDERS.control_group（先验供方清单）
+alibaba,阿里巴巴,CG_ALI,provider_lexicon.PROVIDERS.control_group（先验供方清单）
+huawei,华为,CG_HUAWEI,provider_lexicon.PROVIDERS.control_group（先验供方清单）
+tencent,腾讯,CG_TENCENT,provider_lexicon.PROVIDERS.control_group（先验供方清单）
+iflytek,科大讯飞,CG_IFLYTEK,provider_lexicon.PROVIDERS.control_group（先验供方清单）
+baidu,百度,CG_BAIDU,provider_lexicon.PROVIDERS.control_group（先验供方清单）
+h3c,新华三,CG_H3C,provider_lexicon.PROVIDERS.control_group（先验供方清单）
+chuanbo,传播大脑,CG_CHUANBO,provider_lexicon.PROVIDERS.control_group（先验供方清单）
+xinhua_zhiyun,新华智云,CG_XHZY,provider_lexicon.PROVIDERS.control_group（先验供方清单）
+tianmu,天目蓝云,CG_TIANMU,provider_lexicon.PROVIDERS.control_group（先验供方清单）

@@ -1,0 +1,1077 @@
+{
+  "finding": "F2",
+  "analysis": "minimal_T1.2_revised_per_Lead_notice",
+  "run_at": "2026-11-24T18:23:14+08:00",
+  "script": "正式研究/code/f2/track_events.py",
+  "script_sha256": "02bfdbcbf2785d29fc305081d163c532f7a87f9d915a5775ac4043163a419bff",
+  "replication_command": "PYTHONUTF8=1 ./.venv/Scripts/python.exe 正式研究/code/f2/track_events.py",
+  "plan_ref": "config/analysis_plan.yaml#findings.F2（plan_version v1）+ Lead 2026-11-24 口径通报",
+  "status": "limited_descriptive",
+  "can_enter_text": "partial：可进『事件构成 + 分母 + 不可观测比例 + 具名 pair 阶梯』；不得进 π/hazard/扩散曲线/阶段效应",
+  "headline": {
+    "n_event_rows_pair_level": 60,
+    "n_events": 51,
+    "n_projects": 6,
+    "denominator_pair_months_12m": 4652,
+    "not_observed_share_12m": 0.4495,
+    "main_outcome_named_external": 0,
+    "supports_main_criterion": false
+  },
+  "structural_finding": {
+    "statement": "P1 池 51 条事件中，具名外部接收方事件仅 1 条且全部停在 signed；deployed/operating 事件（16 条）无一指向具名外部机构。故 F2 的 main_outcome 在 P1 池内为 0 条——这是测量能力边界，不是『认可后无人采用』。",
+    "receiver_nature_event_counts": {
+      "self": 40,
+      "collective": 6,
+      "unknown": 4,
+      "named_external": 1
+    },
+    "receiver_nature_pair_row_counts": {
+      "self": 40,
+      "collective": 11,
+      "named_external": 5,
+      "unknown": 4
+    },
+    "receiver_nature_note": "self=申报方自身（含同集团子公司/产品，如 传播大脑、潮新闻）；collective=不可枚举群体；named_external=具名且≠申报方；unknown=留空",
+    "qa_crosscheck": "validation task-10 的全量盘点（qa_report §4.1）报告 self 32 / collective 13 / 具名外部 5 / 留空 1。本脚本事件级为 self 40 / collective 6 / named_external 1 / unknown 4；差异来自三处口径：(a) 同事件多接收方是否拆名（signed 一行 5 家、省域列举一行 6 个名）；(b) 同集团主体（传播大脑/潮新闻/天目蓝云）记为 self 还是独立机构；(c) 群体列举中的单省名是否计 collective。两种口径下『具名外部仅出现在 signed』与『main_outcome=0』结论一致，不影响 F2 定级。"
+  },
+  "estimates": {
+    "pi_6m": null,
+    "pi_12m": null,
+    "hazard_model": null,
+    "reason_null": "分子（具名外部 main_outcome）为 0 条；分母可算但不构成估计。为避免把测量假象当发现，不报扩散率与 hazard。"
+  },
+  "denominator": {
+    "definition": "pair-month = 项目×风险集机构×月，机构该月 has_doc=True 才可观测且未发生主事件",
+    "pair_months_by_horizon": [
+      {
+        "project_id": "P02",
+        "horizon": "6m",
+        "n_orgs_main": 109,
+        "months_in_horizon": 7,
+        "pair_months_observable": 411,
+        "pair_months_possible": 763,
+        "not_observed_share": 0.4613
+      },
+      {
+        "project_id": "P02",
+        "horizon": "12m",
+        "n_orgs_main": 109,
+        "months_in_horizon": 13,
+        "pair_months_observable": 784,
+        "pair_months_possible": 1417,
+        "not_observed_share": 0.4467
+      },
+      {
+        "project_id": "P18",
+        "horizon": "6m",
+        "n_orgs_main": 109,
+        "months_in_horizon": 7,
+        "pair_months_observable": 411,
+        "pair_months_possible": 763,
+        "not_observed_share": 0.4613
+      },
+      {
+        "project_id": "P18",
+        "horizon": "12m",
+        "n_orgs_main": 109,
+        "months_in_horizon": 13,
+        "pair_months_observable": 784,
+        "pair_months_possible": 1417,
+        "not_observed_share": 0.4467
+      },
+      {
+        "project_id": "P26",
+        "horizon": "6m",
+        "n_orgs_main": 108,
+        "months_in_horizon": 7,
+        "pair_months_observable": 404,
+        "pair_months_possible": 756,
+        "not_observed_share": 0.4656
+      },
+      {
+        "project_id": "P26",
+        "horizon": "12m",
+        "n_orgs_main": 108,
+        "months_in_horizon": 13,
+        "pair_months_observable": 771,
+        "pair_months_possible": 1404,
+        "not_observed_share": 0.4509
+      },
+      {
+        "project_id": "P35",
+        "horizon": "6m",
+        "n_orgs_main": 108,
+        "months_in_horizon": 7,
+        "pair_months_observable": 404,
+        "pair_months_possible": 756,
+        "not_observed_share": 0.4656
+      },
+      {
+        "project_id": "P35",
+        "horizon": "12m",
+        "n_orgs_main": 108,
+        "months_in_horizon": 13,
+        "pair_months_observable": 771,
+        "pair_months_possible": 1404,
+        "not_observed_share": 0.4509
+      },
+      {
+        "project_id": "P36",
+        "horizon": "6m",
+        "n_orgs_main": 108,
+        "months_in_horizon": 7,
+        "pair_months_observable": 404,
+        "pair_months_possible": 756,
+        "not_observed_share": 0.4656
+      },
+      {
+        "project_id": "P36",
+        "horizon": "12m",
+        "n_orgs_main": 108,
+        "months_in_horizon": 13,
+        "pair_months_observable": 771,
+        "pair_months_possible": 1404,
+        "not_observed_share": 0.4509
+      },
+      {
+        "project_id": "P58",
+        "horizon": "6m",
+        "n_orgs_main": 108,
+        "months_in_horizon": 7,
+        "pair_months_observable": 404,
+        "pair_months_possible": 756,
+        "not_observed_share": 0.4656
+      },
+      {
+        "project_id": "P58",
+        "horizon": "12m",
+        "n_orgs_main": 108,
+        "months_in_horizon": 13,
+        "pair_months_observable": 771,
+        "pair_months_possible": 1404,
+        "not_observed_share": 0.4509
+      }
+    ],
+    "pair_months_6m_total": 2438,
+    "pair_months_12m_total": 4652,
+    "possible_pair_months_12m": 8450,
+    "not_observed_share_12m": 0.4495,
+    "O_main_n": 109,
+    "declarant_excluded": {
+      "P02": null,
+      "P18": null,
+      "P26": "m08b21ded4826",
+      "P35": "m5349a811107c",
+      "P36": "m5c3ecd0de186",
+      "P58": "mf96ade32d528"
+    },
+    "declarant_unknown": [
+      "P02",
+      "P18"
+    ]
+  },
+  "event_structure": {
+    "type_counts_events": {
+      "deployed": 12,
+      "learning": 3,
+      "onward_supply": 6,
+      "operating": 4,
+      "original_innovation": 1,
+      "publicity": 21,
+      "signed": 4
+    },
+    "type_counts_pair_rows": {
+      "deployed": 12,
+      "learning": 3,
+      "onward_supply": 11,
+      "operating": 4,
+      "original_innovation": 1,
+      "publicity": 21,
+      "signed": 8
+    },
+    "type_month_distribution_since_D0": {
+      "publicity": {
+        "3": 1,
+        "0": 5,
+        "4": 2,
+        "2": 8,
+        "-6": 1,
+        "-2": 3,
+        "7": 1
+      },
+      "deployed": {
+        "-18": 4,
+        "-6": 3,
+        "4": 3,
+        "5": 1,
+        "-20": 1
+      },
+      "learning": {
+        "0": 2,
+        "2": 1
+      },
+      "operating": {
+        "-7": 2,
+        "5": 1,
+        "0": 1
+      },
+      "onward_supply": {
+        "0": 1,
+        "4": 8,
+        "-2": 1,
+        "2": 1
+      },
+      "signed": {
+        "2": 1,
+        "4": 7
+      },
+      "original_innovation": {
+        "-12": 1
+      }
+    },
+    "events_with_publish_date_fallback": 18,
+    "independent_facts_dedup": 31,
+    "facts_rule": "同 project×event_type×日期 视为同一事实（跨篇重复转载合并）；仅作量级参考（validation 报告按 fact_key 得约 28 个独立事实）",
+    "by_project_nature": {
+      "P02": {
+        "collective": 0,
+        "named_external": 0,
+        "self": 5,
+        "unknown": 0
+      },
+      "P26": {
+        "collective": 0,
+        "named_external": 0,
+        "self": 7,
+        "unknown": 0
+      },
+      "P35": {
+        "collective": 0,
+        "named_external": 0,
+        "self": 14,
+        "unknown": 0
+      },
+      "P36": {
+        "collective": 1,
+        "named_external": 0,
+        "self": 4,
+        "unknown": 0
+      },
+      "P58": {
+        "collective": 10,
+        "named_external": 5,
+        "self": 10,
+        "unknown": 4
+      }
+    }
+  },
+  "pair_ladder": {
+    "definition": "pair = project×具名外部机构；阶梯 learning→intent→signed→deployed→operating",
+    "signed_pairs_n": 5,
+    "signed_pairs": [
+      [
+        "P58",
+        "宁波日报报业集团",
+        "2025-01-18",
+        "None"
+      ],
+      [
+        "P58",
+        "江西日报社",
+        "2025-01-18",
+        "None"
+      ],
+      [
+        "P58",
+        "盐阜大众报报业集团",
+        "2025-01-18",
+        "None"
+      ],
+      [
+        "P58",
+        "西藏日报社",
+        "2025-01-18",
+        "None"
+      ],
+      [
+        "P58",
+        "阜阳市融媒体中心",
+        "2025-01-18",
+        "None"
+      ]
+    ],
+    "main_outcome_pairs_n": 0,
+    "main_outcome_pairs": [],
+    "note": "signed pair 来自 P58-1981492-E3 一行多接收方（江西日报社/西藏日报社/宁波日报报业集团/盐阜大众报报业集团/阜阳市融媒体中心），需按 qa_report §3.9 拆行；阶梯止于 signed",
+    "named_pair_media_id_resolved": 0
+  },
+  "min_acceptance": {
+    "traceable_projects_gte10": false,
+    "named_external_main_outcome_gte30": false,
+    "horizon_events_gte5_and_pairmonths_gte100": false,
+    "met": false,
+    "fallback_applied": "DG-F2-1 + DG-F2-2 → 描述性事件史 + 分母披露"
+  },
+  "deg_rules_triggered": [
+    {
+      "rule": "DG-F2-1",
+      "trigger": "可追踪项目 9 < 10（T0.8 主口径）",
+      "action": "F2 降为描述性事件史 + 分母披露",
+      "triggered": true
+    },
+    {
+      "rule": "DG-F2-2",
+      "trigger": "风险集内具名外部 deployed/operating 事件 0 < 30",
+      "action": "不报 hazard ratio / π，只报计数与时间分布",
+      "triggered": true
+    },
+    {
+      "rule": "DG-F2-3",
+      "trigger": "n_orgs_main<30 或 pair_months<100",
+      "action": "只报配对计数与分母",
+      "triggered": false
+    }
+  ],
+  "competing_explanations_status": {
+    "CE-F2-1 品牌注意力": "reported（事件须主体+对象+动宾；纯提及未抽）",
+    "CE-F2-2 覆盖漂移": "controlled_in_denominator（at-risk 条件于当月可观测）",
+    "CE-F2-3 自述宣传": "not_testable",
+    "CE-F2-4 集团内扩散": "reported（self 含同集团子公司，未计跨机构扩散）",
+    "CE-F2-5 项目异质性": "reported（逐项目事件数见 by_project_nature）",
+    "CE-F2-6 预趋势": "reported（pre-D0 事件见 type_month_distribution_since_D0 负月差）",
+    "CE-F2-7 可观测性选择": "reported（not_observed_share）"
+  },
+  "limitations": [
+    "63 篇文档 = P2 主口径候选 293 篇的 21.5%，检测覆盖低；具名 pair 为 0 部分来自覆盖边界。",
+    "receiver_media_id 全 null；本轮只做精确名匹配，签约方映射成功率见 named_pair_media_id_resolved。",
+    "同一篇文档含多接收方（P58-1981492-E3）未拆行，pair 计数按名近似。",
+    "deployed/operating 有 40%—100% 语义缺陷（qa_report §2），本轮不用其作分子，只作事件史描述。"
+  ],
+  "cannot_enter_paper": [
+    "π(6)/π(12) 与扩散曲线（分子 0 是测量缺口，不是扩散失败）。",
+    "hazard ratio / OR / 阶段效应。",
+    "『认可后无任何机构采用』之类结论（不存在的推断）。"
+  ],
+  "rows": [
+    {
+      "event_id": "P58-1451249-E1",
+      "project_id": "P58",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-12-09",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "传播大脑科技（浙江）股份有限公司",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P36-1951561-E1",
+      "project_id": "P36",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-09-02",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "广西日报传媒集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P36-1952576-E1",
+      "project_id": "P36",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-09-06",
+      "date_source_used": "inferred_from_context",
+      "assigned_from_publish": false,
+      "receiver_name": "广西日报传媒集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981559-E1",
+      "project_id": "P58",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "浙江日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-352921-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-11-08",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": false,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-353042-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-11-08",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": false,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-372929-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-03-30",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-372929-E2",
+      "project_id": "P35",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "date": "2023-03-01",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-493195-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-09-02",
+      "date_source_used": "inferred_from_context",
+      "assigned_from_publish": false,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-493195-E2",
+      "project_id": "P35",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "date": "2023-03-01",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-528045-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-11-08",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": false,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-536833-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-11-29",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P26-311836-E1",
+      "project_id": "P26",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-09-02",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "重庆日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P26-311836-E2",
+      "project_id": "P26",
+      "event_type": "learning",
+      "status": "reported_completed",
+      "date": "2024-09-02",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "重庆日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P26-330167-E1",
+      "project_id": "P26",
+      "event_type": "learning",
+      "status": "reported_completed",
+      "date": "2024-11-05",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "重庆日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P02-359631-E1",
+      "project_id": "P02",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "date": "2024-03-01",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "解放军新闻传播中心",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P02-359631-E2",
+      "project_id": "P02",
+      "event_type": "operating",
+      "status": "reported_occurring",
+      "date": "2024-02-01",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "解放军新闻传播中心",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P02-377675-E1",
+      "project_id": "P02",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "date": "2024-03-01",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "解放军新闻传播中心",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P02-377675-E2",
+      "project_id": "P02",
+      "event_type": "operating",
+      "status": "reported_occurring",
+      "date": "2024-02-01",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "解放军新闻传播中心",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-525501-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-11-08",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": false,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-525501-E2",
+      "project_id": "P35",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "date": "2023-03-01",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-352985-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-11-08",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": false,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-528075-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-11-08",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": false,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1952528-E1",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "status": "reported_occurring",
+      "date": "2024-09-03",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "浙江省内近百家媒体",
+      "receiver_nature": "collective",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981566-E1",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "传播大脑科技（浙江）股份有限公司",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981566-E2",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "status": "reported_occurring",
+      "date": "2025-01-18",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "浙江省81个区县及省市级媒体",
+      "receiver_nature": "collective",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981566-E3",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "江西",
+      "receiver_nature": "collective",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981566-E3",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "广西",
+      "receiver_nature": "collective",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981566-E3",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "福建",
+      "receiver_nature": "collective",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981566-E3",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "西藏",
+      "receiver_nature": "collective",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981566-E3",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "重庆",
+      "receiver_nature": "collective",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981566-E3",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "贵州等省域机构",
+      "receiver_nature": "collective",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1461514-E1",
+      "project_id": "P58",
+      "event_type": "operating",
+      "status": "reported_occurring",
+      "date": "2025-02-19",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "潮新闻（浙江日报报业集团）",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1461514-E2",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "date": "2025-02-19",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "潮新闻（浙江日报报业集团）",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P36-1952632-E1",
+      "project_id": "P36",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-09-06",
+      "date_source_used": "inferred_from_context",
+      "assigned_from_publish": false,
+      "receiver_name": "广西日报传媒集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P02-238851-E1",
+      "project_id": "P02",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "date": "2024-03-01",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "解放军新闻传播中心",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P26-298117-E1",
+      "project_id": "P26",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-07-08",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "重庆日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P26-312266-E1",
+      "project_id": "P26",
+      "event_type": "operating",
+      "status": "reported_occurring",
+      "date": "2024-09-06",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "重庆日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P26-378967-E1",
+      "project_id": "P26",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2025-04-26",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "重庆日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P26-1952533-E1",
+      "project_id": "P26",
+      "event_type": "learning",
+      "status": "reported_completed",
+      "date": "2024-09-02",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "重庆日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-466529-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-07-08",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P35-466529-E2",
+      "project_id": "P35",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "date": "2023-03-01",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "广州日报报业集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P36-1941727-E1",
+      "project_id": "P36",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-07-01",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "广西日报传媒集团",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P36-1941727-E2",
+      "project_id": "P36",
+      "event_type": "onward_supply",
+      "status": "reported_completed",
+      "date": "2024-07-06",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "国内各级媒体和海外媒体",
+      "receiver_nature": "collective",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-750230-E1",
+      "project_id": "P58",
+      "event_type": "signed",
+      "status": "reported_completed",
+      "date": "2024-11-20",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": null,
+      "receiver_nature": "unknown",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1447872-E1",
+      "project_id": "P58",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2024-11-01",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "传播大脑科技（浙江）股份有限公司",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1447872-E2",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "status": "reported_occurring",
+      "date": "2024-11-09",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "浙江省内90多家市县融媒体中心",
+      "receiver_nature": "collective",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981492-E1",
+      "project_id": "P58",
+      "event_type": "publicity",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "传播大脑科技（浙江）股份有限公司",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981492-E2",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "传播大脑科技（浙江）股份有限公司",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981492-E3",
+      "project_id": "P58",
+      "event_type": "signed",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "江西日报社",
+      "receiver_nature": "named_external",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981492-E3",
+      "project_id": "P58",
+      "event_type": "signed",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "西藏日报社",
+      "receiver_nature": "named_external",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981492-E3",
+      "project_id": "P58",
+      "event_type": "signed",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "宁波日报报业集团",
+      "receiver_nature": "named_external",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981492-E3",
+      "project_id": "P58",
+      "event_type": "signed",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "盐阜大众报报业集团",
+      "receiver_nature": "named_external",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981492-E3",
+      "project_id": "P58",
+      "event_type": "signed",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "阜阳市融媒体中心",
+      "receiver_nature": "named_external",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-1981492-E4",
+      "project_id": "P58",
+      "event_type": "signed",
+      "status": "reported_completed",
+      "date": "2025-01-18",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": null,
+      "receiver_nature": "unknown",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-2002136-E1",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "date": "2023-01-18",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "传播大脑科技（浙江）股份有限公司",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-2002136-E2",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "date": "2025-01-19",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": "浙江省内90余家媒体单位",
+      "receiver_nature": "collective",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-2002136-E3",
+      "project_id": "P58",
+      "event_type": "original_innovation",
+      "status": "reported_completed",
+      "date": "2023-09-01",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "receiver_name": "传播大脑科技（浙江）股份有限公司",
+      "receiver_nature": "self",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-2002136-E4",
+      "project_id": "P58",
+      "event_type": "signed",
+      "status": "reported_completed",
+      "date": "2025-01-19",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": null,
+      "receiver_nature": "unknown",
+      "receiver_media_id": null
+    },
+    {
+      "event_id": "P58-2002136-E5",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "status": "reported_occurring",
+      "date": "2025-01-19",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "receiver_name": null,
+      "receiver_nature": "unknown",
+      "receiver_media_id": null
+    }
+  ]
+}

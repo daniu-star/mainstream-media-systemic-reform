@@ -1,0 +1,41 @@
+﻿状态,最后错误,任务数
+done,-,2785007
+failed,expansion_window_trimmed,502517
+done,page_shell,73195
+done,outside_date_range,47749
+done,http_403,34990
+failed,http_404,26341
+failed,cnr_scope_capped,11901
+failed,waf_rate_ban_403,8209
+failed,outside_date_range,2230
+failed,connecttimeout,1723
+done,header_only_body,1584
+failed,Server disconnected without sending a response.,956
+failed,"Failed to perform, curl: (52) Empty reply from server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",697
+failed,等待站点额度超时: szb-nxrb-nxfzb,676
+done,advertisement,514
+failed,no_publish_day,503
+done,no_items,499
+failed,"Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",258
+done,no_layouts,180
+failed,Document is empty,91
+failed,segment_chain_closed,91
+failed,http_500,87
+failed,[Errno 11001] getaddrinfo failed,86
+failed,Unicode strings with encoding declaration are not supported. Please use bytes input or XML fragments without declaration.,60
+failed,readtimeout,34
+failed,http_503,31
+failed,empty_html,24
+pending,-,17
+failed,等待站点额度超时: cbg,14
+failed,等待站点额度超时: szb-gnrbs-cn,11
+failed,等待站点额度超时: zjrb-jrzjapp-cn,6
+failed,"Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",6
+failed,"Failed to perform, curl: (28) Connection timed out after 20003 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",5
+failed,"Failed to perform, curl: (28) Connection timed out after 20009 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",5
+failed,"Failed to perform, curl: (28) Connection timed out after 20004 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",4
+failed,"Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",4
+failed,readerror,3
+failed,connecterror,3
+done,no_links,3
+failed,"Failed to perform, curl: (28) Connection timed out after 20010 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",3

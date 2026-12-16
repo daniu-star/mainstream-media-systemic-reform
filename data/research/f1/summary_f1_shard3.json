@@ -1,0 +1,39 @@
+{
+ "shard": 3,
+ "n_docs_read": 54,
+ "n_items": 80,
+ "by_class": {
+  "outcome": 30,
+  "implementation": 50
+ },
+ "by_subtype": {
+  "award": 12,
+  "metric": 13,
+  "org_role": 11,
+  "other_impl": 11,
+  "other_outcome": 1,
+  "recognition": 4,
+  "step": 11,
+  "tech_requirement": 17
+ },
+ "n_docs_with_howto": 29,
+ "citation_hit_rate": 1.0,
+ "difficulties": [
+  "4 篇 truncated（新闻奖目录 2 篇 28,387 字、P58 理论长文 14,146 字、P48 长文）须回 documents.parquet 取全文并在全文上算偏移",
+  "新闻奖目录类：只编与本项目名称或明确代称直接对应的单条（《学习时间》系列报道、作品标题“现代化 中国‘画’”），集团汇总名次不编",
+  "河北台《正午学习时间》系列短稿疑与项目 P21 同名不同主体（正文仅 29–51 字页面元信息），全部记 0 条并注明",
+  "doc45 与 doc47 为同一篇 75 周年编辑部文章（分页），三村段落只在 doc47 编 1 条，doc45 记 0 条",
+  "P48 三村案例：奖项/联合主体/五全流程/双向驱动/政府工作报告五类分别可迁移度差异大，按最小片段拆分",
+  "P58 理论与综述文档（doc48–doc53）中“传播大脑”多为整体性描述，只取有对象与数字的句子，口号式表述不编",
+  "doc41 P43 领导调研（省委书记察看栏目运营）只有到访无做法，不作 knowledge item",
+  "奖项/荣誉跨篇重复（doc28/31、doc29/30、doc44/46）按“各篇各码”处理，未跨篇合并"
+ ],
+ "runtime_minutes": 23,
+ "self_check": [
+  "body_text[start:end]==evidence_quote 全部复算通过",
+  "item_id 唯一（project_id-publication_id-K<n>，文档内从 1）",
+  "item_class/item_subtype/specificity/transferability 枚举与取值合法",
+  "doc_summary 54 行覆盖全部文档，n_outcome+n_implementation 与 kitems 一致",
+  "statement≤60、evidence_quote≤120、notes≤80"
+ ]
+}

@@ -1,0 +1,316 @@
+{
+  "shard": 6,
+  "n_docs_read": 103,
+  "n_docs_full_text": 6,
+  "n_events": 31,
+  "by_event_type": {
+    "deployed": 3,
+    "onward_supply": 2,
+    "original_innovation": 1,
+    "publicity": 25
+  },
+  "by_subject_role": {
+    "applicant_self": 29,
+    "provider": 2
+  },
+  "by_receiver_granularity": {
+    "collective": 2,
+    "named": 29
+  },
+  "by_status": {
+    "reported_completed": 29,
+    "reported_occurring": 2
+  },
+  "doc_relevance": {
+    "about_project": 21,
+    "false_positive": 66,
+    "mention_only": 7,
+    "partial": 9
+  },
+  "citation_hit_rate": 1.0,
+  "n_fact_keys": 28,
+  "f2_named_external_adopter_events": 0,
+  "f2_note": "本 shard 以“具名外部机构作为 adopter”的事件为 0 条：deployed 3 条的采用方均为申报方自身（P02 解放军新闻传播中心、P35 广州日报报业集团、P58 浙江日报报业集团），其余全部为 publicity/onward_supply，无外机构采用行。",
+  "false_positive_candidates": [
+    {
+      "publication_id": 1579926,
+      "reason": "仅提《新华每日电讯》报纸名作刊登平台，未涉“每日学习”栏目"
+    },
+    {
+      "publication_id": 1580354,
+      "reason": "仅提《新华每日电讯》整版报道作媒体名称，未涉“每日学习”栏目"
+    },
+    {
+      "publication_id": 290112,
+      "reason": "“十三村”为湖南食品公司/景区名，与海南P48“三村”品牌无关"
+    },
+    {
+      "publication_id": 2161596,
+      "reason": "“一镇三村”为连州镇村名单，与海南P48“三村”品牌无关"
+    },
+    {
+      "publication_id": 147454,
+      "reason": "崇左市自办“我们的节日·端午”活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 706503,
+      "reason": "中宣部等六部门全国“我们的节日·七夕”活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 1109356,
+      "reason": "平坝区自办“我们的节日·重阳”戏曲巡演，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 240938,
+      "reason": "天津市群艺馆自办“我们的节日”文化惠民活动，与P44平台无关"
+    },
+    {
+      "publication_id": 544643,
+      "reason": "广州图书馆自办“我们的节日”阅读嘉年华，与P44平台无关"
+    },
+    {
+      "publication_id": 171258,
+      "reason": "崇左市自办“我们的节日·元宵”活动，与P44平台无关"
+    },
+    {
+      "publication_id": 210436,
+      "reason": "兰州市自办“我们的节日·清明”活动，与P44平台无关"
+    },
+    {
+      "publication_id": 513391,
+      "reason": "湖南省自办“我们的节日·清明”主题活动，与P44平台无关"
+    },
+    {
+      "publication_id": 1695208,
+      "reason": "“理响中国·图个明白”为央广网品牌且正文仅标题，与合肥日报P31无关"
+    },
+    {
+      "publication_id": 2133310,
+      "reason": "嘉兴城乡融合采访报道，“看见”仅为普通动词，与湖州《看见》栏目无关"
+    },
+    {
+      "publication_id": 1734346,
+      "reason": "河北本地居民收入报道，标题借用“强信心 看数据”句式，非经济日报P20产品"
+    },
+    {
+      "publication_id": 1493331,
+      "reason": "泰州罡杨镇三个村的渔光互补项目，与海南日报“三村”品牌无关"
+    },
+    {
+      "publication_id": 1807806,
+      "reason": "《新华每日电讯》刊文转载，正文无“每日学习”栏目，仅报纸名命中"
+    },
+    {
+      "publication_id": 532089,
+      "reason": "怀化龙舟赛与湖南省“我们的节日”活动，非南京报业P44平台"
+    },
+    {
+      "publication_id": 825967,
+      "reason": "承德市自办“我们的节日·中秋”活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 81484,
+      "reason": "第三十五届中国新闻奖目录，中国军号仅为摄影作品发布端，非项目成果"
+    },
+    {
+      "publication_id": 700858,
+      "reason": "第三十五届中国新闻奖目录，中国军号仅为摄影作品发布端，非项目成果"
+    },
+    {
+      "publication_id": 2083379,
+      "reason": "浙江慈溪徐福片区三村共富报道，与海南日报“三村”品牌无关"
+    },
+    {
+      "publication_id": 1939797,
+      "reason": "《新华每日电讯》刊文转载，正文无“每日学习”栏目，仅报纸名命中"
+    },
+    {
+      "publication_id": 2155118,
+      "reason": "“理响中国·图个明白”为央广网品牌，正文仅标题"
+    },
+    {
+      "publication_id": 88400,
+      "reason": "人民日报国际版“外媒看中国”专栏，非上海日报社脱口秀矩阵"
+    },
+    {
+      "publication_id": 608022,
+      "reason": "保靖县“三村三茶”乡村振兴报道，与海南日报“三村”品牌无关"
+    },
+    {
+      "publication_id": 211352,
+      "reason": "崇左市自办“我们的节日·春节”活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 1502697,
+      "reason": "浙江十五五规划纲要，看见为品牌口号、湖州为城市名，与P30栏目无关"
+    },
+    {
+      "publication_id": 1744953,
+      "reason": "“理响中国·图个明白”为央广网品牌，正文仅标题"
+    },
+    {
+      "publication_id": 1741317,
+      "reason": "人民日报国际版“外媒看中国”专栏，非上海日报社脱口秀矩阵"
+    },
+    {
+      "publication_id": 1796490,
+      "reason": "中宣部指导各地开展“我们的节日·清明”，非南京报业P44平台活动"
+    },
+    {
+      "publication_id": 108351,
+      "reason": "北京延庆四海镇三个村联合助餐报道，“三村”为村庄数量"
+    },
+    {
+      "publication_id": 1734075,
+      "reason": "“理响中国·图个明白”为央广网品牌，正文仅标题"
+    },
+    {
+      "publication_id": 1340811,
+      "reason": "云南剑川楹联村晚获评视频页，仅标题与页面模板，与南京P44平台无关"
+    },
+    {
+      "publication_id": 1881434,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1880820,
+      "reason": "《新华每日电讯》刊文转载京津冀报道，正文无“每日学习”，仅报纸名命中"
+    },
+    {
+      "publication_id": 1879969,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1876044,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1874599,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 490242,
+      "reason": "重庆“全媒体传播大脑”系本地平台，与浙江传播大脑同名不同主体"
+    },
+    {
+      "publication_id": 1873588,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1871919,
+      "reason": "中宣部等主办、江苏广电承办的端午特别节目，非南京P44平台"
+    },
+    {
+      "publication_id": 1808194,
+      "reason": "山西各地“我们的节日·端午”图片报道，非南京P44平台"
+    },
+    {
+      "publication_id": 1870560,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 2030073,
+      "reason": "青海共和县两镇三村公路报道，“三村”为村庄数量"
+    },
+    {
+      "publication_id": 156309,
+      "reason": "和顺七夕活动新闻发布会，地方节庆非南京P44平台"
+    },
+    {
+      "publication_id": 1954365,
+      "reason": "转载《新华每日电讯》数博会报道，仅报纸名命中，无“每日学习”"
+    },
+    {
+      "publication_id": 1947057,
+      "reason": "转载《新华每日电讯》天眼报道，仅报纸名命中，无“每日学习”"
+    },
+    {
+      "publication_id": 157810,
+      "reason": "和顺七夕活动启动，地方节庆非南京P44平台"
+    },
+    {
+      "publication_id": 933458,
+      "reason": "西藏昌都七夕示范活动，非南京P44平台"
+    },
+    {
+      "publication_id": 857305,
+      "reason": "转载《新华每日电讯》株洲北斗报道，仅报纸名命中"
+    },
+    {
+      "publication_id": 1537983,
+      "reason": "全国七夕宜兴主场活动，中宣部品牌非南京P44平台"
+    },
+    {
+      "publication_id": 1851981,
+      "reason": "转载《新华每日电讯》卫星报道，仅报纸名命中"
+    },
+    {
+      "publication_id": 1877635,
+      "reason": "内蒙古乌海七夕示范活动，非南京P44平台"
+    },
+    {
+      "publication_id": 1848129,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1847413,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1846641,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1845897,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1843810,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1842818,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 2268008,
+      "reason": "乌鲁木齐图书馆中秋游园会，地方活动非南京P44平台"
+    },
+    {
+      "publication_id": 1841001,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1840896,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1840755,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1840434,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1259050,
+      "reason": "云视网【图个明白】视频页仅标题，非合肥P31产品"
+    }
+  ],
+  "difficulties": [
+    "G1 类型纪律：9-3 创新大会分论坛发言集锦（doc14/15）13 位申报方自己发言/分享，按 R7 全部记 publicity，不记 learning；deployed 仅 doc7/doc13/doc34 三处真上线，且采用方均为申报方自身（applicant_self）。",
+    "同名栏目/同名产品误命中多：河北台自办“正午学习时间”21 篇（P21）、重庆“全媒体传播大脑”（doc68，与浙江传播大脑同名不同主体）、人民日报“外媒看中国”专栏（P06）、央广网“理响中国·图个明白”（P31）均判 false_positive。",
+    "“我们的节日”系中宣部全国性品牌，各地活动 24 篇（七夕/端午/清明/中秋）判 false_positive，仅当活动由南京报业 P44 平台承办或发布才记；P44/P48“三村”类村名与通用词误命中同样从严。",
+    "中国新闻奖目录类（doc18/19 第34届、doc39 第35届、doc41 第35届）只对“作品标题=项目名”抽 publicity（P21《学习时间》系列报道、P35“现代化 中国‘画’”）；P02 中国军号仅作为摄影作品“发布端/账号”出现，判 false_positive。",
+    "《灵感中国》《InXinjiang》栏目正片共 24 篇判 about_project 但 0 事件——栏目内容生产本身不记采用/运营/成效。",
+    "原文仅到月的日期处理：doc34“2023年3月”记 2023-03-01 并在 notes 注明（规范未定义月粒度写法）；doc18/19/32/100/101 等无明确事件日期者用 publish_date_fallback。",
+    "P58 传播大脑：仅“国内首个由媒体技术公司研发”表述，记 original_innovation 且 evidence_tier=claim_only；“已服务全国26个省份200余家”为累计快照（无≥2时点）记 onward_supply 而非 operating，与 doc41“25个省份”同 fact_key。",
+    "重报集团《理响青年》“累计推出视频超1000期、全网播放超43亿”属成效数据而非离散事件，按 shard1 同类口径记 publicity 并降 conf 至 0.7；doc100/101 为同篇上下版，R14 各篇各抽同 fact_key。"
+  ],
+  "self_check": {
+    "dates_in_range": true,
+    "no_enum_violation": true,
+    "one_row_per_receiver": true
+  },
+  "runtime_minutes": 14
+}

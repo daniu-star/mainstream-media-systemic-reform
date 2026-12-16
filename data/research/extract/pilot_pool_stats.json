@@ -1,0 +1,79 @@
+{
+  "rule": "project_name OR alias(risk_final in low/medium); pilot projects = P02,P26,P58,P18,P36,P35,P12",
+  "tiers_all60": {
+    "n_projects": 60,
+    "zero_docs": 21,
+    "thin_1_2": 16,
+    "semi_3_9": 13,
+    "ge10_docs": 10,
+    "traceable": 9,
+    "total_docs": 293
+  },
+  "selected_projects": [
+    {
+      "project_id": "P58",
+      "project_name": "传播大脑推进浙江省媒体深度融合发展",
+      "n_docs": 46,
+      "n_media": 12
+    },
+    {
+      "project_id": "P18",
+      "project_name": "《新华每日电讯》社核心报道“每日学习”融媒栏目",
+      "n_docs": 34,
+      "n_media": 8
+    },
+    {
+      "project_id": "P26",
+      "project_name": "重庆日报理论视频栏目《理响青年》",
+      "n_docs": 24,
+      "n_media": 4
+    },
+    {
+      "project_id": "P02",
+      "project_name": "中国军号客户端",
+      "n_docs": 23,
+      "n_media": 7
+    },
+    {
+      "project_id": "P35",
+      "project_name": "《现代化 中国“画”》全媒体传播工程",
+      "n_docs": 16,
+      "n_media": 3
+    },
+    {
+      "project_id": "P36",
+      "project_name": "“大道同行 丝路共鸣”中国—东盟友好传播体系",
+      "n_docs": 12,
+      "n_media": 3
+    }
+  ],
+  "pool": {
+    "n_docs": 63,
+    "total_chars": 446401,
+    "chars_p50": 2723.0,
+    "n_multi_project_docs": 10
+  },
+  "shards": [
+    {
+      "shard": 1,
+      "n_docs": 21,
+      "chars": 186092.0,
+      "n_review": 4.0,
+      "n_media": 12
+    },
+    {
+      "shard": 2,
+      "n_docs": 21,
+      "chars": 119627.0,
+      "n_review": 4.0,
+      "n_media": 13
+    },
+    {
+      "shard": 3,
+      "n_docs": 21,
+      "chars": 140682.0,
+      "n_review": 4.0,
+      "n_media": 11
+    }
+  ]
+}

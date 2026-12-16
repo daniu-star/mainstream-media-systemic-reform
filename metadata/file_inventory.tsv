@@ -1,0 +1,383 @@
+path	bytes	sha256	rows	cols	description
+.gitattributes	119	43dfb9b4fdad54d7a424bd72b9fae6f5ffc1f7f0421cabbfaa9f0690f4ab51ae			
+.gitignore	193	92ce6f0edcb36db4698bd86fe3c714d01102a5c95ae6d25197789bee70f3e215			
+CHANGELOG.md	1525	bcf3002742e0388663982449d28ad67dca70ac07a6c75b5368b82287994aca75			版本记录
+CITATION.cff	1188	852da376cfde8fd62961324d504fef105f7be72eda60850d7ed686e1decde0a6			引用信息
+DATA_LICENSE.md	2361	0e9ab01ad9301dc07a6ff720dc58d9a5de6daae82cb7a81bfcbbb42b3cebadaf			数据许可与权利声明
+LICENSE	1067	b6d22fdad6d9c057b6f4d61654ecbf58a5fbb26f358dc566b98d2417bab9d0ca			代码许可（MIT）
+README.md	12832	f8273a8493fb648c4cbd7fba86610e9be5335439ca89040f849346357e082cd5			数据仓库总说明
+code/README.md	1522	51d4283d70576206efb9c7eb8e4ffb314400a1fcda3ff06dbdee1af78753f171			研究代码（见 code/README.md）
+code/research/build_ledger.py	22020	fc8fb4a896a90f60296a10b39a67fd8498ab334a8b6897e5e1195d3904161c23			研究代码（见 code/README.md）
+code/research/build_p2_shards.py	5773	4dd29e78e4fe78ea0c58a5421618c0ab26f45e9d0c2bee34a81f55227905fe32			研究代码（见 code/README.md）
+code/research/build_paper_full.py	8500	64c7b6fc5c783faf56b3a64cd28d505f3bf7693dacfc79411d7f2c4a1f8ab30d			研究代码（见 code/README.md）
+code/research/build_paper_v2.py	8673	83cd951c137ee4cff504b766b84b3ccc07db3ca3dc723f15a6db4d30c7ec060f			研究代码（见 code/README.md）
+code/research/build_paper_v3.py	6999	3ac9bc2c3ddd8bc4b40d54d66e631f81a85f9714499b7672f9920faa73546496			研究代码（见 code/README.md）
+code/research/build_pilot_pool.py	7466	2dec78497c911edb9ae0df8eb918610798c2a717a6f0d0afdff69ca24c529d48			研究代码（见 code/README.md）
+code/research/build_pilot_shards.py	2672	bde27ab87557da5fff5c934c025308bb97c5bbb5283cc119b1a2c84fae99215d			研究代码（见 code/README.md）
+code/research/check_citations.py	3628	fdb2ab9a2e740defc88323e5e5786b95733fda6db6fb7e96615e15b80ff1d52e			研究代码（见 code/README.md）
+code/research/docx/build_clean_docx.py	1405	89e271c6af53d710334e3b6a4d0b04c18e531184b834f006ac4625688a12b586			研究代码（见 code/README.md）
+code/research/docx/build_revision_docx.py	12139	e0dd841f627a5fcbf3ac972a900045f8230c7f59a8ee8043e05391b59933890a			研究代码（见 code/README.md）
+code/research/docx/build_sample_table_docx.py	3087	2b4ca44590f77c3dda0dd0d7278c727fca1ca016300145d1a76c99b0d10af180			研究代码（见 code/README.md）
+code/research/docx/md_common.py	21611	8a51ea6881f6f38ad8297efea630e3b40c61d72491db3d6cad7b0a84fa4ee149			研究代码（见 code/README.md）
+code/research/docx/verify_docx.py	22243	127539a44e4ffbfaf6193c95de97ba4768a3cef833e03fbc476b41a4bd9bd6c0			研究代码（见 code/README.md）
+code/research/f1/build_pairs.py	14581	ec35d5332a0925a64cb03f9645a25df57b580245a5bee7eb96062689ed19848d			研究代码（见 code/README.md）
+code/research/f2/track_events.py	16694	02bfdbcbf2785d29fc305081d163c532f7a87f9d915a5775ac4043163a419bff			研究代码（见 code/README.md）
+code/research/f2/track_events_v2.py	26193	10683941b7712c3c8edaa2ee1543fbaa5fb1932773489ee22be6201a7f59f6e0			研究代码（见 code/README.md）
+code/research/f3/paths.py	13723	9a37d66a7d5060062b5cb1edc7db19f8d4822d4706528a9c5ef5aacbff54aee6			研究代码（见 code/README.md）
+code/research/f4/_append_r052.py	2798	d27f8e88603f86bd188257d5add34d6ade07915dd1d64022abc4f93869abd306			研究代码（见 code/README.md）
+code/research/f4/build_provider_edges.py	15562	3742dc029a6906e1cacf8e1229243d432504f76c967f7664dd444c59c07dbc65			研究代码（见 code/README.md）
+code/research/f4/f4_verdict_build.py	16280	571e4f369ff675a31faa77efb028663a0f413440be6d82dca29995b9e26aaafa			研究代码（见 code/README.md）
+code/research/f4/network.py	12273	2bd30fd4be23cd9997500d6c4105f1832e6964f2b87ea3e4d04898c4a634b115			研究代码（见 code/README.md）
+code/research/f4/provider_lexicon.py	9052	0a030eb5ac23e39714d63f319492c29be4ffd6e1736ffeba38a15e589262413e			研究代码（见 code/README.md）
+code/research/f4/r2_strict.py	11171	63b2e9247956b35c45a144ecac4bfe33f10e5d28e60eb146562a18f5e698c782			研究代码（见 code/README.md）
+code/research/f4/r3_subject.py	12105	1c8929ee07a5e16cc02c743b86540c5d4754c63c38be8a7efc823013e9570849			研究代码（见 code/README.md）
+code/research/f4/sample_edges.py	6139	9ea0d405b97ac68075f3b544affa6b8655d961a113a1f3696dd3b4f7ec6491af			研究代码（见 code/README.md）
+code/research/f5/_probe_rule.py	4035	65e7b99494c860c4e2981525bbbf8d2ecc00c334bec03e3c1fe97ad9be286cce			研究代码（见 code/README.md）
+code/research/f5/_probe_rule2.py	3210	62ffbd13e773c9e427b046985864dbbb1c1784c3ac146d29756571977fd7562d			研究代码（见 code/README.md）
+code/research/f5/_probe_rule3.py	3322	678479ba32fa9ab221a30b858889075e1959aec24e724271114eb14256747ede			研究代码（见 code/README.md）
+code/research/f5/build_rule_layer.py	29521	f33fed6344958d05d1e59d4bbf7a4930640124bf93d66f7c085209a863e2bfac			研究代码（见 code/README.md）
+code/research/f5/judge_precision.py	9946	9c4d14d51635d628da6235526eb3ccdffe53c4f953ecd529eafc7a2095a072f3			研究代码（见 code/README.md）
+code/research/f5/make_precision_sample.py	5727	e7b860d164ac2b4e3b1a1b5d3ea983e6fdd4379af861c2e2b79bbe3e938a2d40			研究代码（见 code/README.md）
+code/research/f5/make_random_sample.py	3300	e1c8f9a86e732de1257fce07cdd721773ddaa83566a113a810fff3d11f112df5			研究代码（见 code/README.md）
+code/research/f5/panel.py	17947	3aea88a1c5fea4eb38bae8557dafd9d9bd535b3a54b70e5d23bfb1fc314141e5			研究代码（见 code/README.md）
+code/research/f5/panel_build.py	13378	6ef9bf858c1b3da37806215a899d3fdb401ebdbe974c4c27dc26e28947dab25a			研究代码（见 code/README.md）
+code/research/figures/check_fig_spec.py	11953	769575a964a4e957f2200b4e9d82fb5e55a36a015a78eb57cba08414f5900594			研究代码（见 code/README.md）
+code/research/figures/make_figs.py	20315	c754a3ba50699a454c3581b08d44f338c165f5430dd1eb72ad120e8ef21ae982			研究代码（见 code/README.md）
+code/research/ingest.py	22004	32246e7b4871358983aad08743aa23453cfe51722f6a89f4283c0c8271a8458e			研究代码（见 code/README.md）
+code/research/judge_semantic.py	8600	c9e6e23376eec53a8baf4f5e6669fe2e6fbc2f8bcf5cf245875a413560e5d222			研究代码（见 code/README.md）
+code/research/ledger_schema.py	23707	a1fb9c533f59d50dc22ebd860c0f2884e099b5cd2b3642b3339c74de271d72b9			研究代码（见 code/README.md）
+code/research/llm_rewrite_sections.py	2689	b4627c1ae1e4b1be0ac224f1219482c8a6b7ab9efad2badfaa283bf223d02713			研究代码（见 code/README.md）
+code/research/llm_write.py	4350	cbea2f43a9959763991269f7f1510dd52c68430bf7272b0618d1dd2a1b8b4893			研究代码（见 code/README.md）
+code/research/longitudinal/__init__.py	80	ebb40d175aefbcb378d02d31a43cdff28b79c9195f104a031cc4700f766b763c			研究代码（见 code/README.md）
+code/research/longitudinal/calendar.py	10652	5f26cc754689e383f304cf693e6b99e4e4ef79e0d8d804fb541c6c2ed1293962			研究代码（见 code/README.md）
+code/research/longitudinal/cohort_windows.py	9176	4779b03d3ae1ec59fa4f3df3cfc31ae22feacd56ac6d4695364d18d73196901c			研究代码（见 code/README.md）
+code/research/longitudinal/coverage.py	12879	064b6c7ab80628443fc6143084a61e5a700501a597d26d7163e8bd0d8e465cfe			研究代码（见 code/README.md）
+code/research/longitudinal/event_time.py	7510	9f9b9c3da418adbcb1b3dfe2c6b77f8ee4394c268d34ac0807eeacf677badac0			研究代码（见 code/README.md）
+code/research/longitudinal/manifest.py	4395	2bbf90f28f281e9c0cd5420c6020a9819b979eccc9566f9d345ddaa35b3ccfd9			研究代码（见 code/README.md）
+code/research/longitudinal/network_periods.py	7232	e7e82d1160bb605a74feca33dcb76da492584bd07accc352f76f429f580cdf69			研究代码（见 code/README.md）
+code/research/longitudinal/org_panel.py	29002	8d72d70e151aa7eda43ce8e04428dfd5ae0506d4c5662b737fdc6dedc0294d43			研究代码（见 code/README.md）
+code/research/manifest.py	12790	2b5e805f9358ecdc6d1dd322555f621887ec759ae77b6f51ab99be1a9139e376			研究代码（见 code/README.md）
+code/research/registry.py	47484	7b5665dcc293a346e8e7290d20641891fdf872942462d3af87c883e39df0ae3e			研究代码（见 code/README.md）
+code/research/resolve_receivers.py	29643	9d2c56b9d947dfd023b6ef4f229bc5e84625f7fbf8d11e3f85208b0f771f2845			研究代码（见 code/README.md）
+code/research/retrieve.py	73171	607911ebd57bffcec81a08be85004372e224bdacf5d393158201e67b6f9a2eb6			研究代码（见 code/README.md）
+code/research/run.py	6412	68462abf34b38a19533ef02894798bac92e2194f47f89af4441712613be89d68			研究代码（见 code/README.md）
+code/research/style_check_v2.py	5750	f0cd5676381e89994dc0e9ff65dd17fce25918f78c0cde56ef98c843c35d1295			研究代码（见 code/README.md）
+code/research/validate_events.py	9577	12612bc3df073e2d4925c97b94ccc3b8358bcd0f231feecd67aaa8cc27f9118d			研究代码（见 code/README.md）
+code/research/validate_facts.py	28823	5c3cb81d3ec023932fe4c310e1cefc2feac9de337120555a00679f864d07c486			研究代码（见 code/README.md）
+code/tests/conftest.py	332	b74f2e9cc7c0183bd0f97a1b40d4f8731f23267639f5825d6fc5970630283b6c			研究代码（见 code/README.md）
+code/tests/test_ingest_contract.py	7812	d4eb71e567ef3ef70acb44cd75dd049929da3e74b9cfd9a35556e2d6549bb70a			研究代码（见 code/README.md）
+code/tests/test_ledger_contract.py	18375	d8b99a8bbef7e97e5e3525b43bcccedbe95fe4a5624e92bddf83b0a84fdf8868			研究代码（见 code/README.md）
+code/tests/test_longitudinal_calendar.py	6703	685f29e72b853be9390e346eb921d6705a42bfad840715c96234f645a4d92676			研究代码（见 code/README.md）
+code/tests/test_longitudinal_coverage.py	6325	74c4d3df487c9251da4581c4a243722ff2d50bb9d388183710d8435de0493784			研究代码（见 code/README.md）
+code/tests/test_longitudinal_event_time.py	5845	ec96b3af12ac9714048740e0eb1ac6219c8fddf15dc3b4d59298f6596d7ea769			研究代码（见 code/README.md）
+code/tests/test_longitudinal_org_panel.py	8856	e3e1c2e8f4be651c48618c599645662b01e040e1cf4d9a7cc9d9db3fec50fce1			研究代码（见 code/README.md）
+code/tests/test_longitudinal_windows.py	6867	f0fbcf8ddb498712bac860209e55de8ab72c645eadd87f1c75b2efe4e1639505			研究代码（见 code/README.md）
+code/tests/test_registry_peer_contract.py	6014	a96a79252c1ecee9099c9d0ba119e29245d0149b0a0510ddc3754148b08cd6d7			研究代码（见 code/README.md）
+code/tests/test_retrieval_contract.py	4733	5ce2a69ada6bb19940b7f27d8c8b335a2fdcef1a074fdb9fbdb3ceda6a3aad93			研究代码（见 code/README.md）
+code/tests/test_v2_caliber_contract.py	8317	94697dcb571fd874aaf2cae20d26d5aef346dd6384e7b57d5170030d95a45d3f			研究代码（见 code/README.md）
+data/README.md	1523	adfa99fe89b115f2866e302ff2bc7b406d085f5205d407d2fb8197f478f4e5fa			
+data/filtered/去重组/duplicate_groups.csv	13442608	82f6d0915affd6d953f22c0ba818629e6b530ed7cc1eebcd635091693504d8d0	92752	7	精确同文组（5,792 组）
+data/filtered/筛选数据.csv	97118916	fe3f143a0ed7013b77686565f950ee005ddf3d16b8027fc900d31b4d4a57f613	6716	25	主题筛选正文 6,716 条 × 25 列（含 body_text）
+data/filtered/筛选数据.parquet	21050945	b104fa7985eb5db5bb4def2ae11e28071457ba86166ab096f781c95795015e90	6716	26	同上 parquet 版（6,716 × 25）
+data/filtered/筛选数据_精简.csv	4484516	98b8d4bb340753c587418545ba67bcee5449d1fd49387095c87a9bf0f2324042	16538	22	筛选正文精简版（去掉长正文）
+data/fulltext/README.md	3565	f62a4419f50c1273872763a6a36f06bd1fc7dc783c30a1d7128f6297d38bb841			全库 222 万篇正文（Release 资产）说明与还原方法
+data/paper/build_report.json	283	5da9f9d9548099998823a574ce44fd6c77494d65ef5c5bfcb04491c4384fc921			
+data/paper/less_ai_tone_detect.json	7500	5dcc74c776f4e2c65dd37151557b03e3c4fbfc4d1fd2d63467293e745c5ec6b0			
+data/paper/style_check.json	2339	aa2ff27b46392fdb86e10f6c3694ddc84e9b80276a3b69516683d485698fc184			
+data/paper/分稿/00_摘要.md	1682	fe9aea1b478b8938d6678eabb64fbb8d9f9812c48b7df692812dd8f2eaad4727			论文分稿（Markdown）
+data/paper/分稿/01_引言.md	2026	f4aa5e9bb627283675dc9d1ca0fd1939907b63148eb0029702969988c33ae272			论文分稿（Markdown）
+data/paper/分稿/02_文献综述.md	10306	fbefc36df2bd8218fa0155741a359d2f858ef0f56f8c53bec919b4bca83d8b82			论文分稿（Markdown）
+data/paper/分稿/03_研究设计.md	6638	6eedd0673720f734bae63b4914adff6f9c2ed1a6c3781cb1535579e5b7268f08			论文分稿（Markdown）
+data/paper/分稿/04_研究发现.md	19505	26ce03c1dd958b0e95be19db61ec91b44d59a4035b94e37a6cc738f03e9c9d68			论文分稿（Markdown）
+data/paper/分稿/05_结论.md	5108	035d9f41a8822d36c838648061782dea3524be822910d73a8d706067c13c6e0d			论文分稿（Markdown）
+data/paper/图表/README.md	7866	9a8886c91b25d84b7709c174078ed08b486ac41f56f0181756f598c600568c1f			论文图表（pdf/png/csv）
+data/paper/图表/fig1_data.csv	417	a94c0d58d99559e17ad5e641a0893dce34b5ecd5d701e7ee2edf93c91719288f	10	5	论文图表（pdf/png/csv）
+data/paper/图表/fig1_event_composition.pdf	50843	fb6b1bf15d09a45c4203b8262ceccda8f7fe5f37fe5045d117d0aa6e8fb6c1d1			论文图表（pdf/png/csv）
+data/paper/图表/fig1_event_composition.png	143577	bcb088305355f82bd768141c581aeb6c689c0e77323c7175b849f8640de7d186			论文图表（pdf/png/csv）
+data/paper/图表/fig2_coverage_drift.pdf	31351	81447ab251c0430f62754f31809f578746c58948e6965978c72424ba9b1317c1			论文图表（pdf/png/csv）
+data/paper/图表/fig2_coverage_drift.png	135583	77eab7ba65aaab8a8227e215b4f7ccdc2ebf31d1ed4915a74382e91743c72f91			论文图表（pdf/png/csv）
+data/paper/图表/fig2_data.csv	688	447a2ff015f8ee726265396f53147f9d1830d767a541e5badf22666719103c81	34	4	论文图表（pdf/png/csv）
+data/paper/图表/fig3_data.csv	841	dbcc0472a2baf9af13770e1ef550b8783d989810503bb5f8e932e5dcca0eab73	11	5	论文图表（pdf/png/csv）
+data/paper/图表/fig3_f4_funnel.pdf	46277	c1cb69ac05cf4ccd1d8903f280dd8dde462d48fc1f44b4da960b82c2b6ce3e50			论文图表（pdf/png/csv）
+data/paper/图表/fig3_f4_funnel.png	177208	5eb7b28d7f9a37b82f3984bb6ffe274bf2f500f223c1b764ddeb98d5db608f34			论文图表（pdf/png/csv）
+data/paper/图表/fig4_data.csv	1341	d516989014b6bbdb9efcbb11a6b60f315aeb9122fc4ec1699a0fec5e8a71853b	5	6	论文图表（pdf/png/csv）
+data/paper/图表/fig4_evidence_tiers.pdf	83717	57335b6db4208b3c38616aace37249b1390a1f577b62850d0ad2bb084dbee91a			论文图表（pdf/png/csv）
+data/paper/图表/fig4_evidence_tiers.png	388324	2fca002517166ecd839caa7795264d442c0cb4642ad994e6311e9b35750b846a			论文图表（pdf/png/csv）
+data/paper/图表设计方案.md	50169	734599177306d7bc0d4987225e9699a56a8c013e649e4b5b2468d668b879a7ed			五组图设计规格（SSCI Q1 对标）
+data/paper/研究样本表.csv	1783	9be750b3a07a949d48960f54e61c41450248d02f9d3ffb0efc5763d14da9b1d9	13	5	研究样本变量结构与各层规模（表 1）
+data/paper/论文全文_v3.docx	72309	6a24fee6bc15f38a9baf00f4c9804dbcd18a84cde5cbae08b899fae644f62e88			论文全文（v3，Word）
+data/paper/论文全文_v3.md	62739	d7b476b5ceaa49bbdc68d8066ed999861deff9705b7617a30c7bf360118fca99			论文全文（v3，Markdown）
+data/raw/README_原始交付包_v6.md	6052	edcf40e83b36db64ef87164a3fc1d0b4890bb9b32e0aafeb6e11f4dc601ca524			v6 交付包原始 README
+data/raw/_as_delivered/全库统计_按媒体_原表头.csv	21904	0eaf5aa0c97b2f272af6d3f0c034867c11bcaeb82d6db75cdf024b8d0adc8769	199	11	按原始交付包表头保留的统计文件（用于对照）
+data/raw/lexicon/systemic-reform.yaml	8534	3d53accea5d49bdacce0861904293dae6f9d377e8864b8147aa225a338f146de			主题词库（系统性变革，yaml）
+data/raw/manifest_原始交付包_20261123_0345.json	1975	1b061f9f5632c689e7bc077214f7d35870336fd01584cc08bd1962ea944a1e30			
+data/raw/manifest_原始交付包_v6.json	19287	cfafc4b1cd209077fdc76a2fdce1aa6950bc1e350e93cb3c74b3d5a03dc68449			v6 交付包原始 manifest
+data/raw/media_199.csv	25775	44b12a2033625b97aea821430ed038bd686adc76b51e4d65fe80d20df09faf66	199	11	199 家媒体池元数据（media_id、名称、形态、层级、区域、省份、纳入理由）
+data/raw/pipeline/emit_topic_rules.py	9865	31fe47d57ddcba59bcc68ac028dd4f8ee9eef2847c9b53964b115fdab463bbb2			主题筛选/交付导出脚本
+data/raw/pipeline/export_handoff.py	30124	94ef6f65ddf7bcea39aa361d176c71d6f542995847f977528c6a0e9f8143e1b1			主题筛选/交付导出脚本
+data/raw/pipeline/label_topic.py	6882	5a596fb1c08d4347e90fb753a811d6c128f4e8523fe8ddafab8a23c830f54e99			主题筛选/交付导出脚本
+data/raw/pipeline/topic.py	16930	85bcbffa58b8e6311b060eb01e748ef5324e9717ff8f6cb1c023f9f1e6642393			主题筛选/交付导出脚本
+data/raw/samples/样本_A.csv	10660	cdfca6b9ad68ede163636a1e6f69d79d5ec1cc4b222f4e473eb8b7c4f35c077b	50	8	主题分层抽样样本（A/B/C/W 各 50 篇）
+data/raw/samples/样本_B.csv	10260	273a3cd8432348715a5fc3d294a99f08d958ed1d897ab2de6432cda7fb793acb	50	8	主题分层抽样样本（A/B/C/W 各 50 篇）
+data/raw/samples/样本_C.csv	10894	606cb0daf3d6ff3b731813a258e6fbba03ceac7ad33e9c73f65506a63dc13726	50	8	主题分层抽样样本（A/B/C/W 各 50 篇）
+data/raw/samples/样本_W.csv	9621	d88c39bda594f7c1ba3508d0a84237220598887c341d70687f5ac9c274b29d37	50	8	主题分层抽样样本（A/B/C/W 各 50 篇）
+data/raw/主题规则_v6.json	10868	729911f302ec9a179cc91dabaf3bc04445b34bdc3fb38cd9aac472564108ed28			主题筛选规则（词表与匹配配置，v6）
+data/raw/主题规则_v6.md	4673	a8dc13cc44181db315f41184748b34e0a275b1fff260ca9d3b9c2d90c03f5177			主题筛选规则说明（v6）
+data/raw/全库总量统计.md	2807	5040af976c92817c0ab673a85a53d862534134e054098798c0d6944a3338b90c			原始交付包所附全库总量统计（含按轨道/层级/大区/月度）
+data/raw/全库索引.csv.xz	42259404	8361f564e0b01f427f8f75dd568ff581146bd4fb8e0629251934c80d68a56c58			全库索引（2,220,249 条，6 列，不含正文；xz 压缩）
+data/raw/全库索引.parquet	78276555	55fb76b647fe07bc294aef6b9610853c40565f944e78159f5a23008b60df86a1	2220249	7	全库索引（2,220,249 条，7 列，由交付 CSV 转 parquet）
+data/raw/全库统计_按媒体.csv	21904	9e3e6172a95affbba366e8a2936a189b0f14c98ba1017e2636b16bff00a768b7	199	11	199 家媒体逐家篇数、有稿天数、首末日期、站点（表头列序已修正）
+data/raw/全库统计_按年月.csv	659	3f8c112d88e693d663ba4e1fb173798232375f3c60aa739285db079ec09b9366	34	3	34 个月逐月篇数与有稿媒体数
+data/raw/抓取任务状态.csv	2356	4fcc4718a30cf9de86912f321910f77c7e8d3a65a522359475ea45c1597e56bf	40	3	采集任务状态 × 最后错误 的聚合计数
+data/raw/统计_筛选结果.md	5568	5d29aa349afb1f569d9e42b58c682ddabf85eb4055903c07b8a8d1d680911abd			主题筛选结果统计（v6）
+data/research/audit/_alias_precision_stats.json	2386	027317d78bbb51d335a0c1c41502f99f53dd76ed2a0433137bcb0960b126fb26			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/_alias_rule_eval.json	3699	32a9774dc75e5d55f78656311627592f6e7ef1e35c4eaa0c9e96773fa2df5507			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/_alias_rules.py	6317	1875c87f85f565ef315376cfd1c309be9757cc945dbba8d3f2af4658a18c1cbb			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/_build_alias_precision.py	9936	593ad49cccf9bcee039892f87da10de186079ec9af214ec29d7f07cc5e0e14a0			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/_evidence.json	199796	95f563652d9d6f4fa09daeaa6c3d12410ff2d4e61febdd134806844b86c96717			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/alias_conflicts.md	35395	5f0d3fa445dc79aa06e458582b81b3e664ac91764aa167d23b2ba00ae1ad98d0			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/alias_precision_judged.csv	78326	ea394afb454bb454570a26e36f79ba66b3ed741540671748f1d921f05c693b54	50	20	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/alias_precision_report.md	11825	42aba877e0a82432e2f9516e9578c48736d0bc70da9fdafeb91cd450a1532630			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/alias_precision_sample.csv	71856	5e45e82c62d5147b882249045ca87ebc9943c93730f82aa92ea6ea56648d9103	50	16	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/capability_check.md	4288	8da1718bfdbdcf3c854c9e8dbc7da71986e8b3670bf707cad0e9ff82e0856759			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/capability_check_v2.md	7362	06170ae77f174f5e7bc933f882f0fcd88e27a0ea6ff47785c3fde8706cae33e3			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/capability_stats.json	4339	045145463ef415bedd345150579aeeff5fb6d91ac8bfd93badd87c754ba8755a			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/capability_stats_v2.json	5621	1ae01febaa82b6a8fea0170362979b764848f75e6ebaec6c5ede17a4defbec21			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/ingest_report.json	8127	4f1fc587fd643653958768dad9630fb76b4385992dc98ce5341d08548e650a76			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/manifest_staged.json	20742	b6dab2620679dfb0eb46f907f4573469a5aa3befc9cd18465f1a5213c2524194			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/peer_cases.md	17342	2b41eafe02d7520804a6fa19c5362edc9969ea847349b34abd4fc58f244b74b6			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/recall_judgment.csv	19387	7bcc6d1401ffcd0cb75af3c70b36e4a9143fb57761b6e2b0f3245a00523809e1	100	11	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/recall_sample.csv	2383400	a795ffe730c05f5700636b5c90041ee8d5f6e9593e7bf9cae50c0108c1cf3d44	100	8	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/registry_report.json	2957	299a508f5d7ddf2773bc89143d26f46676e6bd07eec697a66778e282ac551bca			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/retrieval_lexicon.json	2759	86861481a31f440d0d3a3711dc8eedd98b93104d91ecbb9c5abcaff301266ed2			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/audit/retrieval_stats.json	2225	cd326a80cab014efec954babf2d045e8ebd0196a91736ee65073c5465b29e5ec			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/config/analysis_plan.yaml	130234	7d0b29269ac1712a81c72f8b15e110140f0798ca5b2becfa4622a92fad757b34			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/config/analysis_plan_v0.yaml	5276	5d4c0a1bbe5dea2db3af33929895a20e255a5bf635217f31840e28274db4c8b5			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/config/frozen/analysis_plan_v2.sha256	105	c263f8febeae96c1aed44a7e176da1ac2472d2544f331bb26584073b6de77322			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/config/frozen/analysis_plan_v3.sha256	105	83351d7e9235e62a45b242e8bc03e1cbe3555322f6a26f0509f5d8de32759157			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/config/frozen/freeze_checklist.md	18462	ce0ff542696ac241a784d7ba4a31076ab071b5d641de778dab81a6109c2a943a			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/EXTRACTION_SPEC_v1.1.md	9736	9b65178ce3f07f57bb9c17d14c6b188d554f738387ddb4a9d80e6d0a90938abb			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/EXTRACTION_SPEC_v1.2.md	6606	cca8d3b6847f50dda243aacfcce0a28f65be93271e733a07dc0e5d73ea08ddbf			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/EXTRACTION_SPEC_v1.md	6985	0d44c02d2e3852cc4a5a2eea49da53d7944672707e196fcb421b206c7d0cc2a6			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/doc_level_shard1.jsonl	30468	957e07f580aa50171f352cb3ba029ea5b54a3a3102276f2fcc446080ffc575eb	101		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/doc_level_shard2.jsonl	30908	0222bd35f23934383374a35fa75c3c67276602381a33a0e5ba8e6af9c3f75f3d	102		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/doc_level_shard3.jsonl	30908	3bd57e453fae767343b5006b87b0a5b15e6df8e04f35633f1c497333eeedc4c3	103		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/doc_level_shard4.jsonl	31265	8f95e756d07ca057961efb09bb66c1158dc051146c85575c57f0ba4b18f5f335	103		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/doc_level_shard5.jsonl	31085	7e3da34aaa5868e7f848bb0ea7a03c04ccf95539cf8197cf1e2578abc326cee3	102		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/doc_level_shard6.jsonl	31425	2f6a68be959991c04a188e546187a46572ad9bcb9f0d003cba992ab115656bff	103		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/events_shard1.jsonl	32110	47c6bff271b9ca72809868f692527118fce3d492df19e85258f2becb164f208a	37		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/events_shard2.jsonl	27192	2e8420f8b5921f39e12da065f089cb3bc2751084263cf66a5aec19f0fd8ff93c	31		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/events_shard3.jsonl	22358	23aae2ce34413f52469b689bb69b453165c33770375d0941158e24f23c8aae98	25		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/events_shard4.jsonl	13132	fb7bea5a6eec914536b68d92e93efac3e0b18cc8b2d07cd9ed006fb46b0a98db	15		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/events_shard5.jsonl	19962	f3e26a7524dea3eb49996143710fa3c086f5ffbfc9cf9c0c03fe8c6b7e273eeb	23		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/events_shard6.jsonl	26885	abdeb6ef45222b11ba4445e37b3fc6635032ffa3bdb298a3f4c3d7946cd417d1	31		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/fix_report_shard1.md	8329	ef4d324e44f33dd015c0c4cc4430b2c89e86960572eb33bec0fc77d00c407b8a			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/fix_report_shard2.md	6813	bb525e14b0179984e3f4ebab4cbc57c53f7c9149769da479fe666b715df23d64			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/fix_report_shard3.md	5082	f9baf8b7e5d44f85b561e8b1f5088a8bc3c7dd2e4792c41340720b571871c783			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/fix_report_shard4.md	4035	4d6ed33235663f48c02d2209ac2e7b78b4afe47f91723ae5957c6b64567569f7			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/fix_report_shard5.md	3979	228caace14737522543e23d994aca5bcc50c24e65149851a6012f45f79e8d1d1			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/fix_report_shard6.md	4695	62eec3ff98597bb49d45c38e45c48a0e3cccdcf1139b75002032e03906e794f3			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/p1_project_ranking.csv	5929	332ac216f067b6a23a8cc3f28fb884028f0cd504e6420e90388873dae70179f0	60	7	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/p1_project_tiers.json	5905	d3ec88fee3f157a8632f942376402a3b7059ceed85b437e93acdcd100fb197fb			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/p2_pool.parquet	1338072	8f13dd59d5d338da7de467f9e25a6ca01e43c2e40b04857463dfa5243d61df8e	614	21	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/p2_pool_meta.json	1230	85238329227b5480bd0cb6844acdf496310e11a97035fc795e12edea56da6636			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/p2_shard1.parquet	262492	fe377bff0f382c35d1a8fe432220fc0c97c9fc97c338cae7748a7ad4f08bfb3d	101	20	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/p2_shard2.parquet	285044	488285d143aad8ff2eccb513e754ef3edbe4b2485f5595dd9e94793af34fe7c5	102	20	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/p2_shard3.parquet	300568	d07db51082efd6e6cae3a473310e9e47ee527fe00407a3bb38d718497953cc06	103	20	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/p2_shard4.parquet	299252	c9453f1cca9160d30d7c7c4c609efa8c4eb795cc80cc76488785ecc40c68ac9f	103	20	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/p2_shard5.parquet	254614	8124108577def743c9f8b136851a0694ad43cccc054be1d21f94a48d627f97f4	102	20	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/p2_shard6.parquet	288352	74d942ed22cead8d2ba8f5a3998f09ed22841b51da847e1fae393ae6cb8409c2	103	20	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/pilot_pool.parquet	813539	d6c2b85589c14c47ebab0d57f18beb55e51adb611a97d644ac12e580befdfd71	63	12	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/pilot_pool_stats.json	1815	d08376bd789c4a363b2fe97f620adac0a253f0df244a8a53772c975003b90867			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/pilot_projects.csv	666	7755e67cf3a9683e48a9e1ac4dc9e5cd9cb5701f82e93fee60feded352f5a6c1	6	5	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/pilot_shards.parquet	814027	1467e665d3d6a5a1efd56b6dd0d251c414443a46e7bfbe43a1b355eaf87f73d7	63	14	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/pilot_v1/events_shard1_pilot_v1.jsonl	7926	233d6b361653bb676228eba1b56ef74391713fa90298fa2efd258f7dd0f9f504	12		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/pilot_v1/events_shard3_pilot_v1.jsonl	13812	bfef32bf79d065b3626057c4306b5becf1662ac03d9f2346a6f61c93f76a6da1	21		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/pilot_v1/review_shard1_by_shard1_pilot_v1.jsonl	642	342440b9905b56e67bfe252f46d00d4d30255b901af67af57169d41a1daf4f14	1		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/pilot_v1/summary_shard1_pilot_v1.json	3738	f992662b4a09c15aeb027a823dbd8b30eb2c4597f381ab16e25d7baa462493cf			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/pilot_v1/summary_shard3_pilot_v1.json	3373	c995c09e918cd274f860990937cc5aa7532972dfbba1b40b7c300b8c4741ab69			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/review_shard1_by_shard1.jsonl	642	342440b9905b56e67bfe252f46d00d4d30255b901af67af57169d41a1daf4f14	1		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/review_shard2_by_shard2.jsonl	612	4eead847a10e168eb01541b8dfd1ed4c8cb83700ae8a404093ec033316203957	1		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/review_shard3_by_shard3.jsonl	1928	a29bee0b3b8119f5e0025da383ca9ded8719d3fe3e0ef90ccc653871a04c2e7e	3		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/summary_shard1.json	11381	288c806b1483a7107ec27338ae14b568ad8772aae534123c055004f2dca71a38			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/summary_shard2.json	8896	ecd711221ecfb739aaff56c8ee0376b350693e3a45c6e7df271035638a05a14d			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/summary_shard3.json	13385	c5e1386351e0cd1e2538fa06bf1d2907d601429f48b8b4e5f917cc26a516ee3d			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/summary_shard4.json	12570	f7499e30718542a10ceda71f0ae248d07161246cc3609764c57b05993e020085			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/summary_shard5.json	12624	94b053a2b00aa16b25219f60cf6f827ea7ef4356bb4492416c19e2b472ebb4f6			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/extract/summary_shard6.json	12877	13dbbbcc2eef570b5801c14cb2c4e3e31fe91386dbce31ec5019c6a051a17a08			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/KNOWLEDGE_ITEM_SPEC_v1.md	6358	f461e5fd69bc006f6e45ad97bd16531bcdca7d57d1b932e1c492acd211d62099			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/build_items_agg.py	27134	4dd060124636178efb6e978855a71697ccd600f8e362f1910a5bacd6f140f2c8			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/doc_summary_shard1.jsonl	9751	b6f68abc772f51f33f31e96e3512b67959f4e2c7e2ab9f865d4d5d60d611e93d	54		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/doc_summary_shard2.jsonl	7838	732d6bb6675896fb19856621cfb9512374ee8aa221108d0fbbd3b993dd2a2b71	54		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/doc_summary_shard3.jsonl	10871	aa72b2448ad0823056a40defce1f19b3ed8aedaf2dd9c11bdf2cd8d0e0d1c17e	54		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/effects.md	3815	367c12e20ace8dd8a46991e70fc09922bf9201103fbad4ba19dc2ea514aa9efe			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/f1_by_project.csv	2045	b2399efe91451901bfeae55cd59065ef5eefb53051344bb8676587091cb7d8ed	26	18	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/f1_effects.json	5875	10f0f198bdf11cbaf8b1bf4359944644e4360b75f42a5b25cb196353b34a84af			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/f1_items_agg.parquet	38464	e82c298c5bfde679829aec9e55bb63a108c3262753c4eb1634457b41a6357543	230	18	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/f1_pool_meta.json	771	44d23014c8f6c13ba40d6e4d8c51c180f95b456e67c19505625a20e07d9bd2ad			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/f1_shard1.parquet	147595	207ee1c821c7ed9a4035d3ddad3d039b2c9fd995fecab2567b65647d69c7a0d0	54	9	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/f1_shard2.parquet	160091	a2d29728e5093c459ec830d6326ee48b751a53115a5944e8a4d3cf222869ce8c	54	9	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/f1_shard3.parquet	158859	ded8b0a0fc060364462d7e1ddbce64d2e9106c21d4b83c9e2772f733af184f44	54	9	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/findings.md	2756	372598a5bb742bd87fc8366c5888150a69fc666559fe33af7c38231b04c96c79			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/kitems_shard1.jsonl	47949	c6df8651e780824192f72587414f2b6d08707f82ff15ae2fb9d34d5e5b583e45	91		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/kitems_shard2.jsonl	27679	0aa33c356274009321d480fb54ba749c74317a5934af3bac15416f4222db379a	59		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/kitems_shard3.jsonl	45317	589b2e6c24c85cc64fc35373076ad670a547bd1fa3fb6cfc0e721629413e5268	80		研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/minimal.json	9129	51b46d119d76742f3d12c01ac92d983a08e0dc8ba945a29749ec3085b038eaed			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/summary_f1_shard1.json	1719	8b7a41a976c54c8b9688418b5274eab0c948698ddf94dfbfac986bc64e0c3efa			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/summary_f1_shard2.json	1762	2c82029b4da8c20f04eb9d5ff823a1fa1257e630b5e3c5632c9c2f737ab2ef88			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f1/summary_f1_shard3.json	1914	2e01f16b55d2557d0a42859b2699342a97a447a9d0651c461a57e167381b6bfc			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f2/events_by_month.csv	758	0c0c3b4dcd09102db236eca85e823bd7c2b22770ef7b02cb58083ca800977f50	26	9	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f2/events_v2_summary.json	19378	c362394a27ee3b38d1111a2aa9e51e2de465bd53eafa58e752178ccb6b72468c			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f2/findings.md	4608	5fa06b24d5dce07322ced2f7b476a7f168843b287f5ebcdb279bd358e0d36584			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f2/minimal.json	34681	479ff1c8b0bed45dd093bd4b508a28efd1cbe252d6ccaa5113ceb03bb40435e0			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f2/receiver_mapping_report.md	11551	c9ba8be9fee5ef0c3c9ea4b3b2d4fed8cbcfb040199da9063e6d7b7130edce82			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f3/build_paths.py	25723	ff43d67f161ff579376e31ec44d02b1802c270f0f38b8e0b52e2d7139c53a995			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f3/case_pairs.md	3551	038466a0d948abd85137ed0a40fa54783d7e1aa7dcb148382034ab85c3dbc367			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f3/findings.md	3431	b4dda87825edd7459e93adda57494601aaa3a28c6cde27472afcd308e22e1b96			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f3/minimal.json	22708	4b1d46c784e80de9d8a7f62fd11baa7b1c645809540b35893b59368e49b74aa5			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f3/paths.json	36431	56b4e3dabc5f25d2e210ccad1037c071b005b7cbda821610f34374a8ef47499f			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/_append_r050.py	3206	0234fb35cbf7e3cc616f578f47c9d12f35890d22f7e0635ed8238a41691c55fd			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/_edge_sample_context.txt	128429	68d130bd7c49580623ba25c61f3ee0e0e5f954f1f39de9166023e2741160b47b			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/_edge_sample_stats.json	475	ea7f10d935ec41f43fee911751b7a3046e5959d4a7859c7de57e8a3e64d8bfbb			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/_judge_raw.py	12299	d00153d5224b8ea58f81b1cfe57c3c02f9f6a4a03e734c78da85d86eead0b36a			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/_r2_context.py	2289	9f634a3d6b1cf6260e9090758416015ef4e5e897c69b743abea27fe117ebdd8d			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/_r2_context.txt	89307	080cd3d9d02872b63f2f26b0f2983f50722980928bcdab1d50b9b57eee95065f			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/_r2_pairs.csv	4793	ce5d54c5a3deacd600910622fd0b905444590ec7f08924ad981a7539390f7219	61	8	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/_r2_pairs_index.json	10589	ec330606717d8e9614e0c13955327a3bcbdc3abf57822a5a2aa6c46e0c730d9a			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/_r3_context.txt	11070	093e9ca8598bd26a185bbb36c6227d3741504a7052334fdaa9b663e4680641dd			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/_r3_pairs.csv	2982	e8aa7f53c38eacb989ce7d9209898d528c79edc197cdf8202a271c9b9be769c6	7	19	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/_r3_pairs_index.json	1253	f72df0ee81a916b61afe47f09128af39e9bec9c9a02b59c4987bc4aac7111f41			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/control_group_map.csv	995	e8d426ec8bd2f1e843e332fb7479751c488a72708206660300b48c14a491bc11	10	4	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/edge_precision_judge.csv	48288	ee102ff5f43aa7996fc1a5646aee5c14e30f5a0a491136989f8dd69fede65e5f	100	17	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/edge_precision_r2_judge.csv	7808	5701affa7e8c9e21419ac81f8c417ac6ffb4c0fcfcb9c0b148d64a54fe136b6f	61	9	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/edge_precision_r3_judge.csv	1099	2a511eff37690d02bac387ec62e44a58d3c9d4430deec03af8a2e815cff4018a	7	9	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/edge_precision_report.md	2269	3936eff56290756979f2b20efc448d1e6509dc2fdf5d9ce1a453e561cbe9ba0c			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/edge_precision_sample.csv	34262	0d3ab93594f55da4366f2d0c8f814ef0fe702784e91f1c3fb75c7b5b3ed8a43a	100	17	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/edge_precision_stats.json	2742	c621a17e934d7471286f5c877b575f39199a87a02a3ff010ea7aeb373365d390			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/edges_clean.parquet	16271	d89531b3316b3fd9de46e486fe8b701584c2c9adde8f3896e863d41181a47dff	6	23	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/f4_observability.md	6239	0b8170ffeb4fcb3ece6ea3a313f83816d12ba2eaba9cf43fa0cc9387e71b3a18			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/f4_verdict.md	3966	a3a748f32c77b823e38e45600cf11a9fb880cb5bdb4cb04aac5a56ccbb5db9ab			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/findings.md	3702	22677007bcfae6ce38f73266e1ed9d2c2dbef127ce61668b145bbe792e92f837			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/minimal.json	14536	88869a01798eb974e549ed458d2c5a15a620da43844bdfe505b2216f2612cb20			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/network_summary.json	1385	f9c461abd65db760e04da94605d37203c9980bf99d7d1d3ec7737d8c72aa4d82			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/provider_edges_r2.parquet	38737	16a99c2d442043347f5706bf889ad1b14558e0addc110d2873b933ed4a07e878	115	20	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/provider_edges_r2_stats.json	722	dbdcd785adb8a696546cb3a4095ae3508ace0afa5b2ae197afd785f41b98ba06			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/provider_edges_r3.parquet	15502	12927cc6a59e77c92e6442bb97ba25423e2e8c701af80dc1927342378b53fdf0	15	19	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/provider_edges_r3_stats.json	645	1b1b2aede3c95318562d792fe3176aa34cb5aa5a3e0f650cc2f01a3f1dd8e076			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/provider_edges_rules.parquet	1223985	f83381fc41127d7364a6afdbd75d3d5753309c0fde81691cc6ce00c0e37ab009	7476	38	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/provider_edges_stats.json	1867	ce761a752144cf422e6ffcd1cd4bc3c34a774a4b26f0126c827b2844ac3a8538			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f4/provider_lexicon.json	7957	fe26c9799eaf6f708be380c2e76ba457ce41daf46f3fbe76bf782ebbb91a4238			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/_agg_cache.parquet	28101	cc8fddf9d7231d5f1d9781192da7c8ad40817fdc81c2723cd5c28290b304c47b	1094	23	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/f5_reading_index.json	7032	f7d0853e1c6d6ff47c00048fdb633f100feadeaee9f0de67565b1dd5e07469c4			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/f5_reading_pack.parquet	686981	cfad45cac3672abf70f5b9d530c4a795189230991d3e1febef1cd0cd743079ba	226	18	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/findings.md	5619	e4798b02ca4e3de93314928d7cdc27f50a7ecd72aaa8669df32c5388bfecf5f2			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/function_lexicon.json	4331	ab0b41d295c08ee139cbf9d3eea1158fa2cb0c26734868685754af8b6a08db39			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/minimal.json	35174	37414b1b9c8b464c2852da49516c89faf2366ba50e9852a31a486abd4a91cd62			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/org_function_period_v2.parquet	27266	30fecc48a1c9e1a75d810ab2be4bf7e7536a41191c1dd73295aa7588dbb2c29b	10620	23	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/org_quarter_function_rules.parquet	109394	ab1398463f3a43e401e36d1511f59a165556b667bb545b8a4dd0ef08116fe536	10620	20	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/panel_v2_summary.json	5391	90a0535d5b07a201a3bf4b1fad542a9a4856cfc0c3c780350a6c71a63a95ae6f			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/rule_layer_summary.json	14855	3f31c8d3368e57d5524deace4e4e9287211e806b04b50782caa75c6dd6acb5f7			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/rule_precision_judge.csv	25814	a212e09b7da61273ddb6bb812acc095d5d9ba2bca729faa3218d6df637a0c7a9	100	13	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/rule_precision_report.md	2825	2920e9933d482ae1a0a395ced0f849fdaf747d96f6f177f2f9ce947176973bfb			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/rule_precision_sample50.csv	83934	3cd5e29f423e1721ccfe0383d6b3f3f7be1f8235851d76f0a931a1dba6b54be2	50	15	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/f5/rule_precision_sample50_random.csv	76208	913ced4c82633188e7f9faaff644662866a8ede6fee665101ffe69b470fc6e21	50	15	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/aliases.parquet	12461	20c44c9494ed2e11e64109d8b57d58d7b49250a311511f9b8a3ae5d637ccc05d	179	13	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/doc_level.parquet	39026	6732a1cf6aabf4cd8eff281b05c607573ab9664cff39212c59b296db9f2b801f	614	15	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/events.parquet	68998	1a1af6243d2629a8be4697a90b4930a1b4fa90b21202cef2469edcb8ed500877	162	54	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/fact_ledger.parquet	35829	e38017f0846ea1f5118f7640600466c943e66a4373fbad9676d169919a4411fe	134	30	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/near_dup_clusters.parquet	51847	ecdf10e290b68e6b28e40bdd8daf7bb501dd0d4d4c5f6c79debfe35defff7673	6716	5	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/panel/calendar.parquet	13883	30d0a06d9d89eb8fc7dc21d5fcc854ff66eda4b1739f9f519bafe8306ed321f1	49	21	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/panel/coverage_curve.parquet	15013	3bd680626102a4001b43cd580dc016ba2ee5f17c155fff7fc77c72c6a055ac68	34	21	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/panel/eligible_org_panel.parquet	28590	8faef47aab492bc1c79a6239539b6f536d1ba8cb19e4533ee8a5d5c94f2cd7cd	2124	23	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/panel/event_time.parquet	12018	de76e62994cd3829379fd5920d49570e89e1e16440d2201347516ea2fdf474fc	40	18	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/panel/media_map.parquet	27504	eef69400491da19cb41c8e47882358f50d62ee63ce7f27d331210bb3dc6538fd	199	27	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/panel/network_period.parquet	12783	ac25761760e7ad1ceb9033e3d70ac5c8d3e90401bf1216f48dbfa230d2399da8	19	20	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/panel/org_function_period.parquet	19379	c341c30728b8dcca913d10ba28ef4905fcb211f029e05867acb6404415c47118	3480	24	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/panel/panel_manifest.json	5975	ccfaed490044dd461948fdde8811c2d5c3feb161f9fa44d0a6a087e3f642af90			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/panel/project_clock.parquet	69088	599b62641312e9e5edd1292f86c949cd14f4e268b886c3e88b530eb7f4ac3312	60	97	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/panel/publisher_month.parquet	63995	6b4f9394c8d485663820613c887886ae67c28e01dbff3b604966bb9dbfbcc538	6766	31	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/panel/reform_subject_map.parquet	19867	e5dfd0828a9731af21f06fa984f7a670f5859fcea7d8fd1c2d90ef09c7b7a061	93	24	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/peer_cases.parquet	18235	292b39a732e351a21667455cc01e7f65939d61b654d3903f0c1f28a324c674cb	98	20	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/projects.parquet	19044	456612431d1f4cce0fcc67eba92028555d826240800065be209093c0a7f1164d	60	21	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/receiver_org_map.parquet	15266	e8261d25b4eba3628932dda4a2178da99881e85cfe364215b652096ca8b968d3	50	17	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/staged/retrieval_log_v2.parquet	359376	cd90dd4632271081f30089fefa40ba4ca6a1a8153451c81e7b992b30bb4a4dc8	4059	30	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/_make_v4.py	22209	05d7c3442e8a84e0ba7cef42cf50da14f62a02492285ece1a577d489ca93df73			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/_paper_num_lines.txt	45110	12ededb62e4502d49e9dc68e8785b19f9adbb6fc60c0f2e7cffe01e6709c356d			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/append_runlog_g3.py	4108	a40ded8e41889bd9b741fbdccb0776caaa07e9cc8607a6f4cd921382b165c8a8			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/append_runlog_r051.py	6855	f7c34a1352b80d800081f77abc459e7e118f1ba5dd4b897c6376f21c75c753c9			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/append_runlog_r061.py	4485	d5db5b9177876876b3d6fbb9a6355ee7fdd2af23be9b9aa5586cb204dc20d430			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/append_runlog_r068.py	4697	2e034f4da8c61234914c63ba977979729c5d90270f757e9c09edee89eb8cc7db			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/append_runlog_r075.py	2990	a76387ecd8bc5363a6481ac55eabef7e2f3d9c49c3b70e4799132d5a260d7375			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/append_runlog_task37.py	2973	4a0b569e5385ab51842b42952bf033083b48f6e4c885e77a5b7724775105712d			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/append_runlog_task37b.py	2113	ba2f06868826d879586d56bd6576ed8b42263bc801d6c7a68cee6cfbf6b0a680			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/build_claim_ledger.py	64559	a8e2923e033690d8c304e7ad778b11e2947960237cecb6d86ad459e48af543a2			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/build_g3_reconcile.py	61121	ca516a6af2832111f01535cc2ee6d9a8b52a64b12c8a0ca1cbb6ec463a43702b			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/build_g3_reconcile_v2.py	64693	13b5192ebca4e980262bf77c0d04735b6a4c7187de004f83539beb66afa415a3			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/build_g3_reconcile_v3.py	65880	d2f5eca2a9f0690a51bdd7f680ffd314474a11c1210c678d61a85c5f8dee09db			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/build_g3_reconcile_v4.py	88840	f9b84bd99089df270c5590331661a7a6ed944e2620010c0b06462d1ad4b71f31			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/c2_fix_plan.md	13473	793e2e78ba17c70b5492bfce2dc0bbc1c7fa6805e338b26ba7214be539fa64d9			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/check_claim_ledger.py	24119	783e26b13a1e0931d9f793401c6cba4ae6db0bbcf47a76da60137e014d094fd5			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/claim_ledger.csv	28581	00966b8dab1f47c75639bf01fabc430141b2473ad33a48c63a9a8e471c0e74f3	63	18	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/claim_ledger_check.md	14048	dd79b220c8f5332587e7948d51ac49ac571297ddb60a1f4e39ae41cb3cabeb09			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/contract_report.json	10773	e2d766ce39d642d994942f094cd1dbaf754f4c4be8e5e1ac5f05e50ac9bad3bd			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/contract_report.md	3938	4d450ae1e6ac23eeec52801b8e932085b627451243427053dd77f2c274dd9071			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/five_minimal_analyses.md	10129	e620ac0a20dd5a410fedaffcc3955ca34256dc10694720508c7881fac87d5de8			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/fix_runlog_r082.py	928	af0c57d7cc76c33e0d0c9effdc10ce4e74da1078e961d448104ad8ef5e85364a			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/fix_runlog_r083.py	1176	53bf629f8fe4f52e29c7245945cfb5bd620e9cb0fcee6a11e2ea8c3edb8193b2			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/g2_ledger_report.md	11039	b128bbf69f23698468a001046cceebe1f436511426c75ee17b92c55bec0e719b			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/g3_reconcile.json	165543	1a6b4b79dff0740987e467fec88adca89c1ff47ae50311077e1b81000701e616			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/g3_reconcile.md	15586	f5966748dd9ebd44a3ebc0e9f3c92fb6650f74a744c08e1226b99eaae7290f66			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/g3_reconcile_v2.json	177426	e7cecf13a681f65df4418905f4e7ab1a3ff68668d815029aca4c9c5fbf1d36dc			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/g3_reconcile_v3.json	177306	d711875e2c90cb591cc61a6650f8eea2002ab6a9063ca4dfb239f6bea096b515			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/g3_reconcile_v3.md	9703	18ddfd12fc4050fbd3128034c3b457ed84b2aa8ffc4617cfe4dc60fb74ba6f6a			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/g3_reconcile_v4.json	248463	15253e45955d2b10b622cc7e408074f4527f8db3b5b1eeae74402524aecd471c			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/g3_reconcile_v4.md	12396	daa42eb5f40e17da354c099a8fc00064e8792d9f271ca590891db4a726ec01b1			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/ledger_build_report.json	7657	9b072c6c8ba2b7a5536bbb0c9f337bd70d7479e7272ea88860abb4cd3ba3ec03			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/pilot_agreement.json	4660	3b8458676ee7cbc6e72447271fd014f8450e9787727c3a0467aeb51a43d16153			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/pilot_agreement.md	1446	c2fa315db4ab9c7a7d69bcfb531707ab2aab4096d30570f4b1e634dc16d17bd7			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/pilot_eval.md	6051	3bc0f9fe7f15b2faeec1a31a9ad4eeb5c7a1cbdb8404b8512baee750cf451851			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_append_runlog.py	6165	936fe1579252d240845138a888bc3539b1951efbfbac6c38d3fe86bd284d24bc			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_build_context.py	3786	afae896d10caa124c9ff41bf7c4aaf5acebef1fbd940ceb29d138d688af8109b			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E01.md	1895	dc66bec90a1cc254a6c21cac80df70321ba4db8e2c6ac1b7152b5549857e911d			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E02.md	4914	be395d1f32ec49ea027a7298dd10f1699852f6ecf218a4803e9c8cee5b8afaa0			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E03.md	4809	451149ddebcc8171ad1320f1052eab5274c34d215529aefd88b6e4d2199955da			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E04.md	6389	39fc7b9503e26b93db95daadb6d066d285db47e05e4009a5bd83f741cf8186ec			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E05.md	2264	2534073edbeb73ab52ada8df1b25b7e0a7273c63280dcabab12a31c020d50936			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E06.md	5476	b7975077efbeb947856d77fbddac3079cfe038ea74dbb9cf6094761c07b6dd32			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E07.md	2021	dd1fc0e2996344151bca79f175a654191d8ed31c3f34321b65bdf70cc9b2a90e			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E08.md	1727	e8effcac062586d6a9bfb009afb86aa309e8887fee9c6f1b92a7b372be5cbaff			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E09.md	3236	a09cbc50f998d2ab9444007745f8ebd5b2cb349587ea016eb6e40d6a1932d75b			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E10.md	8149	0f0e36fdda62ed438d71931086b8f68515e6f40cd84c6bd12163f31112a7cb0a			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E11.md	5280	f5fa01112e9355e60ddad918d57bacc63e22ef81dec800491ed0d961dbe999e2			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E12.md	2021	1928dda22592e3127aa7f431c7428b2812595db5028192ef428f676e2051c8da			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E13.md	7709	24f93083895529486e0e3808d8cad4480f145ea845b8f21d7fe1a9272e7ac7f0			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E14.md	2315	0892c04c46335b619d2654dafb069525f6909e5d6a500b0b65cbccd938efaad7			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E15.md	9842	faeccadcfed76e93df557625f9c36fa7c471d0eef82a2ba0386b284e90fd76cc			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E16.md	7445	c09c357437b348305e96f754137254eadbf2f0a647c2cabb8841809671ded8da			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E17.md	7743	b8d162d860bd9a24c7cb76bf87aec258721b83b396045cd04a455be9f01809e7			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E18.md	1892	66be69e566ea3670923d165ac84a2d621d279ea083bf65c8237180c7e176a6a4			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E19.md	7616	d8bfc5b702095241fbb6d08a3cf9579779a2c7009c29f938c711524e9580254d			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx/E20.md	7271	5b6195c417fd2c86a8a2080f03934e0f99ac8d3c38cbc37814b7ae7f9c1faf8c			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_ctx_index.json	4427	fc8a98586c782ab49dc93aef7137cf24dc2ce4368deec1eb32106b10cf00b78b			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_make_deliverables.py	7529	acd71c66558085c0240ef8012077d3d2ad1f9a40b6dc6a384d3005f173b1e532			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_report.md	30446	d212445a4a99e5f767827ad5d66cdd32ac708486186a6a47ed3d27c6c7abbfe9			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_sample.csv	6671	5116b646ab19460cf53d8ee84cacce828aa98116ec13d0d9f6cf4785608442e0	20	7	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_sample_select.json	15675	088ab9bdbcd3e959ebce03eac112043f9b35dbb9895566ae08ef996c6882c5c7			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_sample_select.py	5092	31568ff3d40b23bed951a2244a0b8ea8ec919410ebfaa467ae4cd005cfd49e50			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_stats.json	5014	45c95f7a0db18d15d888c546ad576e4b12ad0c66adaca82904f7f78dd8368780			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_verdicts_final.json	10248	6956455f24bea6a12ad3e0e67485f12b90b7ec0a4692b2e484eb74adfe45d0ae			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/qa_verdicts_independent.json	9358	bcaa450a41fbc4b4efc7ee9c2a0632f3ffc89626b511fd45a4c7041cba5ac37a			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/receiver_map_summary.json	2033	af9ca272e4e5cbefa32fc52cbf9415f1f0a3febb279b1412d1a35fbf4c9fa9b3			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/recite_failures.csv	167	448d40e0d4293a9408a5f6c2955747ed17ddfbf1fbd7e329cb7f071d1a2421ec	0	13	研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/render_g3_reconcile.py	13431	196e5a5b4e598b5be1268f0f9c11a049e4c2e79214e44364ec959885cd250321			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/render_g3_reconcile_v3.py	8881	944154cc14e9435bb74e394754d17fcbd31b5c6f3737015d583487d7d624f0ef			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+data/research/validate/render_g3_reconcile_v4.py	12323	5a44da39ca093b6736cd89d8119f21e4aba3d96c01b5e4e88ea0461c03fdf0eb			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
+docs/CODEBOOK.md	13184	b449c1862da566c2d12e8fdb69bf8200c27af634ee4421c4a750dca88ed612c9			编码手册：变量、事件类型、知识项、指标与证据等级
+docs/DATA_AVAILABILITY.md	4863	45870cefe893338b2a527f35611c7311b08a170956b91767bd8004db3406ebaf			数据可得性声明：仓库内容、Release 内容、范围与约束
+docs/DATA_DICTIONARY.md	19906	22274db91dd2b971081c08cf8c917afd5caea0db32a922ba3da8403b08e71949			数据字典：文件、字段、类型与取值
+docs/ETHICS_AND_RIGHTS.md	4110	52bb84f2ed53cf37822ab350662aab5e6c189d48a9fe0fb9e422ce35a0b6b5a5			研究伦理、版权与数据权利说明
+docs/KNOWN_LIMITATIONS.md	8371	db38628fadcbeba94d9d973cd28ebe49630f7c584e69d073a3efef19e6f1c893			已知缺陷、口径差异与使用限制
+docs/REPRODUCIBILITY.md	6683	c3ebf5b5fdc1ebde2916a89aa575a40331e1f32efeef051b8a9a2c213037500f			复现说明：从原始数据到论文数字的流程与命令
+docs/VERIFICATION_REPORT.md	8366	d991ccdfa8423e7f1d0ffe730f1deb9511e0982d8a62d79645fb7efc54d046ad			完整性核验报告（行数、主键、哈希、跨表一致性）
+tools/restore_fulltext.py	5529	7848624af23c44425d9e6857eb8ee7c97c3b7d3dd7a620632854c57efe488793			将 Release 分卷还原为 articles_full.parquet 并校验 SHA-256
+tools/verify_repo.py	2541	dea0f79006c052e2a2e05406a888e828bb736819487f0f4b3a8ffba69f7eb7c1			按 manifest 校验仓库文件 SHA-256 与行数

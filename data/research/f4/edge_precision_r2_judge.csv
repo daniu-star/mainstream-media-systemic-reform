@@ -1,0 +1,62 @@
+﻿idx,edge_id,provider,receiver,receiver_resolution,publication_id,judged_correct,reason,rule
+1,E6e20cf04085a3,alibaba,央广网,named_media,2223414,0,西安市数据局与阿里云签约，receiver 误=央广网（发布方）,R2
+2,E74c19a2e5316f,alibaba,广州日报,named_media,602844,0,宝马中国与阿里合作，receiver 误=广州日报,R2
+3,Ea3b53c9dc6020,alibaba,浙江日报,self_reference,1466612,0,省政府与阿里/蚂蚁签约，receiver 误=浙江日报,R2
+4,Ec83974f1e7cbe,alibaba,海南日报,self_reference,678207,0,中国农科院与阿里达摩院，receiver 误=海南日报,R2
+5,Ede65e9bb59564,alibaba,湖南日报,named_media,670484,0,马栏山集团与阿里，receiver 误=湖南日报,R2
+6,E761ea57616576,alibaba,贵州日报,self_reference,789500,0,中科院地化所与阿里云，receiver 误=贵州日报,R2
+7,E2a31d2268e226,alibaba,重庆日报,self_reference,447484,0,市政府口岸办与阿里国际站，receiver 误=重庆日报,R2
+8,Eea04ff1ead00b,alibaba,镇江日报,self_reference,1055211,0,省人社厅+阿里云镇江创新中心，receiver 误=镇江日报,R2
+9,E5f162b5a6362d,baidu,南国都市报,named_media,1365405,0,省消防救援总队与百度地图，receiver 误=南国都市报,R2
+10,E2c3ff20afa58f,baidu,四川日报,self_reference,1415223,0,百度网讯与绵阳游仙区，receiver 误=四川日报,R2
+11,E51157de4d7807,baidu,广州日报,named_media,372929,1,广州日报新花城客户端上线“大湾区 我来画”并与百度合作植入 AIGC,R2
+12,Ef555a4291ead9,baidu,海南日报,named_media,990895,0,海南省政府与百度，receiver 误=海南日报,R2
+13,E4914b0769c5d4,chuanbo,安徽日报,named_media,1549860,1,安徽日报报业集团与传播大脑签署战略合作协议,R2
+14,Ec298bc9a977f0,chuanbo,浙江日报,self_reference,1501230,1,潮新闻与传播大脑联合发布“178”方案（intra_group 浙报）,R2
+15,Eb61744bfaf354,chuanbo,西藏日报,named_media,750230,1,西藏日报社与浙江传播大脑成立合资公司,R2
+16,Eca15642f086cd,h3c,浙江日报,self_reference,1505738,0,浙江省政府与新华三签约，receiver 误=浙江日报,R2
+17,Eb59cf081f74a9,huawei,北京日报,self_reference,1575386,1,北京日报社与华为签署鸿蒙原生应用开发协议,R2
+18,E9319ee00e1299,huawei,四川日报,named_media,1363075,1,川报集团与华为签约鸿蒙（receiver=四川日报，同集团）,R2
+19,E5af1ec744e4d5,huawei,央视网,named_media,1920997,1,央视网与华为、中国电信合作引入 5G+VR,R2
+20,E6988470687cdf,huawei,安徽日报,self_reference,11503,0,江汽集团与华为数字能源，receiver 误=安徽日报,R2
+21,Ed047ed78cec32,huawei,山西云媒体,self_reference,1804298,0,华为与山西电子科技学院，receiver 误=山西云媒体,R2
+22,E58f6b813720e7,huawei,山西日报,self_reference,1123098,0,华为与山西电子科技学院，receiver 误=山西日报,R2
+23,Eab29a13924023,huawei,广州日报,named_media,528323,0,从化区政府与华为云，receiver 误=广州日报,R2
+24,Edc84bebde8616,huawei,广西日报,self_reference,2015904,0,上汽通用五菱与华为，receiver 误=广西日报,R2
+25,E4714d9d0038c8,huawei,新华日报,self_reference,1505299,0,苏州园区职业学院与华为，receiver 误=新华日报,R2
+26,E5c344802f8954,huawei,株洲日报,named_media,678980,0,株洲九方装备与华为，receiver 误=株洲日报,R2
+27,E22148d962d280,huawei,河北日报,self_reference,807502,0,河北软件学院与华为，receiver 误=河北日报,R2
+28,Ed9c0195212563,huawei,河南日报,named_media,2074503,0,省政府与华为，receiver 误=河南日报（发布=焦作台）,R2
+29,E73b916cfb20aa,huawei,海南日报,named_media,1000955,0,海南省政府与华为，receiver 误=海南日报,R2
+30,E7b0f0215f18e9,huawei,湖北日报,named_media,663179,0,东风与华为，receiver 误=湖北日报,R2
+31,E0ddb201fe0923,huawei,湖南日报,named_media,311167,0,宏大爆破与华为，receiver 误=湖南日报,R2
+32,E62cb6f22a2525,huawei,甘肃经济网,self_reference,173174,0,甘肃银行与华为，receiver 误=甘肃经济网,R2
+33,E8c72a31be488f,huawei,盐阜大众报,self_reference,1622709,0,盐城大数据集团与华为，receiver 误=盐阜大众报,R2
+34,Ea389383500b86,huawei,西藏日报,self_reference,730322,0,西藏开发投资与华为，receiver 误=西藏日报,R2
+35,E8cd9a6d8e62cf,huawei,贵州日报,self_reference,739418,0,贵州磷化与华为，receiver 误=贵州日报,R2
+36,E44af8ede35cfc,huawei,赣南日报,self_reference,1076104,0,宁都技师学院与华为云，receiver 误=赣南日报,R2
+37,Eb132d29aa0355,huawei,重庆日报,self_reference,309216,0,赛力斯与华为，receiver 误=重庆日报,R2
+38,E1d0f7055aa0c3,huawei,长江日报,named_media,350502,0,东风与华为，receiver 误=长江日报,R2
+39,E3e534a7dc7eab,huawei,陕西日报,self_reference,1823804,0,西部机场与华为，receiver 误=陕西日报,R2
+40,Edd2c045e5c01e,iflytek,光明日报,named_media,57075,0,光明日报/经济日报发布榜单，无采用行为,R2
+41,Ed40d239a2b836,iflytek,天津日报,self_reference,223531,0,天津外国语大学与讯飞，receiver 误=天津日报,R2
+42,Eeb9d2eef02e9c,iflytek,安徽日报,self_reference,30632,0,滁州学院与华为/讯飞共建学院，receiver 误=安徽日报,R2
+43,E705a8efc4d7bb,iflytek,广西日报,self_reference,2004748,0,自治区政府与讯飞签署，receiver 误=广西日报,R2
+44,Eea0f84c4ca11b,iflytek,承德日报,self_reference,786494,0,河北民族师范学院与讯飞，receiver 误=承德日报,R2
+45,Ed96cdbdb51778,iflytek,株洲日报,named_media,726442,0,株洲科技职业学院与讯飞签约，receiver 误=株洲日报,R2
+46,Ef5a43d72b1d18,iflytek,河北日报,self_reference,852984,0,秦皇岛市政府与讯飞，receiver 误=河北日报,R2
+47,E3ab6608c4cd26,iflytek,浙江日报,self_reference,1503514,0,省政府与讯飞，receiver 误=浙江日报,R2
+48,E9b8ca3d6ea662,iflytek,湖南日报,named_media,324462,0,省政府与讯飞，receiver 误=湖南日报,R2
+49,E39e7a523c9967,iflytek,福建日报,self_reference,728057,0,福州工商学院与讯飞共建，receiver 误=福建日报,R2
+50,Ebc68a2fcd5416,iflytek,许昌网,self_reference,137897,0,许昌市农业农村局与河南讯飞，receiver 误=许昌网,R2
+51,E60fc4dfd060a1,iflytek,贵州日报,self_reference,889406,0,贵州移动与讯飞，receiver 误=贵州日报,R2
+52,Ebb9f421a8c2d9,tencent,广州日报,named_media,575680,0,深圳市第三人民医院与腾讯健康，receiver 误=广州日报（署名）,R2
+53,E6057771eb6443,tencent,新华日报,self_reference,1465859,0,张家港永联村与腾讯，receiver 误=新华日报,R2
+54,E458b002317030,tencent,江西日报,self_reference,1660405,0,景德镇陶博城×腾讯智慧零售，receiver 误=江西日报,R2
+55,E22440ad7c7d64,tencent,河北日报,self_reference,789823,0,河北省人社厅/雄安管委会与腾讯，receiver 误=河北日报,R2
+56,E32ab30b117b9c,tencent,海南日报,named_media,761559,1,海南日报与腾讯混元联合共建 AI 融媒体创新中心,R2
+57,E5a7368a4be4cc,tencent,湖南日报,named_media,391850,1,湖南日报社与腾讯、央视网、文盾签约共建内容安全风控系统,R2
+58,Ea220910bd015f,tencent,贵州日报,named_media,1034621,0,贵州日报系联合腾讯公益发起募捐（公益活动非技术采用）,R2
+59,E647384b35f650,tencent,重庆日报,self_reference,290998,0,重庆卫视与腾讯混元共建，receiver 误=重庆日报（署名）,R2
+60,Ecfd882ea09d22,tencent,闽南日报,self_reference,1615562,0,华安县与腾讯云，receiver 误=闽南日报,R2
+61,E75e930d29b44a,tencent,陕西日报,self_reference,1784462,0,西安市卫健委等与腾讯，receiver 误=陕西日报,R2

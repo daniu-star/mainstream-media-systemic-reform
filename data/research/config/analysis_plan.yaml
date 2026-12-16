@@ -1,0 +1,2793 @@
+schema_version: 4
+plan_version: v3
+status: frozen
+created: '2026-11-24'
+owner: R3 research-design
+freeze_gate: G2-pre（DEC-9 生效后的冻结变更）
+freeze_artifact: 正式研究/config/frozen/analysis_plan_v3.sha256
+supersedes: v2
+change_log:
+- version: v0
+  date: '2026-11-24'
+  reason: P0 启动时的分析计划草案
+  changes:
+  - 草案；三处留白；七要素中 model 与 competing_explanations 不完整
+- version: v1
+  date: '2026-11-24'
+  reason: T0.7：把草案变成可冻结版本
+  gate: G0→G1（待 G1 冻结检查）
+  evidence_paths:
+  - config/analysis_plan_v0.yaml
+  - 01_数据勘察/01_数据勘察报告.md
+  - 03_阶段计划/03_阶段计划与验收门禁.md
+  changes:
+  - F2.risk_set 由留白补为可执行规则：机构 in/out（含 not_observable/self/same_group）、项目 in/out（含 recognition/可追踪）、pair-month 分母公式、零值规则、6 个敏感性集
+  - F2.ex_ante_grouping 由留白补为 2024H1 事前分组：层级/形态/地区/基期发稿量分位 + 项目层属性；冻结时点与禁止项写明
+  - F5.function_set 由留白补为固定 5 功能：逐功能定义/证据/入选理由 + 互斥规则 + not_applicable/unknown_applicability 三值规则 + 冻结纪律
+  - 五个发现补齐七要素（F1/F2/F3/F4/F5 均有 unit/main_metric/denominator/window/model/min_acceptance/competing_explanations）
+  - 新增 confirmatory_registry（C-F1-1…C-F5-1，共 5 项主对比）、exploratory_policy、degrade_rules（与 03 计划 §5 降级矩阵逐条对应）
+  - 新增 threshold_registry（数值阈值唯一登记处）、pending_data（占位与判定式；已于 v2 回填/消解）、pilot_design（T1.1）、freeze_requirements（G1）、not_comparable（明确不比较/不声称项）
+- version: v2
+  date: '2026-11-24'
+  frozen_at: '2026-11-24T18:42:46+08:00'
+  author: research-design
+  reason: G1 条件通过后的首次冻结（C4/C5 落笔）
+  gate: G1 conditional pass（gate_G1.md）
+  decisions:
+  - DEC-3
+  - DEC-4
+  - DEC-7
+  - DEC-8
+  evidence_paths:
+  - 04_运行日志/gate_G1.md
+  - outputs/audit/capability_check_v2.md
+  - outputs/F1..F5/minimal.json
+  - outputs/audit/alias_precision_report.md
+  - state/plan.yaml
+  changes:
+  - 顶层元数据补 frozen_at/frozen_by/sha256_of_v1/supersedes=v1/status=frozen；冻结产物改为 config/frozen/analysis_plan_v2.sha256
+  - C4：F2 定级 descriptive、main_outcome=null；新增 descriptive_reporting（允许量/禁止量/报告模板/措辞）；原 hazard 模型降为 historical_v1_model 归档，禁 hazard/扩散率/阶段效应
+  - C5-F4：主口径上移为机构—供应商有向边；新增 org_vendor_layer（10 供给集团、控制集团合并表、三套口径、噪声排除、边精度门槛 0.85、固定节点集、归一化）；P1 项目层 7 边降为 historical_pilot
+  - C5-F5：主口径上移为机构—季度功能面板；新增 org_quarter_layer 与 rule_layer（规则层规模、词表 sha256、300 篇分层验证、精确率校正 provisional）
+  - F5 function_set 固化 core set {技术运维,内容供给,培训} + sensitivity {智能采编,媒资管理}（DEC-4）
+  - F1/F3 定级 exploratory 并写 g1_classification；confirmatory 5→2 active + 3 withdrawn；degrade 10→12；threshold 54→61；pending_data 11 回填/3 留空
+- version: v3
+  date: '2026-11-24'
+  frozen_at: '2026-11-24T20:14:17+08:00'
+  author: research-design
+  reason: G2 前按已定事实做冻结变更：F4 边表判读不达标、F5 规则层精确率 2.0%，两项确认性主张撤回
+  gate: G2-pre；DEC-9（F4）与 Lead 2026-11-24T20:08 口径（F5）
+  decisions:
+  - DEC-9
+  - DG-F4-2 triggered
+  - DG-F5-4 triggered
+  evidence_paths:
+  - outputs/F4/f4_verdict.md
+  - outputs/F4/f4_observability.md
+  - outputs/F4/edge_precision_report.md
+  - outputs/F4/edge_precision_judge.csv
+  - outputs/F4/edge_precision_r2_judge.csv
+  - outputs/F4/edge_precision_r3_judge.csv
+  - outputs/F4/edges_clean.parquet
+  - outputs/F4/network_summary.json
+  - outputs/F5/rule_precision_report.md
+  - outputs/F5/rule_precision_judge.csv
+  - outputs/F5/rule_layer_summary.json
+  - outputs/F5/org_quarter_function_rules.parquet
+  - outputs/F5/f5_reading_pack.parquet
+  - outputs/F5/panel_v2_summary.json
+  - 00_执行总纲与路线图.md（变更 4/变更 5）
+  changes:
+  - F4 → limited（DEC-9）：标题改『联结的稀薄（不可见）』；seven_elements 重写为可辨边/计数漏斗/描述性；新增 limited_evidence（漏斗、三套精度、6 条边、噪声族）与 concentration_indices.computed=false；C-F4-1 withdrawn；DG-F4-2 triggered
+  - F5 → feasibility_only：标题改『追赶的悖论（本轮不可测）』；seven_elements 重写为可行性判定；新增 feasibility_record（面板结构/规则层/判读包/重建成本/限制）；C-F5-1 withdrawn；DG-F5-4 triggered；org_quarter_layer.computed=false、rule_layer.usable=false
+  - pending_data：F4.n_edges 回填 6 条可验证边+漏斗；F4.n_snapshot_edges 关闭（null+reason）；F5.function_identifiable_orgs 回填两套口径；F5.n_lead、F5.n_innovation_events 关闭（null+reason）
+  - confirmatory_registry：active 0 项（C-F4-1/C-F5-1 withdrawn）；final_status_summary 五发现 F1 exploratory / F2 descriptive / F3 exploratory / F4 limited / F5 feasibility_only
+  - 新增 global_rules.limited_claim_rule/feasibility_rule/phantom_metric_rule；exploratory_policy status_by_finding；threshold TH-062/TH-063；machine_readable_paths 与 data_contract.data_sources 补 v3 证据路径与 sha256
+machine_readable_paths:
+  seven_element_contract: seven_element_contract
+  f1_denominator: findings.F1.seven_elements.denominator
+  f1_pairing_rules: findings.F1.pairing_rules
+  f2_risk_set: findings.F2.risk_set
+  f2_ex_ante_grouping: findings.F2.ex_ante_grouping
+  f2_event_ladder: findings.F2.event_ladder
+  f3_path_rules: findings.F3.path_rules
+  f4_network_rules: findings.F4.network_rules
+  f5_function_set: findings.F5.function_set
+  f5_ex_ante_grouping: findings.F5.ex_ante_grouping
+  confirmatory_registry: confirmatory_registry
+  exploratory_policy: exploratory_policy
+  degrade_rules: degrade_rules
+  threshold_registry: threshold_registry
+  pending_data: pending_data
+  f2_descriptive_reporting: findings.F2.descriptive_reporting
+  f4_org_vendor_layer: findings.F4.org_vendor_layer
+  f5_org_quarter_layer: findings.F5.org_quarter_layer
+  f5_rule_layer: findings.F5.rule_layer
+  descriptive_claims: descriptive_claims
+  gate_C_status: gate_C_status
+  gate_g1_constraints: gate_g1_constraints
+  f4_limited_evidence: findings.F4.limited_evidence
+  f4_concentration_lock: findings.F4.concentration_indices
+  f5_feasibility_record: findings.F5.feasibility_record
+  f5_rule_precision: findings.F5.rule_layer.precision_test
+  final_status_summary: final_status_summary
+  evidence_files: evidence_files
+seven_element_contract:
+  required_elements:
+  - unit
+  - main_metric
+  - denominator
+  - window
+  - model
+  - min_acceptance
+  - competing_explanations
+  labels_cn:
+    unit: 单位
+    main_metric: 主指标
+    denominator: 分母
+    window: 窗口
+    model: 模型
+    min_acceptance: 最小验收
+    competing_explanations: 竞争解释
+  applies_to:
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  emptiness_rule: 任一 finding 缺任一元素，或该元素无实质内容 → G1 不通过；不允许写『见上文』『略』
+  claim_type_required: true
+  allowed_claim_types:
+  - confirmatory
+  - descriptive
+  - exploratory
+  v2_note: 七要素仍为必填；但 descriptive/exploratory 发现的 model 可写『无推断模型』，min_acceptance 写可复算与报告要求，不得为空
+data_contract:
+  source_of_truth: 正式研究/outputs/staged/
+  document_unit: publication_id
+  dedupe: content_sha256_full 精确同文组；保留全部刊发记录
+  org_units:
+    publisher: media_id（刊发机构）
+    reform_subject: reform_subject_id（改革主体）
+    rule: 两张映射表严格分开；F1/F2/F3 以 publisher（media_id）为观测主体；F4 以 receiver media_id × provider_control_group 为边单位；F5 以 media_id × quarter 为面板单位；reform_subject_id 仅作 F5 敏感性映射（DEC-7 机构—功能层上移）
+  text_source: 全库正文（articles_full.parquet / DB publication.body_text）
+  filtered_layer: A/B/C 为主分析；W 仅敏感性；video 正文为空 → 单列排除，不进任何分母
+  min_text_length: 200
+  time_column: publish_date（配合 date_precision）；published_at 仅作校验
+  required_version_fields:
+  - plan_version
+  - calendar_version
+  - panel_version
+  - extraction_batch_id
+  required_reporting_columns:
+  - n
+  - denominator
+  - coverage_rule
+  - not_observed_share
+  - unknown_share
+  - window
+  - spec_id
+  input_versions:
+    plan: v2
+    calendar: cal-v1.2024M01-2026M10（generated_at 2026-11-24T08:50:58Z）
+    panel: panel-v1（eligible_org_panel/publisher_month generated_at 2026-11-24T09:15:48Z / 09:13:14Z；org_function_period 09:15:48Z）
+    extraction: pending G2（当前 events_shard v1：51 条；P2 重抽后填 batch_id 与 rules_hash）
+    edge_table: f4-edges-v1-DEC9（6 validated / 18,398 candidates）
+    rule_lexicon: pending P2（规则词表落盘后填 sha256；当前 null 并见 gate_C_status.C5）
+    rule_layer: f5-rule-v1（precision 2.0%）
+  dup_handling:
+    F2: 按 fact_key 去重（同事实多篇只计 1 事件），事件行保留不删除，另报 row-level 计数
+    F5: I_it 按 fact_key 去重；U 按机构×功能×季聚合后不重复计同事实
+    F1: 按 content_sha256 同文组加权，不按刊发记录数直接累加
+    rule: 任何去重都必须同时报去重前/后计数（G1 约束 13）
+  data_sources:
+    f4_org_vendor_layer:
+      layer: org_vendor_edges
+      unit: receiver media_id × provider_control_group × function × quarter
+      snapshot_framework: 正式研究/outputs/staged/panel/network_period.parquet
+      g1_probe_evidence: 正式研究/outputs/audit/capability_check_v2.md §Q3（884+ 可辨边）
+      edge_table: null
+      edge_table_reason: P2 边表尚未落盘；落盘后路径与 sha256 写入 config/frozen/edge_table.sha256（owner data-retrieval）
+    f5_org_quarter_layer:
+      layer: org_quarter_function_panel
+      unit: media_id × quarter（function cells 聚合）
+      panel_framework: 正式研究/outputs/staged/panel/org_function_period.parquet + eligible_org_panel.parquet
+      evidence_layer: org_function_period.has_evidence/evidence_count/U_component 当前全 null（evidence_layer_status=not_yet_extracted）
+      g1_probe_evidence: gate_G1 §4：177 机构 × 12 季 = 1,158 机构-季度，695（60.0%）有功能部署证据
+    f5_rule_layer:
+      path: outputs/F5/org_quarter_function_rules.parquet
+      sha256: ab1398463f3a43e401e36d1511f59a165556b667bb545b8a4dd0ef08116fe536
+      status: built_not_usable
+      rule: 精确率 2.0% <0.50，禁止用于 U/I
+    f4_validated_edges:
+      path: outputs/F4/edges_clean.parquet
+      sha256: d89531b3316b3fd9de46e486fe8b701584c2c9adde8f3896e863d41181a47dff
+      status: built_limited_6_edges
+      rule: 仅 R3 判对边可入；候选层不得当边表
+    f5_reading_pack:
+      path: outputs/F5/f5_reading_pack.parquet
+      sha256: cfad45cac3672abf70f5b9d530c4a795189230991d3e1febef1cd0cd743079ba
+      status: prepared_not_judged
+time:
+  window:
+  - '2024-01-01'
+  - '2026-10-31'
+  calendar_table: 正式研究/outputs/staged/panel/calendar.parquet
+  full_quarters: 2024Q1—2026Q3（11 个）
+  partial: 2026Q4
+  annual_rule: 各年 1—10 月
+  truncation: 2026-10-31 右截尾；首次观测记左截断
+  project_clock: 认可日 D0 → 0-30 / 31-90 / 91-180 / 181-365 天互斥区间；6 / 12 / 18 / 24 月
+  org_clock: 部署日 D1 → 6 / 12 月；成熟队列 18 / 24 月
+  equal_length: 月度=自然月；季度=3 个自然月；所有对比窗口等长
+  coverage_drift:
+    panel: eligible_org_panel（2024H1 有稿机构，T0.5 产出）= F5 主面板
+    reason: 全库逐月有稿媒体数 2024-01 98 → 2024-04 58 → 2026-10 138；任何趋势必须先扣覆盖
+    main_rule: F2/F5 的主分母一律条件于当月可观测；未归一化的全库计数不得画趋势图
+    sensitivity: 时变可观测面板 + 覆盖率倒数加权（D5）
+    rule_2024h1_fixed_panel: F5 主面板 = 2024H1 有稿 109 家；F4 固定节点集 = 177 家刊发机构 + 10 供给集团
+    normalized_versions: F4：每季每 1,000 篇刊发记录的边数；F5：覆盖率倒数加权版；两者都必须与未归一化版并列报告（G1 约束 18）
+    forbidden: 禁止用未归一化的全库计数直接画趋势并作结论
+global_rules:
+  unknown_rule: unknown ≠ 0；not_observed ≠ 没有能力；缺失一律 null，不进分母、不填零
+  denominator_rule: 每个定量陈述必须同时给出分子、分母、覆盖规则、unknown 与 not_observed 比例；缺一即不得写进正文
+  weight_rule: 主分析一律单元等权（F1/F2 项目等权、F3/F4 事件等权、F5 机构等权）；禁止用发稿量作主权重；覆盖率权重只进敏感性
+  model_order_rule: 每个发现预注册 S0—S3 四个规格，S2 为主分析；所有规格都报；稳健性结果不得替换主分析；主结论以 S2 为准
+  multi_test_rule: 每发现预注册 1 项主对比（C-F*-1，共 5 项）；其余比较标 exploratory；5 项主对比按 95% CI 汇报，合并检验时用 Bonferroni α=0.01 作敏感性
+  freeze_rule: G2-pre 已冻结 v3（2026-11-24T20:14:17+08:00）；v1/v2 留档于 config/frozen/；冻结后新增分析一律 exploratory；不得改写主结论；解冻须写 04_运行日志/decisions.md（理由、影响、重跑清单），并重算 v3 sha256
+  coding_rule: 事件/路径/功能/供给关系一律『三 Agent 独立判断 + 主控裁定』；引句必须能在原文逐字检索；有争议入 disputed 清单
+  reporting_rule: 论文措辞按可观测范围限定：『在可观测范围内』『结构性不可观测』；不得写『没有扩散』『没有能力』
+  gate_mapping: G1=冻结本计划；G2=抽取质量；G3=五项最小验收；G4=claim 对账；G5=交付
+  claim_type_rule: 每个定量结论必须标 claim_type ∈ {confirmatory, descriptive, exploratory}；F2 只允许 descriptive；F1/F3 只允许 exploratory；F4/F5 在 G2 前不得写成 confirmatory 结论
+  precision_rule: 任何精确率/一致率必须写口径、样本 n、抽样框；点估计与 95% 区间并列；禁止用 1.0 引证命中率替代语义准确率
+  dedupe_rule: 同事实多篇：F2/F5 按 fact_key 去重、F1 按 content_sha256 加权；事件层不物理删除；去重前后计数并列
+  rule_layer_rule: 全库规则层结果必须经 300 篇分层判读 + 精确率校正（原始值与校正值并列）才可进正文；校正不可识别时只报原始值并标 limited
+  limited_claim_rule: limited 发现只允许写观测下界、可辨性与损失漏斗；禁止任何未估计的结构性指数（HHI/集中度/份额/趋势）；措辞须含『在可核验范围内』
+  feasibility_rule: feasibility_only 发现只允许写面板结构、方法可用性、判读包与成本；禁止任何 U/I/G/ΔG 数值；limitations 必须写『不可测 ≠ 不存在』
+  phantom_metric_rule: 降级发现禁止出现其撤回指标家族的任何数值（F4 网络集中度、F5 覆盖差距）；内部 provisional 结果不得流入正文、图表或摘要
+findings:
+  F1:
+    title: 成功的空壳——改革成果与生产知识的非对称流动
+    metric_family: 保留率/配对差（文本层）
+    seven_elements:
+      unit:
+        definition: source_knowledge_item × target_report_version：一次源端知识项披露 × 一个目标报道版本（按 bin 展开为三元组）
+        key_fields:
+        - project_id
+        - item_id
+        - source_publication_id
+        - target_publication_id
+        - bin
+        exclusions: 同 content_sha256_full 的目标版本只计一次；目标版本正文 <200 字或 content_kind=video → not_observable
+      main_metric:
+        name: R_mention_t（引用/提及保留率，探路）
+        definition: 在项目—事件层，source publicity 事件后 t 窗口内仍被至少一条目标文档提及的比例；分母=可观测目标文档数
+        status: exploratory
+        note: v1 的 R_t/D_t 需要知识项成果/实施二分，G1 未达成；本轮只报 mention 保留率，不得改写为 R_t、不得进摘要
+        bins:
+        - 0-30d
+        - 31-90d
+        - 91-180d
+        - 181-365d
+      denominator:
+        name: known_disclosed_t
+        definition: 源端已明确披露、且目标端在 bin t 内存在可观测目标版本的知识项三元组数
+        formula: N_t = Σ_p Σ_{item ∈ disclosed(p)} Σ_{v ∈ targets(item,p,t)} 1[text_observable(v)]
+        excluded:
+        - 源端未披露或披露不清的知识项 → 不进分母（不是 0）
+        - 目标版本正文 <200 字或 video → not_observable，不进分母
+        - 抽取判定 unknown 的三元组 → 不进分母也不进分子，单列 unknown_share
+        report:
+        - N_t
+        - n_projects_t
+        - disclosed_rate
+        - unknown_share
+        - not_observable_share
+      window:
+        reference: 源报道发布日期 T0（知识项披露日）
+        bins:
+        - 0-30d
+        - 31-90d
+        - 91-180d
+        - 181-365d
+        rules:
+        - 右截尾 2026-10-31；四个 bin 等长（日历日）
+        - 左截断：T0 < 2024-01-01 的源报道不入
+        - T0 + 365d > 2026-10-31 的三元组删失，只在可完整观测的 bin 计数并报删失比例
+      model:
+        primary_spec: S2
+        spec_order:
+          S0: 项目等权 D_t + 项目簇 bootstrap 2000 次
+          S1: pair 级 LPM：retained ~ type + bin + type×bin，project 簇稳健 SE
+          S2: S1 + 长度比分位 + 源项年龄 + 目标机构层级/形态（主分析）
+          S3: S2 + 目标媒体固定效应（若可估）
+        inference: D_t 的 95% CI 用项目簇 bootstrap 百分位；不报单 pair 显著性；不做逐 bin 显著性叠加
+      min_acceptance:
+        confirmatory: 不适用（C-F1-1 已撤回）
+        exploratory_reporting: 每个 bin 报 N（事件行）、项目数、分母、R_mention_t、95% bootstrap 区间（500 次，注明与 plan 2000 次差异）、删失比例
+        dg: 任一 bin N<30 或项目<5 → 该 bin 只报计数不报比例（DG-F1-1；P1 四个 bin 全部触发）
+      competing_explanations:
+      - id: CE-F1-1
+        threat: 篇幅压缩：成果型披露本身更短，保留率差异来自长度而非知识类型
+        control: 目标/源长度比分位分层；同媒体、同月、长度 ±20% 匹配同期普通报道
+        falsification: 分层后 |D| 缩小 ≥50% 或方向反转 → 结论降为 exploratory
+      - id: CE-F1-2
+        threat: 时效衰减：越早的 bin 越可能保留，差异只是时间效应
+        control: 控制源项年龄；只比较同 bin 内的 type 差；报 bin×type 交互
+        falsification: 控制源项年龄后 D 的 95% CI 含 0 → 不支持
+      - id: CE-F1-3
+        threat: 选择性披露：只披露成功经验的项目拉高保留率
+        control: 报每个项目披露率；限制到披露率 ≥60% 的项目重估
+        falsification: 限制样本后 D 符号反转或 CI 含 0 → 结论仅限高披露项目
+      - id: CE-F1-4
+        threat: 同文转载造成机械保留
+        control: verbatim_copy 标记；剔除转载后重估（独立性敏感性）
+        falsification: 剔除转载后 |D| 缩小 ≥50% → 保留主要是转载，需改写措辞
+      - id: CE-F1-5
+        threat: 主题池偏差：6,716 条筛选偏向成果宣传，实施型知识被系统性漏掉
+        control: 目标端用全库配对召回（D1），不用筛选池自证；W 层敏感性
+        falsification: 全库配对与筛选池配对的 D 符号不一致 → 结论不可靠
+      - id: CE-F1-6
+        threat: 抽取语义误差：保留判定把改写误判为保留
+        control: 三 Agent 复核；引证命中率 ≥98%；unknown 单列不进分母
+        falsification: 高影响三元组阳性一致率 <80% → 该字段降级 limited
+    pairing_rules:
+      source_items: 筛选层 A/B/C（W 仅敏感性）内、三 Agent 抽取且引句可逐字检索的知识项
+      type_rule: 成果型=交付物/效果/模型/产品；实施型=做法/流程/条件/角色/成本；无法判定 → unknown（单列）
+      target_candidates: 全库内与该项目/该知识主题匹配的报道（retrieval_log 召回，每候选带 recall_batch 与命中词）
+      retention_rule: 目标文本包含同一实质知识单元（逐字或可核对改写），须给引句 + 字符位置；full / partial / absent / unknown
+      copy_rule: 同 content_sha256_full 的转载记 verbatim_copy；保留判定不变，独立性敏感性中剔除
+      pairing_scope: 同一源知识项可对多个目标版本；目标版本按内容哈希去重；不跨项目配对
+    primary_contrast_ref: C-F1-1
+    status: exploratory
+    g1_classification:
+      gate: G1 conditional pass
+      decision: DEC-3（F1 保留但降 exploratory）
+      status: exploratory
+      reason: 知识项成果/实施二分未做；R2 口径下 traceable 仅 4 项（P16 33/3、P58 20/8、P35 16/3、P02 11/3），主口径 42 项目仅作召回上界；C-F1-1 撤回
+      may_enter_main_text: false
+      may_enter_abstract: false
+      allowed:
+      - R_mention_t 探路值（引用/提及保留率）
+      - 项目—事件层 pair 宇宙计数
+      - 不可观测比例
+      prohibited:
+      - R_t（成果/实施保留率）
+      - D_t 作为确认性配对差
+      - 把 mention 保留率称作知识保留率
+      - 进摘要/结论
+      recheck_gate: G2 复评；若完成知识项二分可申请解冻
+  F2:
+    title: 卓越的距离——行业认可与实践可迁移性分离
+    metric_family: 描述性事件构成/时间分布（不估计转化率；项目层）
+    seven_elements:
+      unit:
+        primary: project × receiver_org（事件层；仅描述性）
+        rows: pair-row 仅用于报接收方构成与阶梯；不构造 pair-month 风险集作率
+        key_fields:
+        - project_id
+        - receiver_org_raw
+        - receiver_media_id
+        - receiver_nature
+        - event_type
+        - fact_key
+        - dup_group_id
+      main_metric:
+        name: 描述性事件构成与时间分布（不估计转化率）
+        definition: 按 event_type × receiver_nature × 时间（月/季）报事件计数与占比；占比分母=可分类事件行（排除 unknown/留空），并单列 unknown 比例
+        estimand: null
+        direction: 不适用（descriptive）
+        status: descriptive
+      denominator:
+        descriptive_denominators:
+        - 事件占比：分母=可分类事件行；unknown/留空单列
+        - 接收方构成：分母=事件行（event 级）与 pair-row（行级）双报
+        - 覆盖率：分母=可观测 pair-month 上限（公式见下）；仅报比例，不作率
+        pair_month_upper_formula: possible_pair_month(p,o,m)=1[{o∈O_main(p)}∧has_doc(o,m)∧m≤min(24, followup_end−D0)]；仅作覆盖率分母
+        unknown_rule: unknown 不进分母、不填 0；not_observed（当月无稿）单列
+        report:
+        - n_events
+        - n_pair_rows
+        - denominator_pair_months
+        - not_observed_share
+        - unknown_share
+        - coverage_rule
+      window:
+        reference: D0 = 2024-09-02（锚点 1951603）
+        event_time_bins:
+        - 自 D0 起按月
+        - 自 D0 起按季
+        - 0-30 / 31-90 / 91-180 / 181-365 天（仅作时间分布分组，不作扩散估计）
+        right_censoring: '2026-10-31'
+        pre_window: 2024-03-02—2024-09-01（仅用于描述 D0 前已存在事件，不作基线风险）
+        note: v1 的 6/12/18/24 月风险窗口随 hazard 模型一并撤回
+      model:
+        primary_spec: descriptive_counts（无推断模型）
+        specs:
+        - S0 全样本事件计数 + 分类型时间分布
+        - S1 按 fact_key 去重后重复（主报告口径）
+        - S2 仅 self 类（项目自身事件史）
+        - S3 仅 named_external（外部接收方阶梯）
+        inference: 不做假设检验；如需区间只报 Wilson 描述性范围并注明
+        prohibited:
+        - logit/Cox/hazard
+        - π
+        - 阶段效应
+        - 扩散率
+      min_acceptance:
+        descriptive:
+        - n_events 报告去重前/后；n_pair_rows 单列
+        - 分母与不可观测比例可复算
+        - 接收方四类构成、类型构成、时间分布、signed 阶梯齐全
+        - DG-F2-1（traceable 4<10）与 DG-F2-2（部署事件 0<30）如实标注已触发
+        confirmatory: 不适用（main_outcome=null）
+        dg:
+        - DG-F2-1
+        - DG-F2-2
+        - DG-F2-3
+      competing_explanations:
+      - id: CE-F2-1
+        threat: 品牌注意力：百篇级提及多是日常品牌报道，被误当扩散
+        control: 事件编码要求『主体 + 对象 + 部署/学习动词』三要素；剔除纯品牌提及；控制项目基线提及量
+        falsification: 剔除纯品牌提及后事件数下降 ≥70% → 扩散主要是注意力，结论降级
+      - id: CE-F2-2
+        threat: 覆盖漂移：后期可观测机构更多，风险集扩大导致 π 上升
+        control: at-risk 条件于当月可观测；月固定效应 α_m；固定面板 + 覆盖率权重敏感性；报 at-risk 曲线
+        falsification: 加权与未加权 π(12) 方向相反 → 结论不成立
+      - id: CE-F2-3
+        threat: 自述宣传：事件只能由机构自述观测，公关稿抬高转化
+        control: 要求具体系统名/功能名 + 主体 + 上线/跑活动词；第三方报道交叉验证子样本
+        falsification: 第三方验证一致率 <60% → 事件字段降级 limited
+      - id: CE-F2-4
+        threat: 集团内行政扩散：同集团内部署被算作跨机构扩散
+        control: same_group 排除主风险集；纳入后看 π 变化
+        falsification: 纳入 same_group 后 π(12) 上升 ≥50% → 集团内扩散是主通道，结论改写
+      - id: CE-F2-5
+        threat: 项目异质性：个别高知名度项目驱动全部事件
+        control: 项目簇稳健；留一项目敏感性
+        falsification: 剔除任一项目后 π(12) 相对变化 >30% → 结论不稳，报项目分布
+      - id: CE-F2-6
+        threat: 反向因果/预趋势：认可前已有类似扩散，事件率与认可无关
+        control: D0 前 6 个月（2024-03-02—2024-09-01）事件率作安慰剂
+        falsification: pre-D0 月均事件率 ≥ post-D0 的 50% → 认可事件无独立贡献
+      - id: CE-F2-7
+        threat: 可观测性选择：爱发声的机构才被观测到
+        control: 报 not_observed 比例；上下界：not_observed 全记为事件（上界）与全记非事件（下界）
+        falsification: 上下界跨 0 → 结论只作描述
+    cohort:
+      main: 60 项（锚点名单 publication_id=1951603，广西日报 2024-09-02）
+      anchor_record:
+        publication_id: 1951603
+        publish_date: '2024-09-02'
+        title: 第四届中国报业深度融合发展创新案例名单
+      category_counts:
+        全媒体传播建设: 17
+        内容供给创新: 21
+        运营服务模式创新: 12
+        数字技术应用: 7
+        体制机制创新: 3
+      candidates: 同期候选 60—120 项（2024-09±6 月其它省级/国家级创新案例、大赛、示范名单）；仅 exploratory 扩展，不进主分析
+    recognition:
+      status_enum:
+      - confirmed_awarded
+      - confirmed_other_list
+      - unknown
+      confirmed_awarded: 锚点名单原文逐字匹配（项目名 + 申报单位）；60 项主队列全部适用
+      confirmed_other_list: 其它可核验名单（仅候选扩展用，exploratory）
+      unknown: 无法核验 → 单列表；不得记为未获奖、不得赋 0、不进主风险集
+      negative_evidence_rule: 本语料无法证明『未获奖』；不设 confirmed_not_awarded，缺名单 ≠ 未获奖
+    d0:
+      primary: '2024-09-02'
+      sensitivity: 项目首次公开预告/披露日（语料内最早一次可信指称）
+      pre_d0_rule: D0 前的提及/事件记 pre_recognition，不进主事件计数；作基线扩散与安慰剂
+    followup:
+      horizons:
+      - 6m
+      - 12m
+      - 18m
+      - 24m
+      censor: 2026-10-31；机构不可观测期记 gap（主分析允许 re-entry）或删失（敏感性单次连续观测）
+      reentry: 主分析允许 gap 后重新进入风险集；S-F2-5 为单次连续观测口径
+    event_ladder:
+      stages:
+        awareness: 提及项目/产品名，无评价或动作
+        learning: 学习/考察/借鉴/培训/研究 + 项目（主体为接收机构）
+        intent: 计划/拟/筹备/试点/招标 + 项目
+        signed: 签约/合同/协议/MOU，双方明确
+        deployed: 上线/部署/接入/启用/运行 + 主体=接收机构 + 对象=项目/功能
+        operating: 连续运行证据（≥2 个时点，或明示运行 ≥3 个月）
+      main_outcome: 首次 deployed 或 operating；signed 单独发生不算部署
+      rules:
+      - 计划/签约一律按 status 分层，不计入 deployed
+      - 事件主体必须是接收机构自身或其明确控制的团队；第三方转述需明示主体
+      - 同一项目同一机构多次事件取首次；升级到 operating 不改首次时间
+      - 日期精度到月 → 落该月；精度到年 → 该年首月并标 date_precision=year，敏感性前后各 1 月
+    risk_set:
+      status: frozen_for_descriptive_role
+      principle: 风险集 = 可被观测且可被该项目影响的 (project, receiver_org) 配对；既不是 199 家全集，也不是 60×199 全交叉
+      population_ladder:
+        media_table_rows: 199
+        with_any_doc_in_window: 177
+        without_any_doc: 22
+        source: 01 数据勘察报告 §2；199 为 media 表行数，177 为 window 内实际出现媒体数
+      org_inclusion:
+        O_main:
+          name: 主风险集机构集
+          rule: media_id 同时满足 IN-1..IN-4；项目级再扣除申报单位与同集团
+          membership:
+            IN-1: 2024-01-01—2024-06-30 至少 1 篇 document（= T0.5 eligible_org_panel 固定面板）
+            IN-2: 非项目申报单位（self）；自用/自建路径单列 self_path，不算跨机构扩散
+            IN-3: 不属于申报单位同一 control_group（same_group）；无法判定 → same_group=unknown，保留主集并在 S-F2-3 中排除
+            IN-4: 满足项目级 eligibility_scope（默认 all_media；仅当案例名/介绍明确限定形态时按白名单）
+          project_specific: O_main(p) = O_main − {declarant(p)} − {same_group(p)} − {eligibility_scope 不符者}
+        exclusions:
+        - code: EX-1
+          who: window 内无任何 document 的 22 家
+          label: not_observable
+          handling: 永不记 0，不进分母；论文报告为结构性不可观测
+        - code: EX-2
+          who: 2024H1 无稿、之后才出现的机构
+          label: late_entry
+          handling: 不进主风险集；在 S-F2-1 时间变动可观测性中纳入（覆盖率倒数加权）
+        - code: EX-3
+          who: 项目申报单位自身
+          label: self_path
+          handling: 排除主集；单独报告『自用/自建』，不与跨机构扩散混算
+        - code: EX-4
+          who: 与申报单位同 control_group 的机构
+          label: same_group_diffusion
+          handling: 排除主集；单独报告集团内扩散（S-F2-3 重纳入）
+        - code: EX-5
+          who: 项目级 eligibility_scope 明确不适用者
+          label: not_applicable
+          handling: 排除该项目配对；不记 0
+      project_inclusion:
+        P_main:
+          rule: 同时满足 IN-P1 与 IN-P2
+          IN-P1: recognition_status = confirmed_awarded（60 项锚点名单逐字匹配）
+          IN-P2: traceability = traceable：别名去噪后 ≥10 篇 distinct documents、≥3 家 distinct media，且 50 篇人工抽检中项目指称精确率 ≥0.80（T0.8 核验）
+        P_secondary: semi_traceable（3—9 篇，或 2 家媒体）→ 只进描述性计数与敏感性分母
+        P_excluded: untraceable（<3 篇或别名不可用）→ 不进主分母；计入『不可观测比例』，不赋 0
+        recognition_unknown: recognition_status=unknown 的项目/候选单列表，永不记 0，不进 F2 估计
+        IN-P2: traceable：≥10 篇 ∧ ≥3 家 ∧ R2 口径精确率 ≥0.909（G1 实测）；R2 下 traceable 4 项；主口径 9 项仅作召回上界；semi_traceable 只进敏感性、untraceable 不进主分母不赋 0
+      zero_rules:
+      - 未获奖/未知获奖 ≠ 0：recognition=unknown 单列，不进任何『未获奖组』
+      - 无稿月份 ≠ 0 事件：记 not_observed，当月不进分母
+      - 正文无项目指称 ≠ 未发生行为：不据此判 0
+      - 只有明示『未采用/未接入/已停止』且有原文证据，才可记 observed_no_event
+      sensitivity_sets:
+        S-F2-1: 时间变动可观测性：不要求 2024H1 有稿，任意月可观测即入风险集；覆盖率倒数加权
+        S-F2-2: 60 项全入分母下界：semi/untraceable 项目记 0 事件（下界情景），只作敏感性，不进主分析
+        S-F2-3: 排除 same_group=unknown 的全部配对
+        S-F2-4: 同期候选队列（confirmed_other_list）扩展，exploratory
+        S-F2-5: 单次连续观测：首次不可观测即删失
+        S-F2-6: D0 改为首次公开预告日（如 2024-07-08 重庆日报预报名单）
+      g1_caliber:
+        O_main_n: 109
+        r2_traceable_n: 4
+        r2_projects:
+        - P16
+        - P58
+        - P35
+        - P02
+        main_caliber_traceable_n: 9
+        main_caliber_role: 仅作召回上界；不作为主分母
+        alias_precision_r2: 0.909
+        note: R2 口径（精确率 0.909）下 traceable=4；IN-P2 的分母以 R2 为准
+    ex_ante_grouping:
+      status: frozen_at_G1
+      purpose: 描述性分层 + exploratory 资源适配分析；F2 主对比（C-F2-1）不含任何子组检验
+      time_rule: 所有分组变量测量截止 2024-06-30；只用非结果期、2026-10-31 前可得的信息；禁止用 2024H2 及以后数据分组
+      freeze_at: G1
+      variables:
+      - id: G-F2-1
+        name: level
+        label: 层级
+        source: media 维表行政层级
+        values:
+        - central
+        - province
+        - city
+        missing: unknown 单列，不并入
+      - id: G-F2-2
+        name: form
+        label: 形态
+        source: media 维表 track
+        values:
+        - newspaper
+        - website
+        - broadcast
+        missing: unknown 单列
+      - id: G-F2-3
+        name: region
+        label: 地区
+        source: media 维表大区
+        values:
+        - east
+        - west
+        - south
+        - north
+        - central
+        - national
+        note: national 与 level=central 共线，回归中不同时入模；描述分层用 6 类
+        missing: unknown 单列
+      - id: G-F2-4
+        name: baseline_output_quartile
+        label: 基期发稿量分位
+        definition: 2024-01-01—2024-06-30 的 document 数（按 publisher_month 聚合）
+        cut_rule: 在 109 家固定面板 2024H1 n_docs 上计算 q25/q50/q75（quantile, method=linear）；边界并列归低档；切点已冻结：q25=1533、q50=3025、q75=6010
+        values:
+        - Q1
+        - Q2
+        - Q3
+        - Q4
+        cut_points:
+          q25: 1533
+          q50: 3025
+          q75: 6010
+        cut_basis: 109 家固定面板 2024H1 n_docs，numpy linear 分位；边界并列归低档
+        status: fixed
+      - id: G-F2-5
+        name: declarant_type
+        label: 申报单位类型（项目层）
+        source: T0.2 项目登记（锚点名单原文）
+        values:
+        - 报业集团
+        - 报社
+        - 广电/网站
+        - 其他
+        - unknown
+      - id: G-F2-6
+        name: category
+        label: 创新类别（项目层）
+        source: T0.2 项目登记
+        values:
+        - 全媒体传播建设
+        - 内容供给创新
+        - 运营服务模式创新
+        - 数字技术应用
+        - 体制机制创新
+      allowed_in_model:
+      - level
+      - form
+      - region
+      - baseline_output_quartile
+      - declarant_type
+      - category
+      forbidden:
+      - 2024H2 及以后测量的任何变量
+      - 结果期的覆盖/发稿量/事件
+      - 名单之外的荣誉信息
+      - 事后识别的部署/创新事件
+      subgroup_rule: level×form 9 格；cell n <20 家并入 other 仅描述；所有子组比较标 exploratory
+    primary_contrast_ref: null
+    status: descriptive
+    g1_classification:
+      gate: G1 conditional pass
+      decision: DEC-3 + DEC-7
+      status: descriptive
+      reason: 51 条事件中具名外部接收方仅 1 条且停在 signed；首次 deployed|operating 的具名外部 main_outcome=0；全量盘点 self 32/collective 13/named 5/空 1
+      may_enter_main_text: true
+      claim_type: descriptive
+      estimand: null
+    main_outcome: null
+    main_outcome_reason: main_outcome（首次 deployed|operating 且 receiver_granularity=named 且非 self/same_group）在 P1 池内为 0；按 G1 约束 15，collective 不构造 pair；0 是测量能力边界，不是『无人采用』
+    descriptive_reporting:
+      allowed_quantities:
+      - 51 条事件按 event_type 计数与占比（分母=可分类事件行，单列 unknown/留空）
+      - 事件时间分布（自 D0=2024-09-02 起按月/季；event_date 缺失时用 publish_date 并标 date_source）
+      - 接收方性质构成：event 级与 pair-row 级双口径（self / collective / named_external / unknown）
+      - pair 阶梯：signed 5 对 / 首次 deployed|operating 0 对；signed 5 对逐对列名（P58 2025-01-18 江西日报社/西藏日报社/宁波日报报业集团/盐阜大众报报业集团/阜阳市融媒体中心）
+      - 可观测 pair-month 上限与不可观测比例（12m 4,652 / 上限 8,450 / 44.95%；6m 2,438）
+      - 检测覆盖率：63/293 篇 = 21.5%
+      - 去重前后计数（fact_key 独立事实 31 vs 事件行 51）
+      prohibited:
+      - hazard / hazard ratio / Cox / logit 风险模型
+      - π(6)/π(12)/累计扩散曲线/扩散率/阶段效应/转化率
+      - 任何把 0 解释为『没有采用』『没有扩散』的措辞
+      - 把 collective 计入 pair 分母或构造 pair
+      reporting_template:
+      - n_events（去重前/后）
+      - denominator（可观测 pair-month 公式与数值）
+      - not_observed_share（不可观测比例）
+      - coverage_note（检测覆盖率与抽样框）
+      - receiver_nature_counts（event 级 / pair-row 级）
+      - type_counts（event_type × 时间）
+      - ladder_counts（publicity→learning→signed→deployed→operating）
+      - date_source_mix（body/title/publish_date/inferred/none 计数）
+      receiver_nature_rule: self=申报方自身或其控股品牌；collective=群体/区域泛指；named_external=具名外部机构且非本集团；unknown=留空或不可判。collective 不构造 pair、不进 pair 分母（G1 约束 15）
+      wording:
+      - 在可观测范围内，认可后的可见传播以自述与集体泛指为主
+      - 具名跨机构采用证据在 P1 检测池内为零
+      - 这是测量能力边界（检测覆盖率 21.5%），不是『无人采用』
+      pilot_evidence_for_caliber_only:
+        note: 以下为 P1 实测值，仅用于口径参照，不进入 plan 的推断
+        n_events: 51
+        type_counts:
+          publicity: 21
+          deployed: 12
+          onward_supply: 6
+          signed: 4
+          operating: 4
+          learning: 3
+          original_innovation: 1
+        receiver_event_level:
+          self: 40
+          collective: 6
+          named_external: 1
+          unknown: 4
+        receiver_pair_row_level:
+          self: 40
+          collective: 11
+          named_external: 5
+          unknown: 4
+        pair_months_6m: 2438
+        pair_months_12m: 4652
+        pair_months_12m_upper: 8450
+        not_observed_share_12m: 0.4495
+        signed_pairs: 5
+        main_outcome_pairs: 0
+        independent_facts_after_fact_key_dedupe: 31
+        date_source_fallback_publish_date: 18
+    historical_v1_model:
+      note: v1 的离散时间 logit hazard 模型与 π(6)/π(12) 估计量全部归档，不执行；仅在方法附录说明为何撤回
+      withdrawn_specs:
+      - S0 α_m
+      - S1 +项目随机截距
+      - S2 +事前协变量（v1 主分析）
+      - S3 +覆盖控制
+      withdrawn_estimand: π(τ)=1−Π(1−h_m)
+      withdrawn_contrast: C-F2-1
+    withdrawn_contrast: C-F2-1
+    interpretation_note: CE-F2-1…7 保留为解释与限制清单，不作为可检验假设；每条仅用于说明描述性结论的可能替代解释
+  F3:
+    title: 创新的贫困——能力再生产分化
+    metric_family: 采用路径类型/后续创新事件（机构—项目层）
+    seven_elements:
+      unit:
+        definition: receiver_org × project；起点 = F2 中 status ∈ {deployed, operating} 的采用事件
+        key_fields:
+        - media_id
+        - project_id
+        - d1_date
+        - path_type
+        - innovation_event_id
+      main_metric:
+        name: 路径类型分布（持续服务接入 / 独立实施 / 联合研发）
+        definition: P(path) = 该 path 的采用事件数 / 路径可分类的采用事件数；报三类占比 + 95% CI
+        direction: 独立实施占比越高，能力再生产越强；不预设方向阈值，按精度判定
+        secondary: 6/12 月后续实质创新发生率（exploratory，只作计数与交叉表，不作能力差距估计）
+      denominator:
+        definition: 起点事件集合：F2 中 deployed/operating 且非计划/签约；每个窗口分母 = 起点中该窗口可观测（≥1 篇 document）的采用事件
+        formula: 'n_paths = |{起点事件 : path_type ≠ unknown 且窗口可观测}|'
+        excluded:
+        - 计划/签约 → 不进起点
+        - 路径证据不足 → path_type=unknown，不进路径分布分母，单列 unknown_path_share
+        - 窗口内无可观测 document → not_observable，不进分母
+        report:
+        - n_start_events
+        - n_paths_classified
+        - unknown_path_share
+        - not_observable_share
+        - window
+      window:
+        start: 部署日 D1（F2 事件日期）
+        horizons:
+        - 6m
+        - 12m
+        mature:
+        - 18m
+        - 24m
+        censoring: D1 + horizon > 2026-10-31 → 该窗口删失；6m 删失比例 >40% → 该窗口 limited
+      model:
+        primary: 多项 logit（path_type ~ 事前协变量，project 簇稳健）+ 描述性占比（bootstrap 2000）
+        primary_spec: S2
+        spec_order:
+          S0: 描述性三类占比 + 95% bootstrap CI
+          S1: 多项 logit：path_type ~ 1（仅基线）
+          S2: S1 + 事前协变量（层级/形态/基期发稿量分位/项目类别）（主分析）
+          S3: S2 + 窗口长度与删失指示
+        inference: 占比报 95% CI；主对比 C-F3-1 判定用 CI 宽度与样本量，不做显著性阈值游戏
+      min_acceptance:
+        start_events: 起点事件 ≥20
+        horizons: ≥2 个共同窗口（6m/12m）
+        per_window: 每窗口路径可分类事件 ≥8
+        precision: 主占比 95% CI 宽度 ≤0.30
+        fallback: 否则 DG-F3-1：只做路径类型分布 + 3—5 组案例对照，标 exploratory
+      competing_explanations:
+      - id: CE-F3-1
+        threat: 『持续接入』被误判为独立：把订阅/续费当自建能力
+        control: 路径证据要求出现建设/开发/自建/联合等动词与主体；仅使用/续费 → 持续服务接入
+        falsification: 独立实施事件中 ≥20% 只有 1 条弱证据 → 该路径合并入 unknown
+      - id: CE-F3-2
+        threat: 宣传稿：机构把采购包装成自研
+        control: 要求对象、主体、时间三要素；第三方报道交叉验证；无第三方时标 self_report
+        falsification: self_report 占比 ≥70% → 结论只作描述
+      - id: CE-F3-3
+        threat: 联合研发归属不清：合作方贡献被算给接收机构
+        control: 明示共同开发/联合实验室/共建协议才归联合研发；否则 unknown
+        falsification: 联合研发占比 >50% 且证据多为模糊表述 → 降为二分类（接入 vs 自建）
+      - id: CE-F3-4
+        threat: 选择性报道：只有成功机构公开路径
+        control: 报路径可分类率与不可观测比例；按可观测性分档比较
+        falsification: 可分类率 <50% → DG-F3-1 描述性
+      - id: CE-F3-5
+        threat: 右删失：后期部署来不及观察后续创新
+        control: 只用完整窗口；报删失比例；删失按事件史处理
+        falsification: 6m 删失 >40% → 该窗口 limited
+      - id: CE-F3-6
+        threat: 起点偏差：F2 事件定义变化会改变起点集合
+        control: 用 F2 敏感性集（S-F2-1/S-F2-6）的起点重估路径分布
+        falsification: 两种起点的路径分布差异 >20 个百分点 → 结论不稳
+    path_rules:
+      definitions:
+        持续服务接入: 接收机构持续使用供给方系统/服务（接入、订阅、续费、托管），无自建证据
+        独立实施: 接收机构自建/自研/独立采购第三方（非项目供给方）实施，有建设或开发证据
+        联合研发: 与供给方或第三方共同开发/共建，有联合协议或共同研发证据
+      evidence_requirements: 每条路径 ≥1 条原文引句 + 主体 + 对象 + 时间；否则 unknown
+      time_rule: 路径类型按 6m 窗口内首次出现的类型判定；同窗口内多类型 → 取证据最强类型，并记 path_mixed=true
+    dependency: 起点来自 F2；F2 降级为描述性时，F3 起点同样只能用可观测 deployed/operating 事件，且不得使用 hazard 结果
+    primary_contrast_ref: C-F3-1
+    status: exploratory
+    g1_classification:
+      gate: G1 conditional pass
+      decision: DEC-7（F3 降案例对照）
+      status: exploratory
+      reason: P1 起点 deployed/operating 16 条、可分类 10 条、unknown 6 条（37.5%）；具名外部 deployed 0 条；DG-F3-1 触发
+      may_enter_main_text: false
+      allowed:
+      - 路径类型计数（独立实施 6 / 联合研发 3 / 持续服务接入 1 / unknown 6）
+      - 5 组去重案例对照表
+      - 不可观测说明
+      prohibited:
+      - 三类占比的推断统计
+      - 路径—绩效因果
+      - 把 P1 计数外推为全库分布
+      recheck_gate: G2；若重抽后起点≥20 可申请恢复路径模型
+    case_reporting:
+      n_cases: 5
+      dedupe_rule: project × receiver × path × date 去重；同事实多篇只计 1 组
+      table_fields:
+      - case_id
+      - project_id
+      - receiver
+      - path
+      - D1
+      - evidence_quote
+      - provider
+      - unknown_reason
+      wording: 只作案例叙述，不作分布推断；明确『16 条起点仅覆盖 63/293 篇检测池（21.5%）』
+  F4:
+    title: 联结的稀薄（不可见）——组织间技术供给关系在公开话语中的可辨识下界
+    metric_family: 语料可辨性 / 可辨供给边计数（原『网络集中度/有效供方/k_i』家族随 C-F4-1 一并撤回，禁止再用）
+    seven_elements:
+      unit:
+        primary: 可辨机构—供方有向边（validated edge）：经 R3 结构主语规则抽出且人工判对、可回溯 publication_id 与连续引文
+        key_fields:
+        - edge_id
+        - provider_name
+        - provider_control_group
+        - receiver_org_name
+        - event_type
+        - publication_id
+        - event_date
+        - quote
+        auxiliary_units:
+        - 候选文档
+        - 规则层行
+        - 去重对
+        secondary: 项目队列 7 边仅作 historical_pilot 附注，不进主分析
+      main_metric:
+        name: 可辨供给边计数 n_edges 与损失漏斗各层保留量
+        definition: n_edges=6；漏斗：18,398 候选文档 → 7,476 行/5,394 篇 → 404 方向已知行 → 326 去噪行 → 148 对 → 61 对（R2）→ 7 对（R3）→ 6 可验证边；辅以三套规则精确率与 Wilson 95% CI
+        reporting_required:
+        - n_edges
+        - 漏斗每层计数与损失原因
+        - 三套规则精度
+        - 6 条边明细
+        - 覆盖（媒体/供方/控制集团）
+        direction: 观测下界，不估计供给关系总体，不估计结构性特征
+      denominator:
+        definition: 漏斗起点=候选文档 18,398 篇（供方别名 ∧ 部署/签约动词同篇）；每层报告保留量与损失原因；可辨边分母=经 R3 规则抽出的候选对 7
+        formula: 'validation_rate = 6 / 18,398 ≈ 0.00033；precision: R1 10/100、R2 9/61、R3 6/7'
+        excluded:
+        - 方向不明 7,072 行（unknown_direction）不进分母
+        - 群体名/unknown 接收方不建边
+        - 计划/签约不升格为 deployed 边
+        report:
+        - 每层漏斗
+        - 三套精度与 CI
+        - 噪声族
+        - 6 边明细
+      window:
+        primary: 全研究窗口 2024-01-01—2026-10-31；可辨边实际发生日 2024-01-18—2026-04-18
+        quarters: 不做季度快照估计（边量不足，11 季快照规则仅存档不执行）
+      model:
+        primary_spec: 描述性计数与比例；不估计任何网络结构参数
+        specs:
+        - S0 漏斗计数（唯一执行规格）
+        inference: Wilson 95% CI 仅用于精度比例；不做斜率、不做置换、不做结构模型
+        precision_gate: 0.85 点估计且 Wilson 下界 ≥0.80（未达标：R3 0.857[0.487,0.974]，n=7）
+      min_acceptance:
+        main:
+        - 可辨边 ≥6 且每条可回溯 publication_id 与连续引文
+        - 三套规则精度与 Wilson 区间全部报告
+        - 损失漏斗每层计数可复算
+        - concentration_indices.computed=false
+        measured:
+          validated_edges: 6
+          receivers: 5
+          providers: 3
+          control_groups: 3
+          limited_claim_met: true
+          confirmatory_claim_met: false
+        fail_action: DG-F4-2 已触发 → limited；只能写观测下界与方法学发现
+      competing_explanations:
+      - id: CE-F4-1
+        threat: 节点集变化：HHI 上升只是可观测机构变多/变少
+        control: S3 固定节点集
+        falsification: 固定节点集后方向反转 → 结论不成立
+        status: withdrawn_metric_not_estimated
+      - id: CE-F4-2
+        threat: 报道量增长：边数随篇数上涨
+        control: 边覆盖密度/份额
+        falsification: 归一后趋势消失 → 只报覆盖
+        status: withdrawn_metric_not_estimated
+      - id: CE-F4-3
+        threat: 同集团合并/自有路径被算作独立供给
+        control: 同 control_group 合并；k_self 单列
+        falsification: 不合并则趋势反转 → 以合并为准
+        status: withdrawn_metric_not_estimated
+      - id: CE-F4-4
+        threat: 供给方识别误差：商业技术商 vs 媒体集团混同
+        control: 供给方分两类；unknown 不建边；报识别率
+        falsification: unknown 方向占比 >40% → 只报可辨边
+        status: active_and_confirmed（unknown_direction 7,072/7,476=94.6%）
+      - id: CE-F4-5
+        threat: 功能归属并列：一条边计入两个功能
+        control: 固定互斥归主功能
+        falsification: unknown 功能占比 >30% → 功能层降描述
+        status: withdrawn_metric_not_estimated
+      - id: CE-F4-6
+        threat: 情景模拟被当作现实
+        control: 情景只作反事实
+        falsification: 把情景写成事实 → 删除
+        status: active_no_scenario_reported
+      - id: CE-F4-7
+        threat: 广告/招聘/股市噪声
+        control: 噪声排除 + 100 条人工审计
+        falsification: 噪声率 >20% → 降描述
+        status: applied（噪声排除 2,060 行）
+      - id: CE-F4-8
+        threat: 报道量驱动的边数膨胀
+        control: 归一化后趋势
+        falsification: 方向相反 → 以归一化为准
+        status: not_applicable_no_trend_reported
+      - id: CE-F4-9
+        threat: 新闻语料的选择性报道：机构只在合作时才报道，或从不报道日常采购
+        control: 把可辨识性本身作为发现，不做总体推断
+        falsification: 若能找到系统性未报道证据 → 只作方法学限制
+        status: active_core_interpretation
+    network_rules:
+      provider_definition: 提供技术系统/平台/内容服务并被原文明示的自然人/机构/集团；媒体集团内部技术公司并入 control_group
+      receiver_definition: 使用/接入/被服务的 media_id
+      calibers:
+        新增边: 该快照内首次出现 deployed/operating 的边
+        当期运行边: 该快照时点仍在使用/运行的边（主口径）
+        累计历史边: 截至该时点曾出现的全部边
+      same_group: 供给方与接收方同 control_group → 记 own_path，不算独立供给
+      own_path: 机构自建系统/平台单列 k_self ∈ {0,1}，不进 HHI 分子
+      scenario: 删除边/随机置换边仅作反事实，不声称现实停运
+      execution_status: not_executed_limited（三口径/快照/置换规则存档，未执行）
+    primary_contrast_ref: null
+    status: limited
+    g1_classification:
+      gate: G2-pre；DEC-9
+      decision: DEC-9（2026-11-24 19:26 生效，Lead 20:08 复核）
+      status: limited
+      may_enter_main_text: true
+      claim_type: limited
+      reason: 可验证边 6 条、覆盖 5 家媒体/3 家供方/3 控制集团；语料可辨性极低（18,398 候选文档 → 6 条），不足以估计任何集中度指标
+      allowed_claims:
+      - 可辨供给边计数 6 条及其 publication_id/引文明细
+      - 损失漏斗各层计数（18,398 → 7,476 行/5,394 篇 → 404 → 326 → 148 → 61 → 7 → 6）
+      - 三套规则的精确率点估计与 Wilson 95% CI（R1/R2/R3）
+      - 噪声族构成（third_party_receiver 47/90、distribution_channel 33/90、old_news 7/90、generic 3/90）
+      - 『观测下界』与『语料结构性不可见』的方法学表述
+      prohibited_claims:
+      - HHI、effective_suppliers、1/HHI、k_i、C_t、份额、集中度、收缩、垄断、竞争格局
+      - 任何季度/半年趋势、斜率、置换检验结论
+      - 把 6 条边外推为总体供给关系，或推断未出现边的机构『没有合作』
+      - 把候选 884+/18,398 当作边表规模
+      wording:
+      - 在可核验范围内，媒体机构—技术供方的供给关系仅 6 条可辨边
+      - 这是观测下界，不是供给关系总量估计
+      - 新闻语料极少在同一句同时点名采用方与供给方（方向已知仅占规则层 5.4%）
+    org_vendor_layer:
+      status: archived_limited（候选层保留备查，不得据以计算任何集中度指标）
+      unit: receiver media_id × provider_control_group × function × quarter
+      source:
+        snapshot_framework: 正式研究/outputs/staged/panel/network_period.parquet
+        g1_probe: 正式研究/outputs/audit/capability_check_v2.md §Q3：884+ 可辨边；供给方提及：字节 153 家、阿里 152、华为 136、腾讯 118、科大讯飞 106、百度 106、新华三 45、传播大脑 10、新华智云 5、天目蓝云 4
+        edge_table: null
+        edge_table_reason: P2 边表待落盘；落盘后路径与 sha256 写入 config/frozen/edge_table.sha256
+      provider_groups:
+      - 字节跳动（抖音/今日头条/火山引擎）
+      - 阿里巴巴（阿里云/蚂蚁）
+      - 华为（华为云）
+      - 腾讯（腾讯云/微信）
+      - 科大讯飞
+      - 百度（百度智能云）
+      - 新华三
+      - 传播大脑
+      - 新华智云
+      - 天目蓝云
+      control_group_merge:
+        字节跳动|抖音|今日头条|火山引擎: 字节系
+        阿里巴巴|阿里云|蚂蚁集团|支付宝: 阿里系
+        华为|华为云: 华为系
+        腾讯|腾讯云|微信: 腾讯系
+        科大讯飞|讯飞: 科大讯飞
+        百度|百度智能云|百度公司: 百度系
+        新华三|H3C: 新华三
+        传播大脑|传播大脑科技（浙江）股份有限公司: 传播大脑
+        新华智云: 新华智云
+        天目蓝云|天目云: 天目蓝云
+        rule: 未列入合并表的供给方记 unknown_provider，不并入任何集团；同集团子品牌一律合并后计 1 个供给方；传播大脑与浙江日报报业集团同集团 → 其内部边记 own_path 不计独立供给
+      edge_definition: receiver（刊发机构 media_id）在 quarter 内使用 provider_control_group 提供的功能系统/服务，且有 ≥1 条逐字引句 + 主体 + 对象 + 部署/运行动词
+      direction_rules:
+        provider_to_receiver: 供给方提供、接收方使用/接入/采购/共建
+        receiver_to_provider: 接收方反向输出（如媒体向技术公司输出内容/数据）→ 记 reverse 边单列
+        joint: 联合研发/共建 → 记 joint 边，按功能归 1 主功能
+        unclear: 方向不清 → 不建边，记 unknown_direction（G1 约束 16 证据要求）
+      calibers:
+        新增边: 首次出现该 (provider,receiver,function) 的季
+        当期运行边: 该季有运行/服务证据（主口径 S2）
+        累计历史边: 截至该季曾出现过（stock）
+      noise_exclusion:
+        exclude_domains:
+        - 广告/软文/榜单招商
+        - 招聘启事
+        - 股市/融资/财报行情
+        - 产品广告与活动报名
+        - 纯转发通稿
+        - 会议报名
+        include_verb_whitelist:
+        - 部署
+        - 上线
+        - 接入
+        - 采购
+        - 共建
+        - 联合开发
+        - 托管
+        - 订阅
+        - 续费
+        - 承建
+        subject_rule: provider 与 receiver 至少一方为具名机构；双方均为泛指（『某互联网公司』『多家平台』）不建边
+        audit_sample: 抽 100 条人工判噪声，落盘 config/frozen/edge_noise_audit.csv
+        owner: data-retrieval
+      precision_validation:
+        sample_n: 120
+        stratify: provider_group × period × caliber
+        judge: 边是否存在（provider-receiver-function 三元组）且方向正确
+        threshold_point: 0.85
+        threshold_wilson_lower: 0.8
+        fail_action: DG-F4-2（主分析降为描述性/limited）
+        owner: validation
+        gate: G2
+      fixed_node_set:
+        publishers: 177
+        providers: 10
+        rule: S3 固定节点集；节点进出不得改变主分析口径
+      normalization: 每季每 1,000 篇刊发记录的边数（receiver 分母）；未归一化与归一化两版并列（G1 约束 18）
+      snapshot_rule: 快照边 <20 → 该快照只描述；≥2 快照各 ≥20 边且 ≥3 供给方才进入趋势推断
+      permutation_policy: C_t 置换 5000 次仅作敏感性（S3），不得以其结论替代 S2 主分析
+      role: methodology_and_lower_bound_only
+      usable_for_structural_claims: false
+      validated_edges: 6
+    historical_pilot:
+      layer: project_cohort（v1 口径）
+      n_nodes: 6
+      n_edges: 7
+      in_window_edges: 3
+      in_window_detail: 2 条同集团 own_path（传播大脑→潮新闻）+ 1 条 signed（P58 2025-01-18 一行 5 家具名机构，media_id 全 null）
+      outside_window: 百度→广州日报（2023-03-01，早于 D0/窗口）
+      role: 仅作附录历史对照（historical_pilot）；不参与主分析、不作 HHI 趋势、不报显著性
+      reason: 项目队列层面仅 7 边且无具名外部 deployed；按 DEC-7 上移机构—供应商层
+      status: historical_pilot_only（7 边/6 节点，窗口内 3 条，仅附注）
+    competing_explanations_extra:
+    - id: CE-F4-7
+      name: 广告/招聘/股市噪声
+      check: 噪声排除规则 + 100 条人工审计；噪声率 >20% → 主分析降描述
+    - id: CE-F4-8
+      name: 报道量驱动的边数膨胀
+      check: 归一化后边数趋势与未归一化趋势方向相反 → 以归一化为准（DG-F5-2 同理）
+    withdrawn_contrast:
+      id: C-F4-1
+      withdrawn_at: '2026-11-24T20:14:17+08:00'
+      decision: DEC-9
+      reason: 三套规则精度 R1 0.100[0.055,0.174] n=100、R2 0.148[0.080,0.257] n=61、R3 0.857[0.487,0.974] n=7；可验证边仅 6 条（<100），Wilson 下界远低于 0.80；DG-F4-2 触发
+      evidence:
+      - outputs/F4/f4_verdict.md
+      - outputs/F4/edge_precision_report.md
+      - outputs/F4/f4_observability.md
+    concentration_indices:
+      computed: false
+      computed_at: null
+      reason: 可验证边 6 条、覆盖 5 家媒体，不足以估计 HHI/集中度/有效供方（见 f4_verdict.md）
+      source: outputs/F4/network_summary.json → concentration_indices.computed=false
+      prohibited_reuse: 任何以 884+/18,398/7,476 为分子或分母重算的集中度指标同样禁止
+    limited_evidence:
+      decision: DEC-9
+      funnel:
+      - stage: 候选文档（供方别名 ∧ 部署/签约动词同篇）
+        value: 18398
+        unit: 篇
+      - stage: R1 规则层边
+        value: 7476
+        unit: 行
+        docs: 5394
+      - stage: R1 方向已知
+        value: 404
+        unit: 行
+        share_of_r1: 0.054
+      - stage: R1 去噪后
+        value: 326
+        unit: 行
+        noise_excluded_rows: 2060
+      - stage: 去重（供方×接收机构）
+        value: 148
+        unit: 对
+        receivers: 65
+      - stage: R2 收紧
+        value: 61
+        unit: 对
+        rows: 115
+      - stage: R3 结构主语
+        value: 7
+        unit: 对
+        rows: 15
+      - stage: 可验证边
+        value: 6
+        unit: 条
+      precision_rules:
+      - rule: R1
+        caliber: 供方别名 + 部署/签约动词，同段 ±300 字
+        n: 100
+        correct: 10
+        precision: 0.1
+        wilson95:
+        - 0.055
+        - 0.174
+        meets_0_85: false
+      - rule: R2
+        caliber: 排除渠道别名；媒体/供方同句且有连接词；跨度≤60；署名过滤
+        n: 61
+        correct: 9
+        precision: 0.148
+        wilson95:
+        - 0.08
+        - 0.257
+        meets_0_85: false
+      - rule: R3
+        caliber: 结构主语：媒体名紧邻连接词、为并列结构第一项；动词距供方≤60；署名不作主语
+        n: 7
+        correct: 6
+        precision: 0.857
+        wilson95:
+        - 0.487
+        - 0.974
+        meets_0_85: point_only_lower_bound_fail
+      validated_edges:
+      - receiver: 北京日报
+        provider: 华为
+        control_group: CG_HUAWEI
+        event_type: signed
+        publication_id: 1575386
+        date: '2024-01-18'
+        quote: 北京日报社与华为签署鸿蒙原生应用开发合作协议
+      - receiver: 央视网
+        provider: 华为
+        control_group: CG_HUAWEI
+        event_type: deployed
+        publication_id: 1920997
+        date: '2024-03-21'
+        quote: 央视网与华为、中国电信等企业合作，引入5G+VR、5G+4K
+      - receiver: 湖南日报
+        provider: 华为
+        control_group: CG_HUAWEI
+        event_type: deployed
+        publication_id: 358070
+        date: '2024-06-14'
+        quote: 湖南日报社与华为终端达成合作，加入鸿蒙原生应用开发计划
+      - receiver: 海南日报
+        provider: 腾讯
+        control_group: CG_TENCENT
+        event_type: joint_rnd
+        publication_id: 761559
+        date: '2024-07-04'
+        quote: 海南日报与腾讯混元联合共建AI融媒体创新中心
+      - receiver: 湖南日报
+        provider: 腾讯
+        control_group: CG_TENCENT
+        event_type: signed
+        publication_id: 391850
+        date: '2024-08-11'
+        quote: 湖南日报社与腾讯、央视网、文盾签约，共建内容安全风控系统
+      - receiver: 安徽日报
+        provider: 传播大脑
+        control_group: CG_CHUANBO
+        event_type: signed
+        publication_id: 1549860
+        date: '2026-04-18'
+        quote: 安徽日报报业集团与传播大脑签署战略合作协议
+      coverage:
+        receivers: 5
+        providers: 3
+        control_groups: 3
+        date_range:
+        - '2024-01-18'
+        - '2026-04-18'
+      noise_families_r1:
+        third_party_receiver: 47
+        distribution_channel: 33
+        old_news_or_listing: 7
+        generic_phrase: 3
+        total_wrong: 90
+        n: 100
+      r2_self_reference:
+        count: 42
+        denominator: 61
+        share: 0.689
+      interpretation: 这 6 条边应读作观测下界：规则每收紧一步都在剔除他机构误归、渠道分发与泛词命中，而不是在估计真实供给关系的总体；F4 的实质结论是『新闻语料结构性不可见』，与 F1/F2 同向。
+  F5:
+    title: 追赶的悖论（本轮不可测）——机构—季度能力面板的可行性与观测边界
+    metric_family: 可行性判定（面板结构/规则层精确率/重建成本）；原『功能覆盖差距/创新产出差距/分布离散度』家族随 C-F5-1 撤回
+    seven_elements:
+      unit:
+        primary: reform_subject × quarter × function 面板单元
+        key_fields:
+        - reform_subject_id
+        - quarter
+        - function_code
+        - observed
+        - has_evidence_raw
+        - evidence_ids
+        note: 本轮只判定单元结构可行性，不估计 U/I 取值
+      main_metric:
+        name: 本轮无可估主指标；可行性指标为面板单元数/填充率、规则层精确率、判读包规模、重建成本
+        definition: 面板 10,620 单元；已观测 5,790；规则层精确率 2.0%（100 篇判读）；判读包 300 篇；重建成本按功能文档量估算
+        direction: 可行性结论=不可进入主分析（规则层不可用）
+      denominator:
+        definition: 面板单元=177 机构×12 季×5 功能=10,620；已观测机构-季度=1,158/2,124=54.52%；精确率判读 100 篇（5 功能×20）；判读包 300 篇
+        formula: cell_fill = 5790/10620 = 0.5452；precision = 2/100 = 0.020（Wilson [0.006,0.070]）
+        excluded:
+        - 未观测机构-季度为 null，不填 0
+        - 规则层『提及』不升级为『部署』
+        report:
+        - 面板结构
+        - 精确率及分功能
+        - 判读包
+        - 重建成本
+      window:
+        primary: 2024Q1—2026Q4（12 季，2026Q4 partial）
+        main_analysis_windows: base 2024H1 / late 2026Q2—Q3 未启用（无可估指标）
+      model:
+        primary_spec: 无推断模型；仅可行性门槛判定
+        specs:
+        - S0 可行性检查（唯一执行规格）
+        inference: 不估计 U/I/G/ΔG；不报 CI（除精确率 Wilson 区间）
+        feasibility_thresholds:
+          rule_precision: 0.5
+          main_analysis_precision: 0.8
+          min_identifiable_orgs_per_functions: 30
+          min_innovation_events: 50
+      min_acceptance:
+        main:
+        - 规则层精确率 ≥0.80（300 篇判读校正后）且校正可识别（p+q−1>0.10）
+        - 每功能可辨机构 ≥30，core set ≥3 功能
+        - I 事件 ≥50（fact_key 去重后）
+        - lead ≥10 家、follow ≥20 家（固定面板内）
+        measured:
+          rule_precision: 0.02
+          wilson95:
+          - 0.006
+          - 0.07
+          by_function:
+            F_EDIT: 0.0
+            F_ASSET: 0.05
+            F_OPS: 0.0
+            F_CONTENT: 0.0
+            F_TRAINING: 0.05
+          met: false
+        fail_action: DG-F5-4 已触发 → feasibility_only；不出任何 U/I/G/ΔG 数字
+      competing_explanations:
+      - id: CE-F5-1
+        threat: 覆盖漂移
+        control: 固定面板 + 覆盖控制
+        falsification: 方向反转 → 不成立
+        status: not_testable_this_round
+      - id: CE-F5-2
+        threat: 均值回归/天花板
+        control: 等长稳健窗 + 基期发稿量分组
+        falsification: 稳健窗下消失 → 只报描述性
+        status: not_testable_this_round
+      - id: CE-F5-3
+        threat: 抽取漂移
+        control: 批次随机 + 定义冻结
+        falsification: 批次阳性率差 >20pp → 字段降级
+        status: not_testable_this_round
+      - id: CE-F5-4
+        threat: 机构更名/合并破坏面板连续性
+        control: reform_subject 映射表
+        falsification: 映射不可靠 → 面板降描述
+        status: partially_observed（media_id 缺 2340 行）
+      - id: CE-F5-5
+        threat: 规则层误判：提及≠部署、同名泛词、第三方主体
+        control: 100 篇分层判读 + 300 篇判读包
+        falsification: 精确率 <0.50 → 不可用
+        status: confirmed（2.0%）→ 本轮致命
+    function_set:
+      status: frozen_at_G1
+      count: 5
+      change_rule: 功能定义不增不减；core set 与 sensitivity set 由 G1 冻结（DEC-4）；任何调整须解冻记录并全量重算；不得因结果改功能集
+      functions:
+      - id: F_EDIT
+        name: 智能采编
+        scope: 选题、写稿、审校、排版、分发等采编环节的智能化系统或工具
+        typical_evidence: 智能写稿、AI 审校、推荐分发、智能排版、采编平台
+        why_included: 生产环节核心，全形态通用；v4 规格预设功能；01 报告探测有足量候选（智能采编 2,381 篇）
+      - id: F_ASSET
+        name: 媒资管理
+        scope: 内容资产库、媒资系统、版权与素材管理
+        typical_evidence: 媒资系统、内容库、版权管理、素材平台
+        why_included: 知识沉淀与复用载体，连接 F1 知识流动与能力；全形态通用
+      - id: F_OPS
+        name: 技术运维
+        scope: 平台/系统运行维护、云资源、安全与稳定性保障
+        typical_evidence: 运维平台、云化、安全防护、系统托管
+        why_included: 能力底座；区分自建/外包/集团统建，是 F4 供受关系的关键功能
+      - id: F_CONTENT
+        name: 内容供给
+        scope: 向第三方平台/客户端/渠道供给内容或服务（含入驻、账号代运营、内容分发）
+        typical_evidence: 入驻平台、内容分发、账号运营、供稿
+        why_included: 对应『生产能力覆盖』；与智能采编区分（供给 vs 生产）
+      - id: F_TRAINING
+        name: 培训
+        scope: 面向机构内外的技术/业务培训、实训、工作坊
+        typical_evidence: 培训、实训、研修班、工作坊
+        why_included: 能力建构的迁移机制（知识转移），是 U 与 I 之间的机制变量
+      rationale_set:
+      - 覆盖『生产—资产—运维—供给—学习』完整能力链，五类互不重叠且合起来能刻画系统性变革的技术—组织维度
+      - 来自 v4 规格预设（v0 已固定），非数据驱动挑选；避免用结果选功能
+      - 每一功能有可操作定义与证据模板，可由三 Agent 独立判定并复核
+      - 五功能对全部媒体形态均默认适用；not_applicable 只在有明示结构性证据时使用
+      mutual_exclusivity:
+        rule: 每个事件只归一个主功能（primary_function）；次功能记 secondary_functions 但不计数
+        priority:
+        - F_EDIT
+        - F_ASSET
+        - F_OPS
+        - F_CONTENT
+        - F_TRAINING
+        tie_break: 明确系统名 > 动宾结构 > 关键词命中；仍不可判 → unknown 单列
+      applicability:
+        default: applicable
+        not_applicable_requires:
+        - 有明示结构性证据（如该机构明确不设内容生产职能/纯转载聚合），证据入 evidence 表
+        - 三 Agent 中 ≥2 一致判 not_applicable；否则记 unknown_applicability
+        unknown_applicability: 证据不足 → unknown_applicability；不记 not_applicable，不记 0
+        denominator_effect: not_applicable 从该机构 U 的分母扣除；unknown_applicability 不扣除（按 applicable 处理）
+        sensitivity: 所有机构 U 以分母=5 重算（不扣除 not_applicable）
+        forbidden:
+        - 把未观测/无证据的功能记为 not_applicable
+        - 把低覆盖机构整体排除
+      observability_check:
+        source: T0.8
+        metric: 五个功能各自可辨机构数（全库候选中有 ≥1 条可判证据的机构数）
+        core_rule: 可辨机构数 <30 的功能 → sensitivity_only；若 ≥2 个功能 <30 → 主分析用可辨 ≥30 的 3—5 个功能作 core set，其余进敏感性
+        note: 功能集合本身不增不减；core set 只影响主分析报告层级，不改变冻结的 5 功能定义
+        core_set_rule: 2024H1 可辨机构 <30 的功能 → sensitivity_only；≥2 个功能 <30 → core set 取可辨 ≥30 的 3—5 功能（DEC-4，G1 实测）
+        measured:
+          basis: T0.8 Q5 / gate_G1 §4（2024H1 与 2025H1 双基期）
+          2024H1:
+            F_EDIT: 4
+            F_ASSET: 19
+            F_OPS: 33
+            F_CONTENT: 32
+            F_TRAINING: 74
+          2025H1:
+            F_EDIT: 12
+            F_ASSET: 15
+            F_OPS: 30
+            F_CONTENT: 16
+            F_TRAINING: 37
+          core_set:
+          - F_OPS
+          - F_CONTENT
+          - F_TRAINING
+          sensitivity_set:
+          - F_EDIT
+          - F_ASSET
+          core_set_orgs_floor: 32
+          note: F_EDIT/F_ASSET 在 2024H1 <30 → sensitivity；若 G2 机构层重算可辨 ≥30，可按 DEC-4 申请解冻回主集
+        filled: true
+        measured_rule_layer:
+          source: outputs/F5/panel_v2_summary.json → identifiability
+          orgs_identifiable:
+            F_EDIT: 70
+            F_ASSET: 22
+            F_OPS: 145
+            F_CONTENT: 51
+            F_TRAINING: 160
+          cells_with_evidence:
+            F_EDIT: 214
+            F_ASSET: 44
+            F_OPS: 694
+            F_CONTENT: 122
+            F_TRAINING: 880
+          n_functions_below_30: 1
+          note: 与 T0.8 Q5（4/19/33/32/74）不同：T0.8 按机构可辨计数，规则层按单元计数；两套不可混用
+      core_set:
+      - F_OPS
+      - F_CONTENT
+      - F_TRAINING
+      sensitivity_set:
+      - F_EDIT
+      - F_ASSET
+      count_main: 3
+      count_sensitivity: 5
+    ex_ante_grouping:
+      status: frozen_at_G1
+      primary:
+        name: baseline_coverage_core
+        definition: lead = U_core(2024H1) ≥ 2/3（3 个 core 功能中 ≥2 个有证据）；follow = U_core(2024H1) ≤ 1/3；中间组不入主对比
+        measurement: 2024-01-01—2024-06-30
+        sensitivity: 以 5 功能 U≥0.4 / ≤0.2 复算；两组差 >20% 时以 core 版为主
+        fallback_order:
+        - baseline_output_quartile（q25/q50/q75=1533/3025/6010）
+        - level（central/province/city）
+        - form（newspaper/website/broadcast）
+      fallback_order:
+      - 若 n_lead < 20 → 用 baseline_output 最高四分位为 lead、最低四分位为 follow（2024H1 发稿量）
+      - 若仍 n_lead < 20 → 用 baseline_output 最高三分位 vs 最低三分位
+      - 仍不足 → DG-F5-3：F5 降为描述性单组趋势
+      secondary_groupings:
+      - baseline_output_quartile
+      - level
+      - form
+      measurement_end: '2024-06-30'
+      forbidden:
+      - 用 2024H2 及以后数据定义组
+      - 用 U/I 结果期水平定义组
+      - 事后按结果调整分组或剔除机构
+    capability_measures:
+      U:
+        definition: U_it = 截至季度 t 有部署/运行证据的固定适用功能数 / 适用功能数
+        numerator_rule: 功能 f 计入当且仅当 ≥1 条证据（原文引句 + 主体=机构 + 对象=该功能系统/产品 + 部署/运行动词）
+        denominator_default: 5
+        timing: 以证据日期所在季度计；月精度证据归后一月；跨季证据归实际发生季
+        stock_flow: 主分析用累计存量（ever deployed/operating 至 t）；当期运行口径作敏感性
+      I:
+        definition: I_it = 机构 i 在季度 t 的实质创新事件数
+        event_rule: 满足全部：主体=机构自身或其控制团队；对象=产品/系统/功能/平台；行为=自研/自主研发/独立开发/自建上线/获软著或专利；≥1 条逐字引句；非转载同文
+        exclude:
+        - 采购/接入/签约
+        - 内容栏目改版/活动策划
+        - 培训与参会
+        - 仅有宣传无主体证据
+        - 同 content_sha256_full 转载
+        dedupe: 同机构同一对象 90 天内多篇 → 1 个事件
+        windows: 等长 2 季度窗口（G_I）；季度率（I/org-quarter）作描述
+    panel:
+      main: fixed_panel_2024H1 = T0.5 eligible_org_panel（2024-01—06 有稿机构）
+      note: v0 写『2024 年即有稿』，按 T0.5 的 2024H1 执行；2024 全年有稿作敏感性
+      sensitivity:
+      - time-varying observable panel
+      - 2024 全年有稿固定面板
+      coverage_report: 逐季报告面板规模、可观测机构数、覆盖曲线
+      coverage:
+        fixed_panel: 109
+        weights: 覆盖率倒数权重 w=1/π_m（π_m=当月有稿概率，按层级×形态×月估计）；加权与未加权两版并列
+        normalized: 每季每 1,000 篇刊发记录的 U/I 版本（G1 约束 18）
+        forbidden: 未归一化趋势不得单独作结论；覆盖曲线不外推
+    primary_contrast_ref: null
+    status: feasibility_only
+    g1_classification:
+      gate: G2-pre；Lead 2026-11-24T20:08
+      decision: F5 → feasibility_only（规则层精确率 2.0% < 0.50）
+      status: feasibility_only
+      may_enter_main_text: true
+      claim_type: feasibility
+      reason: 规则层 5 功能×12 季×177 机构已建成，但 100 篇分层判读精确率仅 2.0%（Wilson [0.6%,7.0%]）；U/I/双差距不具备可估条件
+      allowed_claims:
+      - 面板结构：177 机构×12 季×5 功能=10,620 单元，已观测 5,790（54.52%），1,158 机构-季度可观测
+      - 规则层已建成：915 个单元有部署证据（占已观测 79.02%），但与 695 探针偏差 31.7%
+      - 规则层精确率 2.0%（Wilson [0.6%,7.0%]），分功能 0/5/0/0/5%
+      - 300 篇分层判读包已备（6 包×50 篇）
+      - 重建成本估计（按 0.515 分钟/万字 × 平均 7,085.7 字/篇）
+      - 『本轮不可测』的方法学表述
+      prohibited_claims:
+      - U、I、G_U、G_I、ΔG_U、ΔG_I、覆盖率、追赶/收敛/差距/分布任何数值
+      - 把规则层 915 个有证据单元当作『部署机构数』
+      - 把『未测到』写成『不存在』或『没有能力』
+      - 任何 panel_v2 的 provisional 数值进入正文（仅内部存档）
+      wording:
+      - 机构—季度能力面板的结构可行性已确认，但证据层在现有语料与规则方法下不可用
+      - 本轮不报告任何能力覆盖或追赶差距的数值
+      - 不可测 ≠ 不存在：本研究的结论是测量边界，不是能力判断
+    org_quarter_layer:
+      unit: media_id × quarter（function cells 聚合为机构—季度）
+      panel:
+        main: fixed_panel_2024H1 = 109 家（T0.5 eligible_org_panel，is_eligible_2024h1=True）
+        structure: 可能格 199 家 × 12 季 = 2,388；G1 探针 177 家 × 12 季 = 1,158 机构-季度，695（60.0%）有功能部署证据
+        sensitivity:
+        - 时变可观测面板（当月有稿）
+        - 199 家全样本（仅描述）
+        cell_rule: has_doc=false 的机构-季 → not_observed，不填 U=0；机构未出现 ≠ 没有功能
+      U_definition:
+        formula: U_it = Σ_f 1[机构 i 在 t 季有功能 f 的部署/运行证据] / |applicable functions|
+        main_denominator: 3
+        sensitivity_denominator: 5
+        timing: stock（ever→t）为主；flow（当期）为敏感性
+      I_definition:
+        formula: I_it = 机构 i 在 t 季的实质创新事件数（fact_key 去重）
+        event_rule: 主体=机构自身；对象=产品/系统/功能/平台；行为=自研/自主研发/独立开发/自建上线/软著专利；≥1 逐字引句；非转载
+        exclude:
+        - 采购/接入/签约（归 F4）
+        - 栏目改版
+        - 培训参会
+        - 无主体证据
+        - 同文转载（按 fact_key 去重）
+        - evidence_tier=claim_only（G1 约束 14）
+        dedupe: 同机构同一对象 90 天内只计 1 事件；fact_key 相同只计 1 次
+      gaps:
+        G_U(t): mean(U_lead,t) − mean(U_follow,t)，固定机构集组内等权
+        G_I(t): mean(I_lead,t) − mean(I_follow,t)
+        delta_U: G_U(late) − G_U(base)
+        delta_I: G_I(late) − G_I(base)
+        joint_support: ΔG_U<0 且 ΔG_I>0，且两者 95% CI 均不含 0（机构簇联合 bootstrap 2000）
+        partial_support: 仅一方成立 → partial（limited）
+        not_supported: 反向或均不成立
+      raw_and_corrected: U/I 必须同时报规则层原始值与精确率校正值；正文引用带方法编号（G1 约束 17）
+      computed: false
+      note: 面板结构已建成（panel_v2），但 U/I 取值不可用；本层只保留结构，不产出任何数值结论
+    rule_layer:
+      source: 全库正文 2,220,249 篇（articles_full.parquet），功能/供应商/动词规则词表匹配
+      scale:
+        rnd_candidate_docs: 37357
+        F_EDIT: 16722
+        F_ASSET: 1458
+        F_OPS: 16428
+        F_CONTENT: 4344
+        F_TRAINING: 207959
+        note: 培训类 207,959 噪声高，不单独入 U/I 主证据；规则层计数为候选文档数，不是事件数
+      lexicon:
+        file: null
+        sha256: null
+        reason: 规则词表（功能/供应商/动词）尚未落盘；G1 前仅有检索词表 outputs/audit/retrieval_lexicon.json。P2 首周落盘后写入 config/frozen/rule_lexicon.sha256 并回填本字段
+        owner: data-retrieval
+        gate: G2
+      validation_sample:
+        n: 300
+        stratify: org × quarter × function 分层，含阴性样本
+        judge: 事件是否存在、主体是否为机构自身、功能归属是否正确
+        precision_threshold: 0.8
+        owner: validation
+        gate: G2
+      precision_correction:
+        method: Rogan–Gladen（provisional，未最终确认）
+        formula: U_corrected = (U_observed − q)/(p − q)；p=规则层 precision（正例中真事件比例），q=漏报率（真事件中规则层未命中比例）
+        identification_rule: p+q−1 > 0.10 且 p>q 才可报校正值；否则只报原始值并标 limited
+        report_rule: 原始值与校正值并列；正文引用须带方法编号与 p/q 及样本 n
+        status: provisional
+      evidence_tier_rule: I_it 排除 evidence_tier=claim_only（G1 约束 14）；U 可用 claim_only 但须在表中标记，并单列 claim_only 份额
+      built: true
+      usable: false
+      precision_test:
+        n_docs: 100
+        design: 5 功能×20 篇（10 高 n_deploy + 10 随机单元）
+        correct: 2
+        precision: 0.02
+        wilson95:
+        - 0.006
+        - 0.07
+        by_function:
+          F_EDIT: 0.0
+          F_ASSET: 0.05
+          F_OPS: 0.0
+          F_CONTENT: 0.0
+          F_TRAINING: 0.05
+        judged_csv: outputs/F5/rule_precision_judge.csv
+        report: outputs/F5/rule_precision_report.md
+        verdict: 低于可用下限 0.50 → 规则层不可单独承担 F5 证据判定
+    withdrawn_contrast:
+      id: C-F5-1
+      withdrawn_at: '2026-11-24T20:14:17+08:00'
+      decision: Lead-2026-11-24T20:08（DG-F5-4 触发）
+      reason: 规则层 100 篇分层判读精确率 2.0%（Wilson [0.6%,7.0%]），分功能 0/5/0/0/5%，全部低于可用下限 0.50；U/I/G_U/G_I/ΔG 均不可估
+      evidence:
+      - outputs/F5/rule_precision_report.md
+      - outputs/F5/rule_precision_judge.csv
+      - outputs/F5/rule_layer_summary.json
+    feasibility_record:
+      decision: Lead-2026-11-24T20:08（触发 DG-F5-4）
+      panel_built:
+        rows: 10620
+        orgs: 177
+        quarters: 12
+        functions: 5
+        rows_observed: 5790
+        fill_rate_observed: 0.5452
+        observed_org_quarters: 1158
+        observed_org_quarters_universe: 2124
+        lead_probe_cells: 695
+        lead_probe_deviation_pct: 31.7
+        within_20pct: false
+        parquet: outputs/F5/org_function_period_v2.parquet
+        summary: outputs/F5/panel_v2_summary.json
+      rule_layer:
+        parquet: outputs/F5/org_quarter_function_rules.parquet
+        summary: outputs/F5/rule_layer_summary.json
+        lexicon: outputs/F5/function_lexicon.json
+        cells_with_any_deploy_evidence: 915
+        share_of_observed: 0.7902
+        usable: false
+      reading_pack:
+        path: outputs/F5/f5_reading_pack.parquet
+        n: 300
+        shards: 6
+        index: outputs/F5/f5_reading_index.json
+        status: prepared_not_judged
+        purpose: 若恢复 F5，须先用逐篇判读（LLM/Agent）替代关键词规则层
+      rebuild_cost:
+        basis: T1.3 单位成本 0.515 分钟/万字；平均 7,085.7 字/篇；单 Agent 串行、单副本
+        items:
+        - corpus_slice: 融媒体中心
+          docs: 15343
+          agent_hours: 93.3
+        - corpus_slice: 技术平台
+          docs: 3447
+          agent_hours: 21.0
+        - corpus_slice: 中央厨房/融媒体平台/智能采编
+          docs: 2381
+          agent_hours: 14.5
+        - corpus_slice: 统一/共建/共享平台
+          docs: 7078
+          agent_hours: 43.1
+        - corpus_slice: 系统性变革
+          docs: 3102
+          agent_hours: 18.9
+        - corpus_slice: 接入
+          docs: 22879
+          agent_hours: 139.2
+        - corpus_slice: 上线
+          docs: 87624
+          agent_hours: 532.9
+        caveat: T1.3 另报『293 篇≈41 分钟单 Agent』，与单位成本公式不一致；P2 前须校准后再用于预算
+      why_feasibility_only:
+      - 规则层精确率 2.0%：证据格中真正『本机构部署』的文档占比极低，关键词共现无法承担证据判定
+      - 误差机制：同名泛词（运维/培训/内容供给/素材库）吸入第三方主体；媒体自述部署常以平台名而非功能词出现
+      - U/I/双差距全部依赖证据层；证据层不可用则指标不可估，任何数值都是方法 artefacts
+      limitations:
+      - 不可测 ≠ 不存在：本轮无法区分『未报道』与『未发生』，任何关于追赶/收敛/差距的判断均不得作出
+      - 300 篇判读包只覆盖规则层判为有证据的格，估计精确率而非召回
+      - 面板结构可行不等于主分析可行；若恢复须先完成逐篇判读与精确率校正
+      next_steps_preconditions:
+      - 对 300 篇判读包做逐篇 LLM/Agent 判读（不用关键词规则），目标精确率 ≥0.80
+      - 补 I 事件层的 independent_innovation 抽取（fact_key 去重、claim_only 排除）
+      - G2 后冻结 lead/follow 分组切点与覆盖权重，并重做 v3 冻结变更记录
+metric_family_exclusivity:
+  F1: 保留率/配对差（文本层）
+  F2: 描述性事件构成/时间分布（项目层；不报转化率/风险）
+  F3: 采用路径类型/后续创新事件（机构—项目层）
+  F4: 机构—供应商网络集中度/独立路径数/供需覆盖（机构—功能层）
+  F5: 机构—季度功能覆盖差距/创新产出差距/分布离散度（机构—功能面板）
+  reuse_rules:
+  - 同一指标不得换名充当两个发现的证据；G3 逐条检查指标—发现映射
+  - F3 的后续创新事件只作路径后果的计数与交叉表（exploratory）；不得报 I 的分布/差距；F5 的 I 不得报路径类型
+  - F4 的供需覆盖（有 ≥1 边机构占比）与 F5 的 U（功能覆盖比例）是不同单位，禁止相互换算或合并叙述
+  - 原始抽取事件行可在 F3/F5 共享，但报告表、结论与 claim_id 必须分开；同一 claim 不得挂两个 finding
+  - F4 的边与 F5 的 U 事件行可共享，但 F4 报网络层（边/份额/HHI），F5 报面板层（覆盖率/事件数），不得互换
+  - P1 项目层 7 边（historical_pilot）不得与 F4 机构—供应商层 884+ 边混算或作同一趋势
+dispute_rules:
+- id: DR-1
+  case: 抽取三方不一致
+  rule: 主控抽原文独立判读；仍不一致 → disputed，排除主分析，仅在附录报告
+- id: DR-2
+  case: 计划/签约 vs 已发生
+  rule: 一律按 status 字段分层；计划/签约不计部署，只进潜在边/意图阶段
+- id: DR-3
+  case: 供受方向不明
+  rule: 不建边，记 unknown_direction，不进 HHI 分母
+- id: DR-4
+  case: 控制权归属不明
+  rule: 归 unknown 集团，不并入已知集团；单列 unknown_group_share
+- id: DR-5
+  case: 项目归属多义
+  rule: 保留多归属；主归属做敏感性；无法判定 → unknown，不进主队列
+- id: DR-6
+  case: 获奖身份争议
+  rule: 以锚点名单逐字匹配为准；无法匹配 → recognition=unknown，绝不记为未获奖
+- id: DR-7
+  case: 同集团判定争议
+  rule: 按 control_group；不确定 → same_group=unknown（保留主集 + S-F2-3 敏感性）
+- id: DR-8
+  case: 功能归属并列
+  rule: 按 F_EDIT > F_ASSET > F_OPS > F_CONTENT > F_TRAINING 固定优先序；仍不可判 → unknown_function
+- id: DR-9
+  case: 功能适用性争议
+  rule: not_applicable 需 ≥2 Agent 一致 + 明示结构性证据；否则 unknown_applicability（按 applicable 处理）
+- id: DR-10
+  case: 事件日期精度争议
+  rule: 月精度归该月；跨期证据归后一期；敏感性前后各 1 月
+- id: DR-11
+  case: 机构更名/合并
+  rule: 用 reform_subject 映射表；映射不确定 → 单列，不并入；合并机构进敏感性
+- id: DR-12
+  case: 同一机构同一对象重复创新
+  rule: 90 天内多篇 → 1 个事件；跨 90 天且对象/功能有实质变化 → 记新事件
+- id: DR-13
+  case: 未知适用性 vs 未观测
+  rule: unknown_applicability 与 not_observed 分开记录；二者都不等于 0
+- id: DR-14
+  dispute: 规则层误报/漏报与精确率校正
+  rule: 校正不可识别（p+q−1≤0.10 或 p≤q）或 300 篇精确率 <0.80 → 只报原始值并标 limited；不得用校正值冒充实测；p/q/样本 n 必须随表报告
+confirmatory_registry:
+- id: C-F1-1
+  finding: F1
+  label: 主配对差
+  estimand: D_all（0—365 天四 bin pooled，项目等权）
+  spec: findings.F1.seven_elements.model.primary_spec
+  hypothesis: D_all > 0（成果型知识保留率高于实施型）
+  inference: 项目簇 bootstrap 2000，95% CI 不含 0
+  min_n: ≥2 个 bin 可估，且每 bin ≥30 三元组
+  decision: support / limited / not_supported
+  gate: G3
+  status: withdrawn
+  status_reason: G1：F1 降 exploratory（知识项二分未做、R2 traceable 4 项）；不得报确认性配对差
+- id: C-F2-1
+  finding: F2
+  label: 认可后部署转化
+  estimand: π(12)（12 个月累计部署发生率；共报 π(6)）
+  spec: findings.F2.seven_elements.model.primary_spec
+  hypothesis: π(12) > 0 且 6m/12m 方向一致
+  inference: 项目簇 bootstrap 2000，95% CI
+  min_n: 可追踪项目 ≥10；deployed/operating 事件 ≥30；6m/12m 各 ≥5 事件
+  decision: support / limited / not_supported
+  gate: G3
+  status: withdrawn
+  status_reason: G1：F2 降 descriptive、main_outcome=null；由 D-F2-1 描述性主张替代
+  replaced_by: D-F2-1
+- id: C-F3-1
+  finding: F3
+  label: 路径类型分布
+  estimand: 独立实施、联合研发、持续服务接入三类占比（以独立实施为主估计）
+  spec: findings.F3.seven_elements.model.primary_spec
+  hypothesis: 三类占比可被稳定估计（CI 宽度 ≤0.30）
+  inference: 事件级 bootstrap 2000，95% CI
+  min_n: 起点事件 ≥20；每窗口可分类 ≥8
+  decision: support / limited / not_supported
+  gate: G3
+  status: withdrawn
+  status_reason: G1：F3 降 exploratory 案例对照（起点 16<20）
+- id: C-F4-1
+  finding: F4
+  label: 供给集中度趋势
+  estimand: 机构—供应商层 HHI_t 季度斜率 >0 且 effective_suppliers 下降（S2 当期运行边、固定节点集、证据完整）
+  spec: findings.F4.seven_elements.model.primary_spec
+  hypothesis: HHI 斜率 > 0（收缩）且 effective_suppliers 同期下降
+  inference: 季度 OLS 斜率；供给方集团分块 bootstrap 2000；C_t 置换 5000 仅敏感性
+  min_n: 机构—供应商层边 ≥100（G1 探针 884+）；≥2 快照各 ≥20 边且 ≥3 供给方；固定节点 ≥20；边精度 ≥0.85（Wilson 下界 ≥0.80）；噪声排除规则落盘
+  decision: DEC-9
+  gate: G2→G3
+  status: withdrawn
+  status_reason: DEC-9：三套规则精度 R1 0.100/R2 0.148/R3 0.857（n=7），可验证边仅 6 条 <100，Wilson 下界 0.487<0.80；DG-F4-2 触发；不得报 HHI/集中度/收缩
+  withdrawn_at: '2026-11-24T20:14:17+08:00'
+  evidence_paths:
+  - outputs/F4/f4_verdict.md
+  - outputs/F4/f4_observability.md
+  - outputs/F4/network_summary.json
+- id: C-F5-1
+  finding: F5
+  label: 双差距方向
+  estimand: 机构—季度面板 ΔG_U<0 且 ΔG_I>0 联合支持（core set 3 功能，固定面板，校正值）
+  spec: findings.F5.seven_elements.model.primary_spec
+  hypothesis: ΔG_U < 0 且 ΔG_I > 0（联合支持）
+  inference: 机构簇联合 bootstrap 2000；原始值与校正值并列
+  min_n: lead ≥10 / follow ≥20；base 与 late 各 ≥2 可观测季；I ≥50；面板 ≥30；规则层精确率 ≥0.80；校正可识别（p+q−1>0.10 且 p>q）
+  decision: Lead-2026-11-24T20:08
+  gate: G2→G3
+  status: withdrawn
+  status_reason: 规则层 100 篇判读精确率 2.0%（Wilson [0.6%,7.0%]）<0.50；DG-F5-4 触发；F5 降 feasibility_only，不出 U/I/G/ΔG
+  withdrawn_at: '2026-11-24T20:14:17+08:00'
+  evidence_paths:
+  - outputs/F5/rule_precision_report.md
+  - outputs/F5/rule_precision_judge.csv
+exploratory_policy:
+  rule: active confirmatory 0 项（C-F4-1/C-F5-1 已 withdrawn）；F2 为描述性主张 D-F2-1；F1/F3 为 exploratory；F4 为 limited；F5 为 feasibility_only；除此之外一切分析标 exploratory；冻结后新增一律 exploratory_postfreeze；不得改写主结论
+  output_dir: outputs/{F1..F5}/exploratory/
+  labels:
+  - exploratory
+  - exploratory_postfreeze
+  promotion: exploratory 结果升格为 confirmatory 须走解冻记录（04_运行日志/decisions.md）并全量重算
+  initial_exploratory:
+    F1:
+    - 篇幅分层细节
+    - W 层敏感性
+    - 剔除转载后的独立性估计
+    - 项目异质性
+    F2:
+    - 接收方构成的事件级/行级双口径
+    - fact_key 去重敏感性
+    - candidate 队列（DEC-1 关闭，不执行）
+    F3:
+    - 案例对照（3—5 组）
+    - 成熟队列 18/24 月
+    - 后续创新交叉表
+    F4:
+    - 三套口径比较（新增/当期运行/累计历史）
+    - 删除/置换情景（仅反事实）
+    - 固定节点集外的节点进出敏感性
+    - 功能分层（5 功能）
+    - 项目队列 historical_pilot 附注
+    F5:
+    - σ/Gini/Theil 分布离散度
+    - 5 功能分母敏感性（F_EDIT/F_ASSET）
+    - 精确率校正敏感性（p/q 上下界）
+    - 层级/形态/地区子组
+    - P1 扩展（β 收敛、转移矩阵、代际差、机制）
+  reporting: exploratory 只进补充材料与限制部分；正文不得混入
+  status_by_finding:
+    F1: exploratory
+    F2: descriptive
+    F3: exploratory
+    F4: limited
+    F5: feasibility_only
+degrade_rules:
+- id: DG-F2-1
+  source_row: 可追踪项目 <10 项
+  trigger: n_projects_traceable < 10（T0.8 判定）
+  detection: T0.8
+  action: F2 从生存/风险模型降为描述性事件史 + 分母披露
+  reporting: 写『在可观测范围内』；报告不可观测比例
+  pass_condition: ≥10 → 保留 hazard 模型
+  g1_status:
+    status: triggered
+    measured: R2 口径 traceable 4 项 <10
+    scope: project
+- id: DG-F2-2
+  source_row: F2 部署事件 <30
+  trigger: deployed/operating 事件 < 30（G1/T1.2 判定）
+  detection: G1
+  action: 不报 hazard ratio，只报事件计数与时间段分布
+  reporting: 明确样本量；不给因果措辞
+  pass_condition: ≥30 → 保留模型
+  g1_status:
+    status: triggered
+    measured: 具名外部 deployed/operating 事件 0 <30（全部 deployed+operating 亦仅 16）
+    scope: project
+- id: DG-F3-1
+  source_row: F3 采用路径样本 <20
+  trigger: 路径可分类起点事件 < 20（G1/T1.2 判定）
+  detection: G1
+  action: 只做路径类型分布 + 3—5 组案例对照
+  reporting: 标 exploratory
+  pass_condition: ≥20 → 保留多项 logit
+  g1_status:
+    status: triggered
+    measured: 起点 16 <20
+    scope: project
+- id: DG-F4-1
+  source_row: F4 可辨供受边 <100
+  trigger: 证据完整边 < 100（T0.8/G2 判定）
+  detection: T0.8
+  action: 网络指标只作描述，不做显著性
+  reporting: 情景模拟不等于现实停运
+  pass_condition: ≥100 → 保留趋势检验
+  g1_status:
+    status: not_triggered_at_org_layer
+    measured: 机构—供应商层 884+ ≥100；P1 项目层 7 边仅 historical_pilot
+    scope: org_vendor
+- id: DG-F5-1
+  source_row: F5 功能集合不稳定
+  trigger: 五功能各自可辨机构数：<30 的功能 ≥2 个（T0.8 判定）
+  detection: T0.8
+  action: 主分析用可辨 ≥30 的 3—5 个功能作 core set；其余进敏感性；功能定义不增不减
+  reporting: 说明功能集选择理由与 core set 构成
+  pass_condition: <2 个功能 <30 → 全 5 功能主分析
+  g1_status:
+    status: triggered
+    measured: F_EDIT 4 / F_ASSET 19 <30 → core set 3
+    scope: org_quarter
+- id: DG-F5-2
+  source_row: 覆盖漂移无法校正
+  trigger: 覆盖率月度极差 ≥2 倍，且加权与未加权趋势方向相反
+  detection: G1/G3
+  action: 主分析限固定面板（2024H1 有稿者）
+  reporting: 报告覆盖曲线；不外推
+  pass_condition: 加权与未加权方向一致 → 可用全样本 + 权重
+  g1_status:
+    status: pending_G2
+    measured: 机构层覆盖率与加权方向待 P2 面板
+    scope: org_quarter
+- id: DG-EXT-1
+  source_row: 抽取一致率不达标
+  trigger: 引证命中率 <98% 或 高影响事件阳性一致率 <80%
+  detection: G2
+  action: 扩样复核；仍不达标 → 字段降级 limited
+  reporting: 限制部分说明；不把一致率当语义准确率
+  pass_condition: 两项均达标 → 字段进主分析
+  g1_status:
+    status: triggered
+    measured: type error 20% >10%（引证 1.0 不替代语义准确率）
+    scope: extraction
+- id: DG-F1-1
+  source_row: 新增（F1 最小验收）
+  trigger: 任一 bin N_t <30 或涉及项目 <5
+  detection: G1/G3
+  action: 该 bin 不估 D；只报 R 与分母；≥2 bin 可估才报 C-F1-1
+  reporting: 写 limited；不做跨 bin 推断
+  pass_condition: ≥2 bin 可估 → 支持 C-F1-1
+  g1_status:
+    status: triggered
+    measured: 四个 bin N=16 <30、项目 4 <5
+    scope: project
+- id: DG-F2-3
+  source_row: 新增（F2 分母下限）
+  trigger: n_orgs_main < 30 或 pair_months < 100
+  detection: G1
+  action: 只报配对计数与分母；不做 hazard 推断
+  reporting: 结构性不可观测 + 覆盖限制
+  pass_condition: 均达标 → 保留模型
+  g1_status:
+    status: not_triggered
+    measured: O_main 109 ≥30；12m pair-month 4,652 ≥100
+    scope: project
+- id: DG-F5-3
+  source_row: 新增（F5 分组下限）
+  trigger: lead <10 且 follow <20，或回退分组后仍不足
+  detection: G1
+  action: F5 降为描述性单组趋势；不报双差距
+  reporting: 标 limited
+  pass_condition: 分组达标 → 保留 C-F5-1
+  g1_status:
+    status: triggered_at_pilot
+    measured: P1 仅 6 主体（lead<10、follow<20）；机构层待 P2 重算
+    scope: pilot
+- id: DG-F4-2
+  source_row: 边精度不达标
+  trigger: 边精度抽检 120 条点估计 <0.85 或 Wilson 下界 <0.80
+  detection: G2
+  action: F4 主分析降为描述性：只报边计数/快照分布/供给方构成，不报 HHI 斜率与显著性
+  reporting: 单列精度与抽样框；不得用未验证边报趋势
+  pass_condition: ≥0.85 且下界 ≥0.80 → 保留 C-F4-1
+  g1_status:
+    status: pending_G2
+  g2_status:
+    status: triggered
+    triggered_at: '2026-11-24T20:14:17+08:00'
+    measured: R3 precision 0.857 [0.487,0.974] n=7；可验证边 6 条 <100；Wilson 下界 <0.80
+    evidence_paths:
+    - outputs/F4/f4_verdict.md
+    - outputs/F4/edge_precision_report.md
+    - outputs/F4/network_summary.json
+    decision: DEC-9
+    consequence: F4 limited；concentration_indices.computed=false；禁 HHI/集中度/收缩
+- id: DG-F5-4
+  source_row: 规则层精确率/校正不达标
+  trigger: 300 篇分层判读精确率 <0.80，或 p+q−1 ≤0.10 / p≤q（校正不可识别）
+  detection: G2
+  action: F5 只报规则层原始值并标 limited；不得报校正后的 ΔG 或 joint_support
+  reporting: 写『校正不可识别』；报 p/q/样本 n；不得用校正值写结论
+  pass_condition: 精确率 ≥0.80 且校正可识别 → 保留 C-F5-1
+  g1_status:
+    status: pending_G2
+  g2_status:
+    status: triggered
+    triggered_at: '2026-11-24T20:14:17+08:00'
+    measured: 规则层精确率 2.0% [0.6%,7.0%] n=100；分功能 0/5/0/0/5%
+    evidence_paths:
+    - outputs/F5/rule_precision_report.md
+    - outputs/F5/rule_precision_judge.csv
+    decision: Lead-2026-11-24T20:08
+    consequence: F5 feasibility_only；不出 U/I/G/ΔG 任何数字
+threshold_registry:
+- id: TH-001
+  value: 2024-01-01—2026-10-31
+  unit: 窗口
+  used_in: global
+  status: fixed
+- id: TH-002
+  value: 200
+  unit: 字
+  used_in: 正文可观测下限
+  status: fixed
+- id: TH-003
+  value: 4
+  unit: 个 bin
+  used_in: F1.window.bins
+  status: fixed
+- id: TH-004
+  value: 30
+  unit: 三元组
+  used_in: F1 每 bin 可估下限
+  status: fixed
+- id: TH-005
+  value: 5
+  unit: 项目
+  used_in: F1 每 bin 项目数下限
+  status: fixed
+- id: TH-006
+  value: 10
+  unit: 三元组
+  used_in: F1 每型下限
+  status: fixed
+- id: TH-007
+  value: 2000
+  unit: 次
+  used_in: F1/F2/F3/F4/F5 bootstrap
+  status: fixed
+- id: TH-008
+  value: 2
+  unit: 个 bin
+  used_in: F1 最小验收
+  status: fixed
+- id: TH-009
+  value: 50%
+  unit: 相对变化
+  used_in: CE-F1-1 篇幅压缩证伪
+  status: fixed
+- id: TH-010
+  value: 10
+  unit: 篇
+  used_in: F2 traceable 文档下限
+  status: fixed
+- id: TH-011
+  value: 3
+  unit: 家
+  used_in: F2 traceable 媒体下限
+  status: fixed
+- id: TH-012
+  value: 0.8
+  unit: 精确率
+  used_in: F2 traceable 别名精度
+  status: fixed
+- id: TH-013
+  value: 3—9 篇 / 2 家
+  unit: 篇/家
+  used_in: F2 semi_traceable
+  status: fixed
+- id: TH-014
+  value: 10
+  unit: 项目
+  used_in: F2 可追踪项目下限
+  status: fixed
+- id: TH-015
+  value: 30
+  unit: 事件
+  used_in: F2 部署事件下限
+  status: fixed
+- id: TH-016
+  value: 5
+  unit: 事件
+  used_in: F2 6m/12m 各期限事件下限
+  status: fixed
+- id: TH-017
+  value: 100
+  unit: pair-month
+  used_in: F2 各期限 pair-month 下限
+  status: fixed
+- id: TH-018
+  value: 4
+  unit: 个期限
+  used_in: F2 随访
+  status: fixed
+- id: TH-019
+  value: 6
+  unit: 个月
+  used_in: F2 pre-window
+  status: fixed
+- id: TH-020
+  value: 50%
+  unit: 相对变化
+  used_in: CE-F2-4 同集团扩散
+  status: fixed
+- id: TH-021
+  value: 30%
+  unit: 相对变化
+  used_in: CE-F2-5 留一项目
+  status: fixed
+- id: TH-022
+  value: 60%
+  unit: 一致率
+  used_in: CE-F2-3 第三方验证
+  status: fixed
+- id: TH-023
+  value: 50%
+  unit: 比率
+  used_in: CE-F2-6 pre-D0 安慰剂
+  status: fixed
+- id: TH-024
+  value: 20
+  unit: 起点事件
+  used_in: F3 最小验收
+  status: fixed
+- id: TH-025
+  value: 8
+  unit: 事件
+  used_in: F3 每窗口可分类下限
+  status: fixed
+- id: TH-026
+  value: 0.3
+  unit: CI 宽度
+  used_in: F3 主占比精度
+  status: fixed
+- id: TH-027
+  value: 2
+  unit: 个共同窗口
+  used_in: F3 最小验收
+  status: fixed
+- id: TH-028
+  value: 40%
+  unit: 删失比例
+  used_in: CE-F3-5/F3 窗口
+  status: fixed
+- id: TH-029
+  value: 100
+  unit: 边
+  used_in: F4 可辨边下限
+  status: fixed
+- id: TH-030
+  value: 20
+  unit: 边/快照
+  used_in: F4 快照可报下限
+  status: fixed
+- id: TH-031
+  value: 3
+  unit: 供给方
+  used_in: F4 快照供给方下限
+  status: fixed
+- id: TH-032
+  value: 5000
+  unit: 次
+  used_in: F4 边置换
+  status: fixed
+- id: TH-033
+  value: 20
+  unit: 家
+  used_in: F4 固定节点集下限
+  status: fixed
+- id: TH-034
+  value: 5
+  unit: 功能
+  used_in: F5 固定功能集
+  status: fixed
+- id: TH-035
+  value: 30
+  unit: 家/功能
+  used_in: F5 功能可辨机构下限
+  status: fixed
+- id: TH-036
+  value: 10
+  unit: 家
+  used_in: F5 lead 组下限
+  status: fixed
+- id: TH-037
+  value: 20
+  unit: 家
+  used_in: F5 follow 组下限
+  status: fixed
+- id: TH-038
+  value: 50
+  unit: 事件
+  used_in: F5 I 事件下限
+  status: fixed
+- id: TH-039
+  value: 30
+  unit: 家
+  used_in: F5 面板下限
+  status: fixed
+- id: TH-040
+  value: 0.05 / 0.01
+  unit: α
+  used_in: 主对比 / Bonferroni 敏感性
+  status: fixed
+- id: TH-041
+  value: 2
+  unit: 季
+  used_in: F5 base/late 等长
+  status: fixed
+- id: TH-042
+  value: 2025Q2
+  unit: 季度
+  used_in: F5 假末期安慰剂
+  status: fixed
+- id: TH-043
+  value: 98%
+  unit: 命中率
+  used_in: G2 引证命中
+  status: fixed
+- id: TH-044
+  value: 80%
+  unit: 一致率
+  used_in: G2 高影响事件阳性一致
+  status: fixed
+- id: TH-045
+  value: 10—20%
+  unit: 抽样比例
+  used_in: G2 复核抽样
+  status: fixed
+- id: TH-046
+  value: 24—36（设计 30）
+  unit: 项目
+  used_in: T1.1 小试
+  status: fixed
+- id: TH-047
+  value: 8/10/6/3/3
+  unit: 项目
+  used_in: T1.1 五类配额
+  status: fixed
+- id: TH-048
+  value: 3
+  unit: 项目/类
+  used_in: T1.1 每类下限
+  status: fixed
+- id: TH-049
+  value: q25=1533 / q50=3025 / q75=6010（109 家固定面板 2024H1 n_docs，numpy linear；边界并列归低档）
+  unit: 发稿量分位
+  used_in: F2/F5 基期分组
+  status: fixed
+- id: TH-050
+  value: ±20%
+  unit: 长度匹配
+  used_in: CE-F1-1 匹配对照
+  status: fixed
+- id: TH-051
+  value: ≥2 时点 / ≥3 月
+  unit: 运行证据
+  used_in: F2 operating 定义
+  status: fixed
+- id: TH-052
+  value: 90
+  unit: 天
+  used_in: F5 I 去重窗口
+  status: fixed
+- id: TH-053
+  value: ≥1 篇/月
+  unit: 可观测定义
+  used_in: F2/F5 分母
+  status: fixed
+- id: TH-054
+  value: 70% / 50% / 40% / 30%
+  unit: 比例
+  used_in: CE-F2-1/F4-4/F3-4/F5-6 证伪
+  status: fixed
+- id: TH-055
+  value: ≥0.85（点估计）；Wilson 下界 ≥0.80
+  unit: F4 边精度
+  used_in: findings.F4.org_vendor_layer.precision_validation / DG-F4-2
+  status: fixed
+- id: TH-056
+  value: ≥0.80
+  unit: F5 规则层精确率
+  used_in: findings.F5.rule_layer.validation_sample / DG-F5-4
+  status: fixed
+- id: TH-057
+  value: p+q−1 > 0.10 且 p>q
+  unit: 校正可识别条件
+  used_in: findings.F5.rule_layer.precision_correction
+  status: fixed
+- id: TH-058
+  value: 120 条（provider_group × period × caliber 分层）
+  unit: F4 边精度抽检样本
+  used_in: findings.F4.org_vendor_layer.precision_validation
+  status: fixed
+- id: TH-059
+  value: 300 篇（org × quarter × function 分层，含阴性）
+  unit: F5 规则层判读样本
+  used_in: findings.F5.rule_layer.validation_sample
+  status: fixed
+- id: TH-060
+  value: 每季每 1,000 篇刊发记录的边数/覆盖数
+  unit: 归一化口径
+  used_in: findings.F4.org_vendor_layer.normalization / findings.F5.panel.coverage
+  status: fixed
+- id: TH-061
+  value: core 3 / sensitivity 5
+  unit: F5 功能分母
+  used_in: findings.F5.function_set / seven_elements.denominator
+  status: fixed
+- id: TH-062
+  value: 可辨供给边 ≥6 条且每条可回溯 publication_id 与连续引文；三套规则精度与 Wilson 区间必须同报
+  unit: F4 limited 报告下限
+  used_in: F4/DG-F4-2/DEC-9
+  status: fixed
+- id: TH-063
+  value: 规则层精确率 <0.50 → 字段不可用（feasibility_only）；恢复主分析须 ≥0.80 且校正可识别
+  unit: F5 规则层可用性下限
+  used_in: F5/DG-F5-4
+  status: fixed
+pending_data:
+- key: F2.n_orgs_fixed_panel
+  current: 109
+  reason: null
+  caliber: eligible_org_panel 去重 media_id 且 is_eligible_2024h1=True（1,308 行→109 家）
+  source: T0.5 eligible_org_panel.parquet
+  filled_at: G1
+  decision_rule: n_orgs_main <30 → DG-F2-3（未触发）
+  owner: data-retrieval + research-design
+  g1_status: filled
+- key: F2.baseline_output_quartile_cutpoints
+  current:
+    q25: 1533
+    q50: 3025
+    q75: 6010
+  reason: null
+  caliber: 109 家固定面板 2024H1 n_docs，numpy linear 分位；min 1 / max 16,705；边界并列归低档
+  source: T0.5 eligible_org_panel.n_docs_2024h1
+  filled_at: G1
+  decision_rule: 切点写入 frozen；边界并列归低档
+  owner: research-design
+  g1_status: filled
+- key: F2.n_traceable_projects
+  current:
+    r2_caliber: 4
+    projects:
+    - P16
+    - P58
+    - P35
+    - P02
+    main_caliber: 9
+    main_caliber_role: 仅作召回上界
+  reason: null
+  caliber: R2 口径（别名精确率 0.909）≥10 篇 ∧ ≥3 家；主口径 9 项为宽口径
+  source: gate_G1.md §3 + capability_check_v2.md
+  filled_at: G1
+  decision_rule: <10 → DG-F2-1（已触发）
+  owner: data-retrieval + research-design
+  g1_status: filled_triggered
+- key: F2.n_deployment_events
+  current:
+    deployed_rows: 12
+    operating_rows: 4
+    named_external_main_outcome: 0
+    all_events: 51
+  reason: 具名外部 main_outcome 为 0 是实测值，不是缺测；全部 deployed+operating 亦仅 16 条
+  caliber: P1 51 条事件账本（v1 口径，type error 20% 待重抽）
+  source: outputs/extract/events_shard1..3.jsonl + validation qa_report §4.1
+  filled_at: G1
+  decision_rule: <30 → DG-F2-2（已触发，不报 hazard）
+  owner: validation + research-design
+  g1_status: filled_triggered
+- key: F2.alias_precision
+  current:
+    strict: 0.44
+    strict_ci:
+    - 0.31
+    - 0.58
+    loose: 0.68
+    main_caliber_weighted_upper: 0.672
+    r2: 0.909
+    r2_ci:
+    - 0.72
+    - 0.97
+    n: 50
+  reason: null
+  caliber: 50 篇抽检（30 项目）；R2 为收紧别名后的口径
+  source: outputs/audit/alias_precision_sample.csv + gate_G1.md
+  filled_at: G1
+  decision_rule: <0.80 → semi_traceable（R2 口径 0.909 达标）
+  owner: longitudinal + validation
+  g1_status: filled
+- key: F3.n_start_events
+  current:
+    n_starts: 16
+    deployed_rows: 12
+    operating_rows: 4
+    classifiable: 10
+    unknown: 6
+  reason: null
+  caliber: P1 deployed/operating 事件；按 R1—R7 规则分类，可分类 10（独立实施 6 / 联合研发 3 / 持续服务接入 1）
+  source: outputs/F3/minimal.json
+  filled_at: G1
+  decision_rule: <20 → DG-F3-1（已触发，只做案例对照）
+  owner: research-design
+  g1_status: filled_triggered
+- key: F4.n_edges
+  current:
+    validated_edges: 6
+    receivers: 5
+    providers: 3
+    control_groups: 3
+    funnel_candidate_docs: 18398
+    r1_rows: 7476
+    r2_pairs: 61
+    r3_pairs: 7
+    probe_candidate_edges: 884
+  reason: 884 为 G1 探针候选下限；经 R1/R2/R3 逐条判读后仅 6 条可验证（DEC-9）
+  caliber: 机构—供方层可辨边；候选量不得当边表
+  source: outputs/F4/network_summary.json + f4_verdict.md + f4_observability.md
+  filled_at: G2-pre（2026-11-24）
+  decision_rule: <100 → DG-F4-1；精度 <0.85 → DG-F4-2（均已触发/确认）
+  owner: data-retrieval
+  g1_status: filled
+  g2_status: filled_limited
+- key: F4.n_snapshot_edges
+  current: null
+  reason: F4 已降 limited（DEC-9），不做季度快照估计；11 季快照规则仅存档
+  caliber: 季度快照可辨边数
+  source: outputs/F4/network_summary.json（未计算）
+  filled_at: G2-pre（2026-11-24）
+  decision_rule: 任何快照 <20 边 → 该快照只描述；本轮直接不执行
+  owner: data-retrieval
+  g1_status: pending_P2
+  g2_status: closed_not_estimable
+- key: F5.function_identifiable_orgs
+  current:
+    t0_8_q5_2024h1:
+      F_EDIT: 4
+      F_ASSET: 19
+      F_OPS: 33
+      F_CONTENT: 32
+      F_TRAINING: 74
+    rule_layer_orgs:
+      F_EDIT: 70
+      F_ASSET: 22
+      F_OPS: 145
+      F_CONTENT: 51
+      F_TRAINING: 160
+    rule_layer_cells:
+      F_EDIT: 214
+      F_ASSET: 44
+      F_OPS: 694
+      F_CONTENT: 122
+      F_TRAINING: 880
+  reason: 两套口径不可混用；T0.8 按机构可辨计数，规则层按单元计数
+  caliber: 可辨机构数（T0.8）/ 有证据单元数（规则层）
+  source: capability_check_v2.md §Q5 + panel_v2_summary.json identifiability
+  filled_at: G2-pre（2026-11-24）
+  decision_rule: <30 → sensitivity_only；≥2 个 <30 → core set 3—5 功能
+  owner: research-design
+  g1_status: filled_triggered
+  g2_status: filled
+- key: F5.n_lead
+  current: null
+  reason: F5 降 feasibility_only，不执行组间差距估计；lead/follow 切点留待恢复主分析时冻结
+  caliber: 固定面板内 lead 组机构数（按 2024H1 U 分组）
+  source: outputs/F5/panel_v2_summary.json（gap_analysis 不采用）
+  filled_at: G2-pre（2026-11-24）
+  decision_rule: <20 → 回退 baseline_output_quartile 分组
+  owner: research-design
+  g1_status: pending_P2
+  g2_status: closed_not_estimable
+- key: F5.n_innovation_events
+  current: null
+  reason: 事件抽取层未就绪 + 规则层精确率 2.0% 不可用；300 篇判读包未判读，不臆造 I
+  caliber: independent innovation 事件数（fact_key 去重、claim_only 排除）
+  source: outputs/F5/rule_layer_summary.json + rule_precision_report.md
+  filled_at: G2-pre（2026-11-24）
+  decision_rule: <50 → I 只描述
+  owner: research-design
+  g1_status: partially_filled_pending_P2
+  g2_status: closed_not_estimable
+- key: CAND.candidate_cohort_size
+  current: null
+  reason: DEC-1 选择队列 A 严格保真，60 项队列冻结、不扩候选；队列 B（300+）不执行，故无候选规模可填
+  caliber: 候选队列（仅 exploratory 备选）
+  source: DEC-1 / 00 总纲
+  filled_at: G1（决策关闭）
+  decision_rule: 仅 exploratory；不扩展主队列
+  owner: lead
+  g1_status: closed_by_decision
+- key: RECALL.estimate
+  current:
+    n_judged: 100
+    'yes': 0
+    unsure: 7
+    'no': 93
+    miss_rate_range:
+    - 0.0
+    - 0.07
+    implied_recall_range:
+    - 0.93
+    - 1.0
+  reason: null
+  caliber: 主口径未命中池抽样判读（仅有抽样层，不能外推全库）
+  source: outputs/audit/capability_check_v2.md §Q7
+  filled_at: T0.8
+  decision_rule: 未提及结论按 1/召回率上界修正；仅抽样层
+  owner: data-retrieval
+  g1_status: filled_limited
+- key: EXTRACT.agreement
+  current:
+    citation_hit: 1.0
+    doc_level_agreement: 1.0
+    positive_docs: 4
+    type_error: 0.2
+    fp: 0.1
+    gate: FAIL_TYPE_ERROR
+    reextract_status: pending
+  reason: 12 篇双编码正例仅 4 篇 → 一致率 1.0 不得当语义准确率（G1 约束 12）；type error 20% 超 10% 门槛
+  caliber: 复核 5 条 + 双编码 12 篇（19.0%）+ validation 20 条分层抽检
+  source: outputs/validate/pilot_agreement.json + qa_report.md
+  filled_at: G2（重抽后更新）
+  decision_rule: 引证<98% 或阳性一致率<80% → DG-EXT-1（已触发）；重抽 16 条后复评
+  owner: validation
+  g1_status: filled_triggered_pending_reextract
+pilot_design:
+  task: T1.1
+  total_projects: 30
+  allowed_range:
+  - 24
+  - 36
+  category_quota:
+    全媒体传播建设: 8
+    内容供给创新: 10
+    运营服务模式创新: 6
+    数字技术应用: 3
+    体制机制创新: 3
+  quota_rule: 配额 = max(3, round(30 × N_c/60))，再按余数从未满额大类补足并保持总数 30（范围 24—36）
+  min_per_category: 3
+  observability_tiers:
+  - traceable
+  - semi_traceable
+  - untraceable
+  tier_sampling: 类内按 T0.8 可观测档分层，每档至少 1 项（不足从相邻档补并记录）；全样本每档 ≥6 项
+  mandatory_includes: T0.8 判 traceable 的六大高提及项目（潮新闻/澎湃/顶端/中国军号/智媒体/传播大脑）必入
+  seed: 20260902
+  selection_rule: 类内按 project_id 稳定排序，用 seed 生成随机优先级抽取；结果写 outputs/pilot/pilot_sample.parquet 并附抽样清单
+  deliverable_check:
+  - 五类各 ≥3
+  - 三档各有样本
+  - 可复现（seed + 排序规则）
+  pilot_min_analysis:
+    F1: 1—2 个项目的知识项配对表 + 保留率/分母，验证抽取与配对可行性
+    F2: 事件计数表（按阶段/项目/月份）+ 分母与不可观测比例
+    F3: 起点事件清单 + 路径类型 tally
+    F4: 单个快照的边清单 + HHI/effective suppliers
+    F5: 可得机构集合的 U(base)/U(late) + I 计数
+  feasibility_output: outputs/audit/pilot_feasibility.md（候选量/可辨部署事件/可辨供受对/可辨控制集团数/预计抽取批次）
+freeze_requirements:
+- id: FR-1
+  check: 五个发现七要素全部非空（seven_element_contract）
+  evidence: config/analysis_plan.yaml
+  owner: research-design
+  v2_status: satisfied
+- id: FR-2
+  check: 三处留白均有可执行规则：F2.risk_set / F2.ex_ante_grouping / F5.function_set
+  evidence: 对应 yaml 路径
+  owner: research-design
+  v2_status: satisfied
+- id: FR-3
+  check: 全部阈值在 threshold_registry 登记且为数字；pending 项已消解或写明判定式
+  evidence: threshold_registry + pending_data
+  owner: research-design + data-retrieval
+  v2_status: satisfied
+- id: FR-4
+  check: confirmatory 2 项 active（C-F4-1/C-F5-1）+ 1 项描述性主张（D-F2-1）+ 3 项 withdrawn（C-F1-1/C-F2-1/C-F3-1）+ exploratory_policy 写明
+  evidence: confirmatory_registry + descriptive_claims + exploratory_policy
+  owner: research-design
+  v2_status: satisfied
+- id: FR-5
+  check: degrade_rules 与 03 计划 §5 降级矩阵对应（7 条 + 新增 DG-F1-1/DG-F2-3/DG-F5-3/DG-F4-2/DG-F5-4 = 12 条），每条含 g1_status
+  evidence: degrade_rules
+  owner: research-design
+  v2_status: satisfied
+- id: FR-6
+  check: T1.1 小试样本 24—36 项，五类各 ≥3，三档各有样本
+  evidence: outputs/pilot/pilot_sample.parquet
+  owner: research-design + data-retrieval
+  v2_status: satisfied
+- id: FR-7
+  check: 五项最小分析均可复算（允许 N 小、允许不可估）
+  evidence: outputs/pilot/pilot_results/
+  owner: research-design
+  v2_status: satisfied
+- id: FR-8
+  check: 开销报告：候选量/可辨部署/可辨供受/可辨控制集团/预计抽取批次 有数字
+  evidence: outputs/audit/pilot_feasibility.md
+  owner: research-design
+  v2_status: satisfied
+- id: FR-9
+  check: 时间/面板版本已记录：calendar=cal-v1.2024M01-2026M10；panel generated_at 已记；edge/rule lexicon 待 P2
+  evidence: T0.5 输出 + data_contract.input_versions
+  owner: longitudinal
+  v2_status: satisfied_partial
+- id: FR-10
+  check: T0.8 七问数字已回填（Q1 9/4 traceable、Q2 32 对、Q3 81/884 边、Q4 199 家、Q5 功能可辨、Q6 109、Q7 召回）
+  evidence: outputs/audit/capability_check.md
+  owner: data-retrieval
+  v2_status: satisfied
+- id: FR-11
+  check: frozen_hash（v2 sha256）已记录到 config/frozen/analysis_plan_v2.sha256；解冻流程见 decisions.md
+  evidence: config/frozen/analysis_plan.sha256 + 04_运行日志/decisions.md
+  owner: research-design
+  v2_status: satisfied
+- id: FR-12
+  check: 不可比项清单（not_comparable）已写入并被写作/验证引用
+  evidence: not_comparable
+  owner: research-design
+  v2_status: satisfied
+not_comparable:
+- 不同项目的原始提及量不可直接比较（品牌名 vs 案例名）
+- 不同功能的 U 不可与 F4 的供需覆盖互换或相加
+- 199 家媒体全集不得作任何率的分母
+- 经费、人员编制、合同、控制权变更不可测，不作比较
+- 2024-04—08 低覆盖期（56—58 家）不可与 2026 年（138 家）直接比趋势
+- 计划/签约不可与已部署混算
+- 不同抽取批次的原始计数不可跨批直接比较（须先报一致率）
+- 情景/置换结果不等于现实停运或现实替代
+- recognition=unknown 的项目不得进入『未获奖组』
+- not_observed 不得解释为『没有能力』或『没有行动』
+- F4 机构—供应商层边数（884+）与 P1 项目层 7 边不可放在同一趋势或同一表内比较
+- F5 机构—季度层面板与 P1 改革主体层（6 主体）不可混用；机构层 lead/follow 不得由 6 主体外推
+frozen_at: '2026-11-24T20:14:17+08:00'
+frozen_by: research-design
+sha256_of_v1: 9af556e939b6624809a6273bf259aa147430adec588f0f81d1c8906207b39de6
+gate_g1_ref: 正式研究/04_运行日志/gate_G1.md
+user_decision_ref: DEC-7（B 双轨重建，用户 m00702）；DEC-3（F2 descriptive）；DEC-4（F5 core set）；DEC-8（v1 账本不通过→v1.1+重抽）
+gate_C_status:
+  C1:
+    requirement: EXTRACTION_SPEC_v1.1 含 direction/receiver_granularity/evidence_tier/fact_key/dup_group_id/date_range/subject_role/一行一接收方/时间规则
+    status: done
+    evidence: 正式研究/outputs/extract/EXTRACTION_SPEC_v1.1.md
+    note: 字段齐全；subject_role 5 值、evidence_tier 4 值、direction 4 值、receiver_granularity 3 值均已定义
+    owner: extraction-a/b/c
+  C2:
+    requirement: 重抽 16 条（deployed 12/learning 3/original_innovation 1），type error ≤10%、FP ≤20%（n≥16）
+    status: pending
+    evidence: events_shard1..3.jsonl 仍为 v1 51 条账本（type error 20%、FP 10%）
+    gate: G2
+    owner: extraction-a/b/c
+  C3:
+    requirement: 双层池：Track A=主口径 614 篇按 content_sha256 记 dup_group；Track B=全库规则层+300 篇分层判读
+    status: partial
+    track_A: done：正式研究/outputs/extract/p2_pool.parquet 614 docs/6 shards（p2_pool_meta.json：total 1,770,375 chars、in_r2 131、truncated 37、adoption_language 282）
+    track_B: pending：全库规则层与 300 篇分层判读未见产物
+    owner: data-retrieval + validation
+  C4:
+    requirement: F2 定级写入 plan（descriptive + main_outcome=null + 禁止项）
+    status: done
+    evidence: findings.F2.status / findings.F2.main_outcome / findings.F2.descriptive_reporting
+    owner: research-design
+  C5:
+    requirement: F4/F5 的 data_source/边定义/规则词表 sha256/校正方法/固定面板与覆盖权重写入 plan
+    status: done
+    evidence: findings.F4.org_vendor_layer / findings.F5.org_quarter_layer / findings.F5.rule_layer / findings.F5.panel / data_contract.data_sources
+    note: 规则词表本身尚未落盘 → rule_layer.lexicon.sha256=null 并写明回填路径；不编造
+    owner: research-design + data-retrieval
+  C6:
+    requirement: 事件表新增六列、F2/F5 按 fact_key 去重、F1 按 content_sha256 加权
+    status: pending
+    evidence: EXTRACTION_SPEC_v1.1 已定义六列（subject_role/receiver_granularity/direction/evidence_tier/fact_key/dup_group_id）；事件表重出 pending
+    gate: G2
+    owner: extraction-a/b/c
+gate_g1_constraints:
+- id: 12
+  text: 精确率必须写口径 + 样本 n；一致率不替代语义准确率
+  plan_anchor: pending_data[F2.alias_precision, EXTRACT.agreement]
+- id: 13
+  text: 同事实多篇：F2/F5 按 fact_key 去重、F1 按 content_sha256 加权、事件层不得物理删除
+  plan_anchor: data_contract.dup_handling / findings.F2.descriptive_reporting
+- id: 14
+  text: original_innovation 的 evidence_tier=claim_only 不得进入 F5 的 I_it
+  plan_anchor: findings.F5.rule_layer.evidence_tier_rule / capability_measures.I
+- id: 15
+  text: receiver_granularity=collective 不构造 pair、不进 F2 分母
+  plan_anchor: findings.F2.descriptive_reporting.receiver_nature_rule / risk_set
+- id: 16
+  text: 机构—供应商边须排除广告/招聘/股市/产品广告噪声并落盘规则与样例
+  plan_anchor: findings.F4.org_vendor_layer.noise_exclusion
+- id: 17
+  text: F5 规则层精确率校正须同时报原始值与校正值，方法预登记
+  plan_anchor: findings.F5.rule_layer.precision_correction
+- id: 18
+  text: 覆盖漂移：F4/F5 趋势图必须附归一化版本与固定面板版本
+  plan_anchor: findings.F4.org_vendor_layer.normalization / findings.F5.panel.coverage
+descriptive_claims:
+- id: D-F2-1
+  finding: F2
+  claim_type: descriptive
+  statement: 在 P1 可观测范围内，行业认可后的可见传播以申报方自述与集体泛指为主；具名外部机构的首次 deployed|operating 事件为 0；5 对 signed 全部停在签约阶段
+  evidence: P1 51 条事件账本 + validation qa_report §4.1 全量盘点 + gate_G1 §4
+  reporting_rule: 必须同时给分母（可观测 pair-month 4,652 / 上限 8,450）、不可观测比例 44.95%、检测覆盖率 63/293=21.5%；不得写『没有采用』
+  gate: G3
+parent_sha256: 8fa9c266745c428a805156fe0f1a1b0f223a4849c97b2ef31d4740d3082e8ea0
+sha256_of_v2: 8fa9c266745c428a805156fe0f1a1b0f223a4849c97b2ef31d4740d3082e8ea0
+decision_refs:
+- DEC-9（F4 limited）
+- Lead-2026-11-24T20:08（F5 feasibility_only 口径）
+evidence_files:
+  f4_edges_clean:
+    path: 正式研究/outputs/F4/edges_clean.parquet
+    sha256: d89531b3316b3fd9de46e486fe8b701584c2c9adde8f3896e863d41181a47dff
+    bytes: 16271
+  f4_network_summary:
+    path: 正式研究/outputs/F4/network_summary.json
+    sha256: f9c461abd65db760e04da94605d37203c9980bf99d7d1d3ec7737d8c72aa4d82
+    bytes: 1385
+  f4_verdict:
+    path: 正式研究/outputs/F4/f4_verdict.md
+    sha256: a3a748f32c77b823e38e45600cf11a9fb880cb5bdb4cb04aac5a56ccbb5db9ab
+    bytes: 3966
+  f4_observability:
+    path: 正式研究/outputs/F4/f4_observability.md
+    sha256: 9a6f5fb3559297373be1e08a448c9aaea926a34d16c6cd898e3cc610a2bc1ecb
+    bytes: 6145
+  f4_provider_lexicon:
+    path: 正式研究/outputs/F4/provider_lexicon.json
+    sha256: fe26c9799eaf6f708be380c2e76ba457ce41daf46f3fbe76bf782ebbb91a4238
+    bytes: 7957
+  f4_precision_r1_judge:
+    path: 正式研究/outputs/F4/edge_precision_judge.csv
+    sha256: ee102ff5f43aa7996fc1a5646aee5c14e30f5a0a491136989f8dd69fede65e5f
+    bytes: 48288
+  f4_precision_r2_judge:
+    path: 正式研究/outputs/F4/edge_precision_r2_judge.csv
+    sha256: 5701affa7e8c9e21419ac81f8c417ac6ffb4c0fcfcb9c0b148d64a54fe136b6f
+    bytes: 7808
+  f4_precision_r3_judge:
+    path: 正式研究/outputs/F4/edge_precision_r3_judge.csv
+    sha256: 2a511eff37690d02bac387ec62e44a58d3c9d4430deec03af8a2e815cff4018a
+    bytes: 1099
+  f5_rule_layer_parquet:
+    path: 正式研究/outputs/F5/org_quarter_function_rules.parquet
+    sha256: ab1398463f3a43e401e36d1511f59a165556b667bb545b8a4dd0ef08116fe536
+    bytes: 109394
+  f5_rule_layer_summary:
+    path: 正式研究/outputs/F5/rule_layer_summary.json
+    sha256: 3f31c8d3368e57d5524deace4e4e9287211e806b04b50782caa75c6dd6acb5f7
+    bytes: 14855
+  f5_rule_precision_judge:
+    path: 正式研究/outputs/F5/rule_precision_judge.csv
+    sha256: a212e09b7da61273ddb6bb812acc095d5d9ba2bca729faa3218d6df637a0c7a9
+    bytes: 25814
+  f5_rule_precision_report:
+    path: 正式研究/outputs/F5/rule_precision_report.md
+    sha256: 2920e9933d482ae1a0a395ced0f849fdaf747d96f6f177f2f9ce947176973bfb
+    bytes: 2825
+  f5_reading_pack:
+    path: 正式研究/outputs/F5/f5_reading_pack.parquet
+    sha256: cfad45cac3672abf70f5b9d530c4a795189230991d3e1febef1cd0cd743079ba
+    bytes: 686981
+  f5_reading_index:
+    path: 正式研究/outputs/F5/f5_reading_index.json
+    sha256: f7d0853e1c6d6ff47c00048fdb633f100feadeaee9f0de67565b1dd5e07469c4
+    bytes: 7032
+  f5_function_lexicon:
+    path: 正式研究/outputs/F5/function_lexicon.json
+    sha256: ab0b41d295c08ee139cbf9d3eea1158fa2cb0c26734868685754af8b6a08db39
+    bytes: 4331
+  f5_panel_v2_summary:
+    path: 正式研究/outputs/F5/panel_v2_summary.json
+    sha256: 90a0535d5b07a201a3bf4b1fad542a9a4856cfc0c3c780350a6c71a63a95ae6f
+    bytes: 5391
+frozen_lineage:
+- version: v1
+  sha256: 9af556e939b6624809a6273bf259aa147430adec588f0f81d1c8906207b39de6
+  artifact: 正式研究/config/frozen/analysis_plan.sha256
+- version: v2
+  sha256: 8fa9c266745c428a805156fe0f1a1b0f223a4849c97b2ef31d4740d3082e8ea0
+  artifact: 正式研究/config/frozen/analysis_plan_v2.sha256
+- version: v3
+  sha256: null
+  artifact: 正式研究/config/frozen/analysis_plan_v3.sha256
+  note: v3 sha 记于同名 sidecar（文件自指不可内嵌）
+final_status_summary:
+  updated_at: '2026-11-24T20:14:17+08:00'
+  F1: exploratory
+  F2: descriptive
+  F3: exploratory
+  F4: limited
+  F5: feasibility_only
+  confirmed_claims: []
+  decision_refs:
+  - DEC-9
+  - Lead-2026-11-24T20:08
+  cannot_enter_main_text:
+  - F1：任何 R_t / D_t 数值（知识项成果/实施二分未做）；只可写 R_mention 探路值且标 exploratory
+  - F2：任何 hazard ratio、扩散率、阶段效应、π(τ)；只可写事件构成/时间分布/pair-month 分母/不可观测比例/signed 阶梯
+  - F3：任何路径占比推断（可分类起点 10<20）；只可写路径计数与 5 组案例对照
+  - F4：任何 HHI/集中度/有效供方数/收缩/垄断/份额/季度趋势/置换结论（可验证边仅 6 条）；只可写 6 条可辨边的观测下界与语料可辨性
+  - F5：任何 U/I/G_U/G_I/ΔG/追赶-收敛/覆盖率数值（规则层精确率 2.0%）；只可写面板结构、规则层不可用、判读包与重建成本

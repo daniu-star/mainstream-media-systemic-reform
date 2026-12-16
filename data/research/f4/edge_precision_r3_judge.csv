@@ -1,0 +1,8 @@
+﻿idx,edge_id,provider,receiver,receiver_resolution,publication_id,judged_correct,reason,rule
+1,E4914b0769c5d4,chuanbo,安徽日报,named_media_subject,1549860,1,安徽日报报业集团与传播大脑签署战略合作协议,R3
+2,E2b75e39c1dd6b,huawei,北京日报,named_media_subject,1575386,1,北京日报社与华为签署鸿蒙原生应用开发合作协议,R3
+3,Eb355ba28bf527,huawei,四川日报,named_media_subject,1411227,0,署名误挂：“四川日报全媒体记者…与华为签署”，实际签约主体是成都市,R3
+4,E5af1ec744e4d5,huawei,央视网,named_media_subject,1920997,1,央视网与华为、中国电信合作引入 5G+VR/4K,R3
+5,E744a58c289713,huawei,湖南日报,named_media_subject,358070,1,湖南日报社与华为终端合作，新湖南客户端接入鸿蒙生态,R3
+6,E32ab30b117b9c,tencent,海南日报,named_media_subject,761559,1,海南日报与腾讯混元联合共建 AI 融媒体创新中心,R3
+7,E5a7368a4be4cc,tencent,湖南日报,named_media_subject,391850,1,湖南日报社与腾讯、央视网、文盾签约共建内容安全风控系统,R3

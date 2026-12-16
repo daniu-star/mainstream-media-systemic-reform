@@ -1,0 +1,196 @@
+{
+  "manifest_version": "longitudinal-panel-v1",
+  "calendar_version": "cal-v1.2024M01-2026M10",
+  "generated_at": "2026-11-24T09:16:28Z",
+  "n_tables": 10,
+  "total_rows": 12864,
+  "tables": {
+    "calendar": {
+      "file": "calendar.parquet",
+      "rows": 49,
+      "columns": 21,
+      "n_rows_column": [
+        49
+      ],
+      "generated_at": [
+        "2026-11-24T08:50:58Z"
+      ],
+      "calendar_version": [
+        "cal-v1.2024M01-2026M10"
+      ],
+      "bytes": 13883,
+      "sha256": "30d0a06d9d89eb8fc7dc21d5fcc854ff66eda4b1739f9f519bafe8306ed321f1",
+      "role": "时间唯一事实源",
+      "downstream": "F1—F5 全部;所有季度/月度口径"
+    },
+    "coverage_curve": {
+      "file": "coverage_curve.parquet",
+      "rows": 34,
+      "columns": 21,
+      "n_rows_column": [
+        34
+      ],
+      "generated_at": [
+        "2026-11-24T09:13:14Z"
+      ],
+      "calendar_version": [
+        "cal-v1.2024M01-2026M10"
+      ],
+      "bytes": 15013,
+      "sha256": "3bd680626102a4001b43cd580dc016ba2ee5f17c155fff7fc77c72c6a055ac68",
+      "role": "逐月覆盖曲线(全库 vs 筛选层)",
+      "downstream": "D5 稳健性;禁止直接当趋势"
+    },
+    "eligible_org_panel": {
+      "file": "eligible_org_panel.parquet",
+      "rows": 2124,
+      "columns": 23,
+      "n_rows_column": [
+        2124
+      ],
+      "generated_at": [
+        "2026-11-24T09:15:48Z"
+      ],
+      "calendar_version": [
+        "cal-v1.2024M01-2026M10"
+      ],
+      "bytes": 28590,
+      "sha256": "8faef47aab492bc1c79a6239539b6f536d1ba8cb19e4533ee8a5d5c94f2cd7cd",
+      "role": "2024H1 有稿固定面板(F5 主面板)",
+      "downstream": "F5 主分析;敏感性用 time-varying"
+    },
+    "event_time": {
+      "file": "event_time.parquet",
+      "rows": 40,
+      "columns": 18,
+      "n_rows_column": [
+        40
+      ],
+      "generated_at": [
+        "2026-11-24T08:53:13Z"
+      ],
+      "calendar_version": [
+        "cal-v1.2024M01-2026M10"
+      ],
+      "bytes": 12018,
+      "sha256": "de76e62994cd3829379fd5920d49570e89e1e16440d2201347516ea2fdf474fc",
+      "role": "事件时间区间定义(0-30/31-90/91-180/181-365)",
+      "downstream": "F2/F4 引用偏移"
+    },
+    "media_map": {
+      "file": "media_map.parquet",
+      "rows": 199,
+      "columns": 27,
+      "n_rows_column": [
+        199
+      ],
+      "generated_at": [
+        "2026-11-24T09:15:48Z"
+      ],
+      "calendar_version": [
+        "cal-v1.2024M01-2026M10"
+      ],
+      "bytes": 27504,
+      "sha256": "eef69400491da19cb41c8e47882358f50d62ee63ce7f27d331210bb3dc6538fd",
+      "role": "刊发机构 media_id 映射(199 家)",
+      "downstream": "F1—F4 主体键"
+    },
+    "network_period": {
+      "file": "network_period.parquet",
+      "rows": 19,
+      "columns": 20,
+      "n_rows_column": [
+        19
+      ],
+      "generated_at": [
+        "2026-11-24T08:53:32Z"
+      ],
+      "calendar_version": [
+        "cal-v1.2024M01-2026M10"
+      ],
+      "bytes": 12783,
+      "sha256": "ac25761760e7ad1ceb9033e3d70ac5c8d3e90401bf1216f48dbfa230d2399da8",
+      "role": "网络期定义(11 完整季快照+等长半年窗)",
+      "downstream": "F4 网络演化"
+    },
+    "org_function_period": {
+      "file": "org_function_period.parquet",
+      "rows": 3480,
+      "columns": 24,
+      "n_rows_column": [
+        3480
+      ],
+      "generated_at": [
+        "2026-11-24T09:15:48Z"
+      ],
+      "calendar_version": [
+        "cal-v1.2024M01-2026M10"
+      ],
+      "bytes": 19379,
+      "sha256": "c341c30728b8dcca913d10ba28ef4905fcb211f029e05867acb6404415c47118",
+      "role": "主体×功能×季度面板(5 功能)",
+      "downstream": "F5 U_it 分母;证据层待 T0.9"
+    },
+    "project_clock": {
+      "file": "project_clock.parquet",
+      "rows": 60,
+      "columns": 97,
+      "n_rows_column": [
+        60
+      ],
+      "generated_at": [
+        "2026-11-24T09:15:48Z"
+      ],
+      "calendar_version": [
+        "cal-v1.2024M01-2026M10"
+      ],
+      "bytes": 69088,
+      "sha256": "599b62641312e9e5edd1292f86c949cd14f4e268b886c3e88b530eb7f4ac3312",
+      "role": "项目时钟(认可日 D0;部署日缺失)",
+      "downstream": "F2/F3/F4 随访窗口"
+    },
+    "publisher_month": {
+      "file": "publisher_month.parquet",
+      "rows": 6766,
+      "columns": 31,
+      "n_rows_column": [
+        6766
+      ],
+      "generated_at": [
+        "2026-11-24T09:13:14Z"
+      ],
+      "calendar_version": [
+        "cal-v1.2024M01-2026M10"
+      ],
+      "bytes": 63995,
+      "sha256": "6b4f9394c8d485663820613c887886ae67c28e01dbff3b604966bb9dbfbcc538",
+      "role": "刊发机构×月稠密面板",
+      "downstream": "F1/F2;覆盖权重与固定面板"
+    },
+    "reform_subject_map": {
+      "file": "reform_subject_map.parquet",
+      "rows": 93,
+      "columns": 24,
+      "n_rows_column": [
+        93
+      ],
+      "generated_at": [
+        "2026-11-24T09:15:48Z"
+      ],
+      "calendar_version": [
+        "cal-v1.2024M01-2026M10"
+      ],
+      "bytes": 19867,
+      "sha256": "e5dfd0828a9731af21f06fa984f7a670f5859fcea7d8fd1c2d90ef09c7b7a061",
+      "role": "改革主体 reform_subject_id 映射(93 家)",
+      "downstream": "F5 主体键(与 media_id 分开)"
+    }
+  },
+  "notes": [
+    "所有列出的表均含 generated_at / calendar_version / n_rows 元数据列。",
+    "缺失一律 null，绝不填 0；库内无稿与库外不可观测在 publisher_month/media_map 中分列。",
+    "media_id 与 reform_subject_id 分属两张映射表，禁止混用主键。",
+    "org_function_period 的 has_evidence/evidence_count/deployment_status/U_component 现为 null（证据层 T0.9 待抽取）。",
+    "project_clock 的部署日在 projects registry 中不存在 → deployed_* 一律 null。"
+  ]
+}

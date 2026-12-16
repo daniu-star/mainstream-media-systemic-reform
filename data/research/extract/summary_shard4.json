@@ -1,0 +1,319 @@
+{
+  "shard": 4,
+  "n_docs_read": 103,
+  "n_docs_full_text": 7,
+  "n_events": 15,
+  "by_event_type": {
+    "deployed": 1,
+    "institutional_establishment": 1,
+    "learning": 1,
+    "original_innovation": 1,
+    "product_launch": 1,
+    "publicity": 9,
+    "signed": 1
+  },
+  "by_subject_role": {
+    "applicant_self": 13,
+    "provider": 2
+  },
+  "by_receiver_granularity": {
+    "named": 15
+  },
+  "by_status": {
+    "reported_completed": 15
+  },
+  "doc_relevance": {
+    "about_project": 16,
+    "false_positive": 67,
+    "mention_only": 10,
+    "partial": 10
+  },
+  "citation_hit_rate": 1.0,
+  "n_fact_keys": 15,
+  "false_positive_candidates": [
+    {
+      "publication_id": 15601,
+      "reason": "安徽省委宣传部主办的端午活动，非南京报业“我们的节日”平台"
+    },
+    {
+      "publication_id": 57757,
+      "reason": "新华社全国端午活动通稿，非南京报业平台活动"
+    },
+    {
+      "publication_id": 119417,
+      "reason": "人民日报“外媒看中国”栏目稿，非上海日报社脱口秀矩阵《外媒看中国》"
+    },
+    {
+      "publication_id": 119639,
+      "reason": "人民日报“外媒看中国”栏目稿，非上海日报社脱口秀矩阵《外媒看中国》"
+    },
+    {
+      "publication_id": 130359,
+      "reason": "人民日报“外媒看中国”栏目稿，非上海日报社脱口秀矩阵《外媒看中国》"
+    },
+    {
+      "publication_id": 133924,
+      "reason": "人民日报“外媒看中国”栏目稿，非上海日报社脱口秀矩阵《外媒看中国》"
+    },
+    {
+      "publication_id": 143831,
+      "reason": "襄城县中学清明系列活动，非南京报业平台活动"
+    },
+    {
+      "publication_id": 169555,
+      "reason": "崇左市春节活动报道，非南京报业平台活动"
+    },
+    {
+      "publication_id": 194689,
+      "reason": "崇左市七夕文明实践活动，非南京报业平台活动"
+    },
+    {
+      "publication_id": 240674,
+      "reason": "兰州重阳活动报道，非南京报业“我们的节日”平台"
+    },
+    {
+      "publication_id": 355464,
+      "reason": "荐书《我们的节日：春节》，非南京报业平台活动"
+    },
+    {
+      "publication_id": 374688,
+      "reason": "中宣部全国“欢乐中国年”系列活动，非南京报业平台"
+    },
+    {
+      "publication_id": 490153,
+      "reason": "论坛成果中的重庆“全媒体传播大脑”系他单位同名产品"
+    },
+    {
+      "publication_id": 684175,
+      "reason": "页面仅日历脚本代码，无有效正文，非平台活动"
+    },
+    {
+      "publication_id": 692480,
+      "reason": "中宣部四地重阳示范活动，非南京报业平台活动"
+    },
+    {
+      "publication_id": 881934,
+      "reason": "安陆市宣传综述仅统计《新华每日电讯》上稿5条，非每日学习栏目"
+    },
+    {
+      "publication_id": 937436,
+      "reason": "孝感七夕主题文化活动，非南京报业平台活动"
+    },
+    {
+      "publication_id": 941400,
+      "reason": "“一城四镇三村”指历史文化名村保护规划，非海南日报文旅三村"
+    },
+    {
+      "publication_id": 988728,
+      "reason": "河北邢台全国七夕活动，非南京报业平台活动"
+    },
+    {
+      "publication_id": 993482,
+      "reason": "标题“一碗福州味”系字面短语，非“一碗福州”项目"
+    },
+    {
+      "publication_id": 1088833,
+      "reason": "“小封签”指食安封签，非封面新闻“小封智作”"
+    },
+    {
+      "publication_id": 1155952,
+      "reason": "“临海三村”指蕉城三个渔村，非海南日报“三村”文旅IP"
+    },
+    {
+      "publication_id": 1197865,
+      "reason": "同名产品：“理响中国·图个明白”系他单位系列产品，非合肥日报《图个明白》"
+    },
+    {
+      "publication_id": 1351062,
+      "reason": "副刊散文诗《我们的节日》，非南京报业“我们的节日”平台活动"
+    },
+    {
+      "publication_id": 1461308,
+      "reason": "“在浙江看见文明中国”系省域文明品牌口号，非湖州《看见》栏目"
+    },
+    {
+      "publication_id": 1463702,
+      "reason": "“在浙江看见文明中国”主题交流活动，非湖州《看见》栏目"
+    },
+    {
+      "publication_id": 1483923,
+      "reason": "“在浙江看见文明中国”品牌口号，非湖州《看见》栏目"
+    },
+    {
+      "publication_id": 1502692,
+      "reason": "浙江省十五五规划纲要，“看见”系省域文明品牌口号"
+    },
+    {
+      "publication_id": 1520718,
+      "reason": "浙报集团“潮声·青年说”栏目报道，非湖州《看见》栏目"
+    },
+    {
+      "publication_id": 1537927,
+      "reason": "连云港灌南七夕活动，非南京报业平台活动"
+    },
+    {
+      "publication_id": 1588372,
+      "reason": "广丰芦林街道春节活动，非南京报业平台活动"
+    },
+    {
+      "publication_id": 1734106,
+      "reason": "河北日报同名经济数据专栏，非经济日报《强信心 看数据》系列"
+    },
+    {
+      "publication_id": 1743590,
+      "reason": "同名产品：“理响中国·图个明白”系他单位系列产品，非合肥日报《图个明白》"
+    },
+    {
+      "publication_id": 1745961,
+      "reason": "同名产品：“理响中国·图个明白”系他单位系列产品，非合肥日报《图个明白》"
+    },
+    {
+      "publication_id": 1747171,
+      "reason": "人民日报“外媒看中国”栏目稿，非上海日报社脱口秀矩阵《外媒看中国》"
+    },
+    {
+      "publication_id": 1755970,
+      "reason": "龙门三村指惠州龙门县三个村，非海南日报“三村”IP"
+    },
+    {
+      "publication_id": 1808146,
+      "reason": "山西万荣县端午活动报道，非南京报业“我们的节日”平台活动"
+    },
+    {
+      "publication_id": 1808640,
+      "reason": "图片新闻汇编晋城等地端午活动，非南京报业平台活动"
+    },
+    {
+      "publication_id": 1840160,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委国家监委新闻传播中心《学习"
+    },
+    {
+      "publication_id": 1840238,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1840859,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1841567,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1841843,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1842143,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1842692,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1844366,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1846348,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1865061,
+      "reason": "转载《新华每日电讯》人物报道，非“每日学习”栏目"
+    },
+    {
+      "publication_id": 1871066,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1871358,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1872707,
+      "reason": "转载《新华每日电讯》西柏坡报道，非“每日学习”栏目"
+    },
+    {
+      "publication_id": 1873411,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1874290,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1874935,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1876018,
+      "reason": "“浙江宣传”停更话题文，“看见”为通用表述，非湖州栏目"
+    },
+    {
+      "publication_id": 1877020,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1877341,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1881107,
+      "reason": "同名栏目：正午学习时间为河北广播电视台栏目，非中央纪委《学习时间》"
+    },
+    {
+      "publication_id": 1915787,
+      "reason": "转载《新华每日电讯》米兰报道，非“每日学习”栏目内容"
+    },
+    {
+      "publication_id": 1937593,
+      "reason": "“美丽浙江”生态共创思享会报道，非湖州《看见》栏目"
+    },
+    {
+      "publication_id": 1941011,
+      "reason": "转载《新华每日电讯》宣讲报道，非“每日学习”栏目"
+    },
+    {
+      "publication_id": 1942163,
+      "reason": "浙江广电“智媒果”AI创作活动报道，非湖州《看见》栏目"
+    },
+    {
+      "publication_id": 1988386,
+      "reason": "浙江广电风云浙商传播发布会报道，非湖州《看见》栏目"
+    },
+    {
+      "publication_id": 2151489,
+      "reason": "同名产品：“理响中国·图个明白”系他单位系列产品，非合肥日报《图个明白》"
+    },
+    {
+      "publication_id": 2160400,
+      "reason": "人民日报“外媒看中国”栏目稿，非上海日报社脱口秀矩阵《外媒看中国》"
+    },
+    {
+      "publication_id": 2173165,
+      "reason": "转载《新华每日电讯》吉林报道，非“每日学习”栏目"
+    },
+    {
+      "publication_id": 2204155,
+      "reason": "“十三村”为乡村艺术建构展，非海南日报“三村”IP"
+    }
+  ],
+  "difficulties": [
+    "通用词/同名产品密集：P44“我们的节日”17 篇均为各地各单位自办同名活动、P48“三村”17 篇多为村名组合，一律 false_positive；P21 的“正午学习时间”系河北广电同名栏目，非中央纪委《学习时间》",
+    "中国新闻奖目录（527933/81502/700949，均取全文）：仅当作品标题即项目名且发布端为本机构时抽（527933 抽 P35《现代化 中国“画”》与 P21《学习时间》）；“中国军号”客户端/微博仅作作品发布端字段不抽",
+    "P58 只认浙江传播大脑：重庆“全媒体传播大脑”（490153）按 R17 false_positive；传播大脑事件按 R2 签约记 signed（1549860）、R4 揭牌记 institutional_establishment（1894665）、R7 培训记 learning（2185345）、R8 自研原文记 original_innovation",
+    "R7 会议发言：申报方自己介绍项目做法记 publicity（1952539 贵阳两心相悦、1367231 推出计划），仅他人评价或集团整体探索不抽（346131、1470378、1745876）",
+    "P18“每日学习”仅认《新华每日电讯》栏目本身，6 篇报纸文章转载（881934/1865061/1872707/1941011/2173165/1915787）全部 false_positive",
+    "P30“看见”命中多为“在浙江看见文明中国”省域品牌口号或通用动词，10 篇中 8 篇 false_positive；仅 1500934 提及传播大脑智能化引擎抽 1 条",
+    "7 篇截断文档全部回 documents.parquet 取全文并按关键词窗口定位，引证偏移按全文、notes 标 full_text；非截断文档 excerpt 与全文逐字一致",
+    "视频页/单期内容页（InXinjiang、有声手账、灵感中国、读端、千问千寻）正文多为标题+编辑信息，记 about_project 且 0 事件，不强行抽事件"
+  ],
+  "self_check": {
+    "dates_in_range": true,
+    "no_enum_violation": true,
+    "one_row_per_receiver": true
+  },
+  "runtime_minutes": 13
+}

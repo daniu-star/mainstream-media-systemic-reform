@@ -1,0 +1,353 @@
+{
+  "generated_at": "2026-11-24T12:13:39+00:00",
+  "spec_version": "v1.1",
+  "inputs": {
+    "n_events_rows": 162,
+    "n_events_in_ledger": 162,
+    "n_doc_rows": 614,
+    "n_facts": 134
+  },
+  "summary": {
+    "n_contracts": 8,
+    "n_pass": 8,
+    "n_fail": 0,
+    "n_skip": 0,
+    "overall": "pass"
+  },
+  "contracts": [
+    {
+      "id": "C1",
+      "name": "引证命中率",
+      "status": "pass",
+      "metric": 1.0,
+      "threshold": 0.98,
+      "detail": {
+        "n_rows": 162,
+        "n_citation_mismatch": 0,
+        "by_match_basis": {
+          "excerpt": 161,
+          "fulltext": 1
+        },
+        "note": "失败行已从账本剔除并写入 outputs/validate/recite_failures.csv，源 jsonl 未改动"
+      },
+      "violations": []
+    },
+    {
+      "id": "C2",
+      "name": "枚举与字段完整性",
+      "status": "pass",
+      "metric": 0,
+      "threshold": 0,
+      "detail": {
+        "n_rows": 162,
+        "n_violations": 0,
+        "event_types_seen": [
+          "deployed",
+          "institutional_establishment",
+          "intent",
+          "learning",
+          "onward_supply",
+          "operating",
+          "original_innovation",
+          "product_launch",
+          "publicity",
+          "signed"
+        ],
+        "has_all_24_fields": true,
+        "by_issue": {},
+        "n_adoption_mode_empty": 131,
+        "n_adoption_mode_empty_on_adoption_type": 0,
+        "adoption_mode_rule": "非采用类事件 adoption_mode=[] 合法（不是缺失）；采用类事件必须给具体形态或 none"
+      },
+      "violations": []
+    },
+    {
+      "id": "C3",
+      "name": "event_id / fact_group_key 唯一性（v1.2）",
+      "status": "pass",
+      "metric": 0,
+      "threshold": 0,
+      "detail": {
+        "n_events": 162,
+        "n_facts": 134,
+        "n_missing_fact_key": 0,
+        "n_duplicate_event_id_in_ledger": 0,
+        "n_duplicate_event_id_in_source": 0,
+        "dedupe_rule": "fact_group_key 相同=同一事实；fact_key 相同但 fact_group_key 不同=same_key_diff_quote 报 QA 不合并",
+        "n_blank_fact_group_key": 0,
+        "qa": {
+          "n_same_key_diff_quote": 19,
+          "same_key_diff_quote": [
+            {
+              "fact_key": "cb_company_found_2023",
+              "fact_group_keys": [
+                "02d549df7c8c",
+                "7f887809cf2a",
+                "82144d9cdda2"
+              ]
+            },
+            {
+              "fact_key": "cb_model_release_2023",
+              "fact_group_keys": [
+                "856bda52542e",
+                "9a6406e2eb58"
+              ]
+            },
+            {
+              "fact_key": "cb_sancun_case_2024",
+              "fact_group_keys": [
+                "251647d3f64d",
+                "32339154935b"
+              ]
+            },
+            {
+              "fact_key": "cb_selfrnd_2025",
+              "fact_group_keys": [
+                "8763ea651196",
+                "9c217facacad"
+              ]
+            },
+            {
+              "fact_key": "cb_twoyear_launch_2025",
+              "fact_group_keys": [
+                "0d90f53af27e",
+                "2a1067846d1a"
+              ]
+            },
+            {
+              "fact_key": "cbdd_nation25_2026",
+              "fact_group_keys": [
+                "a05d914ccea3",
+                "d07fb4c06b4a"
+              ]
+            },
+            {
+              "fact_key": "cbdd_net91_2025",
+              "fact_group_keys": [
+                "17e9bdc42be4",
+                "b5b3f3768c13"
+              ]
+            },
+            {
+              "fact_key": "cbdd_tianmu_2023",
+              "fact_group_keys": [
+                "06babfe3c388",
+                "96b72a2a8949"
+              ]
+            },
+            {
+              "fact_key": "csd_case_2024",
+              "fact_group_keys": [
+                "72ed1aa7721e",
+                "c010dac798fa"
+              ]
+            },
+            {
+              "fact_key": "modernchina_award_2024",
+              "fact_group_keys": [
+                "33cc77e8c825",
+                "3f4e060ff832"
+              ]
+            }
+          ],
+          "n_near_duplicate_prefix_groups": 7,
+          "near_duplicate_prefix_groups": [
+            {
+              "quote_head": "2023年3月，整合升级“媒立方”“天目云”“中国蓝云”等既有平台优势构建的技术",
+              "fact_keys": [
+                "cb_tianmulan_launch_2023",
+                "cbdd_tianmu_2023"
+              ],
+              "fact_group_keys": [
+                "06babfe3c388",
+                "96b72a2a8949"
+              ],
+              "event_ids": [
+                "P58-1482138-E2",
+                "P58-1482217-E2",
+                "P58-2175599-E1"
+              ]
+            },
+            {
+              "quote_head": "北京日报超级客户端2023年10月上线试运行",
+              "fact_keys": [
+                "bj_super_client_2023",
+                "bjd_super_client_launch_2023"
+              ],
+              "fact_group_keys": [
+                "8047df67e430"
+              ],
+              "event_ids": [
+                "P05-1952576-E1",
+                "P05-1952632-E1"
+              ]
+            },
+            {
+              "quote_head": "发布案例中，广西有2个入选，分别是广西日报传媒集团“大道同行丝路共鸣”中国—东盟",
+              "fact_keys": [
+                "gxdm_case_2024",
+                "nncb_chunshang_2024"
+              ],
+              "fact_group_keys": [
+                "2dfe9a9c9901"
+              ],
+              "event_ids": [
+                "P36-1952632-E2",
+                "P47-1952632-E3"
+              ]
+            },
+            {
+              "quote_head": "奖次：三等奖项目：重大主题报道作品标题：现代化中国“画”发布端/账号/媒体名称：",
+              "fact_keys": [
+                "modernchina_award_2024",
+                "p35_cnja34_award_2024"
+              ],
+              "fact_group_keys": [
+                "3f4e060ff832",
+                "588b0e1eff04"
+              ],
+              "event_ids": [
+                "P35-352921-E1",
+                "P35-352985-E1",
+                "P35-353019-E1",
+                "P35-527933-E1",
+                "P35-528075-E1",
+                "P35-528216-E1"
+              ]
+            },
+            {
+              "quote_head": "截至2025年6月，这张纵横贯通的“智慧网”已成功吸纳91家主流媒体加入，覆盖率",
+              "fact_keys": [
+                "cb_net_91media_2025",
+                "cbdd_net91_2025"
+              ],
+              "fact_group_keys": [
+                "17e9bdc42be4",
+                "b5b3f3768c13"
+              ],
+              "event_ids": [
+                "P58-1482138-E3",
+                "P58-1482217-E3",
+                "P58-2175599-E3"
+              ]
+            },
+            {
+              "quote_head": "重庆日报理论视频栏目《理响青年》、“蔷薇”全时传播审读监测服务体系、厢遇全媒体服",
+              "fact_keys": [
+                "lxqn_case_share_2024",
+                "qiangwei_case_share_2024",
+                "xiangyu_case_share_2024"
+              ],
+              "fact_group_keys": [
+                "994895e59b61"
+              ],
+              "event_ids": [
+                "P26-330167-E1",
+                "P40-330167-E2",
+                "P41-330167-E3"
+              ]
+            },
+            {
+              "quote_head": "重报集团对“‘蔷薇’全时传播审读监测服务体系”“厢遇全媒体服务平台”“重报智媒平",
+              "fact_keys": [
+                "qiangwei_iterate_2026",
+                "xiangyu_iterate_2026"
+              ],
+              "fact_group_keys": [
+                "04d3497ed111"
+              ],
+              "event_ids": [
+                "P40-514457-E1",
+                "P41-514457-E1"
+              ]
+            }
+          ],
+          "n_same_fact_diff_key": 7,
+          "n_duplicate_fact_key": 19
+        }
+      },
+      "violations": []
+    },
+    {
+      "id": "C4",
+      "name": "一行一接收方",
+      "status": "pass",
+      "metric": 0,
+      "threshold": 0,
+      "detail": {
+        "n_rows": 162,
+        "n_violations": 0,
+        "by_granularity": {
+          "named": 147,
+          "collective": 13,
+          "unknown": 2
+        }
+      },
+      "violations": []
+    },
+    {
+      "id": "C5",
+      "name": "时间顺序与观测窗口",
+      "status": "pass",
+      "metric": 0,
+      "threshold": 0,
+      "detail": {
+        "n_rows": 162,
+        "n_violations": 0,
+        "n_undated_unchecked": 42,
+        "followup_end": "2026-10-31",
+        "note": "无 event_date 的行无法判时序，计入 unchecked（不当作通过、也不当作 0）"
+      },
+      "violations": []
+    },
+    {
+      "id": "C6",
+      "name": "doc_relevance 与事件抽取一致性",
+      "status": "pass",
+      "metric": 0,
+      "threshold": 0,
+      "detail": {
+        "n_doc_rows": 614,
+        "by_relevance": {
+          "false_positive": 393,
+          "about_project": 123,
+          "mention_only": 59,
+          "partial": 39
+        },
+        "n_events_count_mismatch": 0
+      },
+      "violations": []
+    },
+    {
+      "id": "C7",
+      "name": "claim_only 不得计入创新/自主计数",
+      "status": "pass",
+      "metric": 0,
+      "threshold": 0,
+      "detail": {
+        "innovation_rows_raw": 7,
+        "innovation_rows_after_claim_exclusion": 4,
+        "n_claim_only_innovation": 3,
+        "n_claim_only_excluded_from_count": 3,
+        "n_facts_claim_only_excluded": 1,
+        "counting_rule": "I_it 计数 = innovation_rows_after_claim_exclusion；claim_only 行保留但必须排除，raw 与 ok 的差额即被排除数",
+        "note": "自述'首个/首创/填补空白'只算宣称，不进 F5 的 I_it"
+      },
+      "violations": []
+    },
+    {
+      "id": "C8",
+      "name": "unknown / 缺失不得被填 0",
+      "status": "pass",
+      "metric": 0,
+      "threshold": 0,
+      "detail": {
+        "n_rows": 162,
+        "n_unknown_granularity": 2,
+        "n_missing_confidence_null": 0,
+        "note": "缺失一律 null/NaN；下游 F2 分母只认可观测月份，unknown 不得记 0"
+      },
+      "violations": []
+    }
+  ]
+}

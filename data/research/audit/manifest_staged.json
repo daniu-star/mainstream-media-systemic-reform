@@ -1,0 +1,610 @@
+{
+  "schema": "manifest_staged/v1",
+  "generated_at": "2026-11-24T17:59:03+0800",
+  "generated_by": "正式研究/code/manifest.py（行数/列名取 pyarrow metadata，runtime/verdict 取各 report）",
+  "root": "正式研究",
+  "script_versions": {
+    "ingest.py": "1.0.0",
+    "registry.py": "1.0.0",
+    "retrieve.py": "1.0.0",
+    "caliber_version": "2.0.0"
+  },
+  "inputs": [
+    {
+      "path": "data\\delivery\\20261123_0345\\articles_full.parquet",
+      "exists": true,
+      "size_bytes": 2543965417,
+      "mtime": "2026-11-23T03:56:18+08:00",
+      "sha256": "5e60c3a04ef03b9ed4956262556203bb7d67b8b26e880d0b518ecd2489d5ddea"
+    },
+    {
+      "path": "data\\handoff\\主流媒体系统性变革_筛选数据_20261123_v6\\筛选数据.csv",
+      "exists": true,
+      "size_bytes": 97118916,
+      "mtime": "2026-11-23T14:38:59+08:00",
+      "sha256": "fe3f143a0ed7013b77686565f950ee005ddf3d16b8027fc900d31b4d4a57f613"
+    },
+    {
+      "path": "data\\handoff\\主流媒体系统性变革_筛选数据_20261123_v6\\全库索引.csv.xz",
+      "exists": true,
+      "size_bytes": 42259404,
+      "mtime": "2026-11-24T12:20:40+08:00",
+      "sha256": "8361f564e0b01f427f8f75dd568ff581146bd4fb8e0629251934c80d68a56c58"
+    }
+  ],
+  "anchor_input": {
+    "path": "正式研究/01_数据勘察/anchor_1951603_body.txt",
+    "exists": true,
+    "size_bytes": 7277,
+    "mtime": "2026-11-24T16:25:40+0800",
+    "sha256": "105c5aa7e4c2e29519e6d6837fc42a89bd99c3cce641484da254d8c09f4152c1"
+  },
+  "code": {
+    "ingest.py": {
+      "path": "正式研究/code/ingest.py",
+      "exists": true,
+      "size_bytes": 22004,
+      "mtime": "2026-11-24T16:51:21+0800",
+      "sha256": "32246e7b4871358983aad08743aa23453cfe51722f6a89f4283c0c8271a8458e"
+    },
+    "registry.py": {
+      "path": "正式研究/code/registry.py",
+      "exists": true,
+      "size_bytes": 48254,
+      "mtime": "2026-11-24T17:17:40+0800",
+      "sha256": "ce425bda9e0e86c5e1a2a7a0651bddc285827710e98259aa20af573bdc95d814"
+    },
+    "retrieve.py": {
+      "path": "正式研究/code/retrieve.py",
+      "exists": true,
+      "size_bytes": 74516,
+      "mtime": "2026-11-24T17:51:52+0800",
+      "sha256": "b038c90de694a3cc5c37d19b0d343bc09c2f7778ca785baf3778ef1e7872ed82"
+    },
+    "manifest.py": {
+      "path": "正式研究/code/manifest.py",
+      "exists": true,
+      "size_bytes": 12790,
+      "mtime": "2026-11-24T17:57:33+0800",
+      "sha256": "2b5e805f9358ecdc6d1dd322555f621887ec759ae77b6f51ab99be1a9139e376"
+    }
+  },
+  "tests": {
+    "test_ingest_contract.py": {
+      "path": "正式研究/tests/test_ingest_contract.py",
+      "exists": true,
+      "size_bytes": 7812,
+      "mtime": "2026-11-24T17:11:11+0800",
+      "sha256": "d4eb71e567ef3ef70acb44cd75dd049929da3e74b9cfd9a35556e2d6549bb70a"
+    },
+    "test_retrieval_contract.py": {
+      "path": "正式研究/tests/test_retrieval_contract.py",
+      "exists": true,
+      "size_bytes": 4733,
+      "mtime": "2026-11-24T17:29:22+0800",
+      "sha256": "5ce2a69ada6bb19940b7f27d8c8b335a2fdcef1a074fdb9fbdb3ceda6a3aad93"
+    },
+    "test_registry_peer_contract.py": {
+      "path": "正式研究/tests/test_registry_peer_contract.py",
+      "exists": true,
+      "size_bytes": 6014,
+      "mtime": "2026-11-24T17:20:28+0800",
+      "sha256": "a96a79252c1ecee9099c9d0ba119e29245d0149b0a0510ddc3754148b08cd6d7"
+    },
+    "test_v2_caliber_contract.py": {
+      "path": "正式研究/tests/test_v2_caliber_contract.py",
+      "exists": true,
+      "size_bytes": 8317,
+      "mtime": "2026-11-24T17:58:05+0800",
+      "sha256": "94697dcb571fd874aaf2cae20d26d5aef346dd6384e7b57d5170030d95a45d3f"
+    }
+  },
+  "steps": [
+    {
+      "step": "T0.1",
+      "name": "ingest",
+      "command": "PYTHONUTF8=1 ./.venv/Scripts/python.exe 正式研究/code/ingest.py",
+      "script": "ingest.py",
+      "runtime_seconds": 113.7,
+      "verdict": "PASS",
+      "outputs": [
+        "outputs/staged/documents.parquet",
+        "outputs/staged/filtered.parquet",
+        "outputs/staged/index_stage.parquet",
+        "outputs/audit/ingest_report.json"
+      ]
+    },
+    {
+      "step": "T0.2",
+      "name": "registry",
+      "command": "PYTHONUTF8=1 ./.venv/Scripts/python.exe 正式研究/code/registry.py",
+      "script": "registry.py",
+      "runtime_seconds": 66.1,
+      "verdict": "PASS",
+      "outputs": [
+        "outputs/staged/projects.parquet",
+        "outputs/staged/aliases.parquet",
+        "outputs/audit/alias_conflicts.md",
+        "outputs/audit/registry_report.json"
+      ]
+    },
+    {
+      "step": "T0.2",
+      "name": "peer_cases",
+      "command": "PYTHONUTF8=1 ./.venv/Scripts/python.exe 正式研究/code/registry.py --peer-only",
+      "script": "registry.py",
+      "runtime_seconds": 1.0,
+      "verdict": "PASS",
+      "outputs": [
+        "outputs/staged/peer_cases.parquet",
+        "outputs/audit/peer_cases.md"
+      ]
+    },
+    {
+      "step": "T0.3",
+      "name": "retrieve",
+      "command": "PYTHONUTF8=1 ./.venv/Scripts/python.exe 正式研究/code/retrieve.py",
+      "script": "retrieve.py",
+      "runtime_seconds": 175.3,
+      "verdict": "PASS",
+      "outputs": [
+        "outputs/staged/retrieval_log.parquet",
+        "outputs/staged/near_dup_clusters.parquet",
+        "outputs/audit/retrieval_stats.json",
+        "outputs/audit/retrieval_lexicon.json"
+      ]
+    },
+    {
+      "step": "T0.8",
+      "name": "capability",
+      "command": "PYTHONUTF8=1 ./.venv/Scripts/python.exe 正式研究/code/retrieve.py --capability",
+      "script": "retrieve.py",
+      "runtime_seconds": 1.2,
+      "verdict": "PASS",
+      "outputs": [
+        "outputs/audit/capability_check.md",
+        "outputs/audit/capability_stats.json"
+      ]
+    },
+    {
+      "step": "P1-D",
+      "name": "caliber_v2",
+      "command": "PYTHONUTF8=1 ./.venv/Scripts/python.exe 正式研究/code/retrieve.py --caliber-v2",
+      "script": "retrieve.py",
+      "runtime_seconds": 8.6,
+      "verdict": "PASS",
+      "outputs": [
+        "outputs/staged/retrieval_log_v2.parquet",
+        "outputs/audit/capability_check_v2.md",
+        "outputs/audit/capability_stats_v2.json",
+        "outputs/audit/alias_precision_sample.csv"
+      ]
+    }
+  ],
+  "caliber": {
+    "main": "exact + alias(risk_final in {low, medium})，排除 exclude_anchor_ids",
+    "exclude_anchor_ids": [
+      1951603
+    ],
+    "alias_risk_allow": [
+      "low",
+      "medium"
+    ],
+    "caliber_version": "2.0.0",
+    "caliber_batch_id": "b955134a9b6858cc5",
+    "main_caliber_rows": 3203,
+    "main_caliber_docs": 614,
+    "main_caliber_projects": 42,
+    "q1_projects_with_hit": {
+      "strict": 27,
+      "curated": 39,
+      "all": 41
+    },
+    "q1_traceable": {
+      "strict": 2,
+      "curated": 9,
+      "all": 10
+    },
+    "q1_docs_distinct": {
+      "strict": 73,
+      "curated": 217,
+      "all": 272
+    },
+    "q1_docs_sum_by_project": {
+      "strict": 114,
+      "curated": 293,
+      "all": 352
+    },
+    "traceable_definition": "同一项目 ≥10 篇去重稿件且 ≥3 家媒体",
+    "legacy_caliber": "v1 口径 = 含锚点 1951603 且不过滤 high 风险别名；Q1 60/60 是锚点名单自我指认，已废弃，仅用于回归复现（code/retrieve.py --caliber-v2 --legacy-caliber）",
+    "v2_scope": "v2 只重切口径，不重跑召回：A/B/C 三类命中与 v1 完全相同（检索日志行数 4,059 不变）",
+    "v2_outputs": [
+      "outputs/staged/retrieval_log_v2.parquet",
+      "outputs/audit/capability_check_v2.md",
+      "outputs/audit/capability_stats_v2.json",
+      "outputs/audit/alias_precision_sample.csv"
+    ],
+    "notes": [
+      "主口径 614 篇 / 42 项目 / 3,203 行 = P2 定向抽取文档池上限（Lead 独立复算与 capability_check_v2 一致）",
+      "alias_precision_sample.csv 的 judged_correct/judge_note 由下游判读回填，回填后该文件 sha256 会变，以 manifest 生成时点哈希为准"
+    ]
+  },
+  "outputs": {
+    "documents": {
+      "path": "正式研究/outputs/staged/documents.parquet",
+      "exists": true,
+      "size_bytes": 2748441904,
+      "mtime": "2026-11-24T16:55:27+0800",
+      "sha256": "79b393d7f89f9993ddb78fabd1978d24386fdd46077857a428101c09055d4565",
+      "rows": 2220249,
+      "columns": [
+        "publication_id",
+        "media_id",
+        "title",
+        "publish_date",
+        "date_precision",
+        "published_at",
+        "body_text",
+        "content_sha256",
+        "content_kind",
+        "text_kind",
+        "canonical_url",
+        "media_url",
+        "source_label",
+        "quality_state",
+        "body_len",
+        "ym"
+      ],
+      "n_columns": 16
+    },
+    "filtered": {
+      "path": "正式研究/outputs/staged/filtered.parquet",
+      "exists": true,
+      "size_bytes": 21050945,
+      "mtime": "2026-11-24T16:55:44+0800",
+      "sha256": "b104fa7985eb5db5bb4def2ae11e28071457ba86166ab096f781c95795015e90",
+      "rows": 6716,
+      "columns": [
+        "publication_id",
+        "tier",
+        "score",
+        "thin",
+        "lexicon_version",
+        "terms",
+        "families",
+        "matched_fields",
+        "dup_sha",
+        "media_id",
+        "official_name",
+        "media_type",
+        "level",
+        "region",
+        "province",
+        "publish_date",
+        "title",
+        "author",
+        "source_label",
+        "canonical_url",
+        "content_sha256_full",
+        "content_kind",
+        "text_kind",
+        "date_source",
+        "body_text",
+        "body_len"
+      ],
+      "n_columns": 26
+    },
+    "index_stage": {
+      "path": "正式研究/outputs/staged/index_stage.parquet",
+      "exists": true,
+      "size_bytes": 78276555,
+      "mtime": "2026-11-24T16:56:03+0800",
+      "sha256": "55fb76b647fe07bc294aef6b9610853c40565f944e78159f5a23008b60df86a1",
+      "rows": 2220249,
+      "columns": [
+        "publication_id",
+        "pub_date",
+        "media_id",
+        "title",
+        "path",
+        "content_kind",
+        "ym"
+      ],
+      "n_columns": 7
+    },
+    "projects": {
+      "path": "正式研究/outputs/staged/projects.parquet",
+      "exists": true,
+      "size_bytes": 19044,
+      "mtime": "2026-11-24T17:27:39+0800",
+      "sha256": "456612431d1f4cce0fcc67eba92028555d826240800065be209093c0a7f1164d",
+      "rows": 60,
+      "columns": [
+        "project_id",
+        "seq",
+        "category",
+        "category_short",
+        "project_name",
+        "applicant",
+        "recommender",
+        "note",
+        "recognition",
+        "recognition_source",
+        "applicant_media_id",
+        "applicant_media_name",
+        "map_method",
+        "map_score",
+        "alias_count",
+        "pre_candidate_docs",
+        "observability",
+        "parsed_at",
+        "script_version",
+        "candidate_docs",
+        "observability_note"
+      ],
+      "n_columns": 21
+    },
+    "aliases": {
+      "path": "正式研究/outputs/staged/aliases.parquet",
+      "exists": true,
+      "size_bytes": 12461,
+      "mtime": "2026-11-24T17:02:13+0800",
+      "sha256": "20c44c9494ed2e11e64109d8b57d58d7b49250a311511f9b8a3ae5d637ccc05d",
+      "rows": 179,
+      "columns": [
+        "project_id",
+        "seq",
+        "alias",
+        "alias_type",
+        "risk_curated",
+        "source",
+        "note",
+        "title_hits",
+        "title_hits_other",
+        "body_hits_filtered",
+        "risk_data",
+        "risk_final",
+        "alias_shared_by_projects"
+      ],
+      "n_columns": 13
+    },
+    "peer_cases": {
+      "path": "正式研究/outputs/staged/peer_cases.parquet",
+      "exists": true,
+      "size_bytes": 18235,
+      "mtime": "2026-11-24T17:17:43+0800",
+      "sha256": "292b39a732e351a21667455cc01e7f65939d61b654d3903f0c1f28a324c674cb",
+      "rows": 98,
+      "columns": [
+        "list_id",
+        "list_name",
+        "list_level",
+        "list_type",
+        "organizer",
+        "list_date",
+        "recognition_source",
+        "source_title",
+        "source_date",
+        "reported_total",
+        "record_type",
+        "item_name",
+        "unit",
+        "category_in_list",
+        "recognition",
+        "note",
+        "peer_id",
+        "is_anchor_applicant",
+        "generated_at",
+        "script_version"
+      ],
+      "n_columns": 20
+    },
+    "retrieval_log": {
+      "path": "正式研究/outputs/staged/retrieval_log.parquet",
+      "exists": true,
+      "size_bytes": 356104,
+      "mtime": "2026-11-24T17:27:39+0800",
+      "sha256": "ee5436f962d6ded3240820845b7f4246f5908d4b766f36557394826caa45eb75",
+      "rows": 4059,
+      "columns": [
+        "candidate_id",
+        "publication_id",
+        "project_id",
+        "seq",
+        "match_type",
+        "matched_term",
+        "alias_type",
+        "field",
+        "snippet",
+        "char_start",
+        "char_end",
+        "recall_batch",
+        "batch_id",
+        "cooccur_ok",
+        "media_id",
+        "official_name",
+        "publish_date",
+        "title",
+        "thematic_group",
+        "has_plan_marker",
+        "has_sign_marker",
+        "has_neg_marker",
+        "dup_cluster",
+        "cluster_size",
+        "anchor_jaccard",
+        "created_at"
+      ],
+      "n_columns": 26
+    },
+    "near_dup_clusters": {
+      "path": "正式研究/outputs/staged/near_dup_clusters.parquet",
+      "exists": true,
+      "size_bytes": 51847,
+      "mtime": "2026-11-24T17:27:39+0800",
+      "sha256": "ecdf10e290b68e6b28e40bdd8daf7bb501dd0d4d4c5f6c79debfe35defff7673",
+      "rows": 6716,
+      "columns": [
+        "publication_id",
+        "dup_cluster",
+        "cluster_size",
+        "anchor_jaccard",
+        "n_5gram"
+      ],
+      "n_columns": 5
+    },
+    "retrieval_log_v2": {
+      "path": "正式研究/outputs/staged/retrieval_log_v2.parquet",
+      "exists": true,
+      "size_bytes": 359376,
+      "mtime": "2026-11-24T17:52:02+0800",
+      "sha256": "cd90dd4632271081f30089fefa40ba4ca6a1a8153451c81e7b992b30bb4a4dc8",
+      "rows": 4059,
+      "columns": [
+        "candidate_id",
+        "publication_id",
+        "project_id",
+        "seq",
+        "match_type",
+        "matched_term",
+        "alias_type",
+        "field",
+        "snippet",
+        "char_start",
+        "char_end",
+        "recall_batch",
+        "batch_id",
+        "cooccur_ok",
+        "media_id",
+        "official_name",
+        "publish_date",
+        "title",
+        "thematic_group",
+        "has_plan_marker",
+        "has_sign_marker",
+        "has_neg_marker",
+        "dup_cluster",
+        "cluster_size",
+        "anchor_jaccard",
+        "created_at",
+        "alias_risk",
+        "is_anchor_self",
+        "in_main_caliber",
+        "caliber_batch_id"
+      ],
+      "n_columns": 30
+    }
+  },
+  "audit_files": {
+    "ingest_report.json": {
+      "path": "正式研究/outputs/audit/ingest_report.json",
+      "exists": true,
+      "size_bytes": 8127,
+      "mtime": "2026-11-24T16:56:11+0800",
+      "sha256": "4f1fc587fd643653958768dad9630fb76b4385992dc98ce5341d08548e650a76"
+    },
+    "registry_report.json": {
+      "path": "正式研究/outputs/audit/registry_report.json",
+      "exists": true,
+      "size_bytes": 2957,
+      "mtime": "2026-11-24T17:17:43+0800",
+      "sha256": "299a508f5d7ddf2773bc89143d26f46676e6bd07eec697a66778e282ac551bca"
+    },
+    "retrieval_stats.json": {
+      "path": "正式研究/outputs/audit/retrieval_stats.json",
+      "exists": true,
+      "size_bytes": 2225,
+      "mtime": "2026-11-24T17:27:39+0800",
+      "sha256": "cd326a80cab014efec954babf2d045e8ebd0196a91736ee65073c5465b29e5ec"
+    },
+    "capability_stats.json": {
+      "path": "正式研究/outputs/audit/capability_stats.json",
+      "exists": true,
+      "size_bytes": 4339,
+      "mtime": "2026-11-24T17:28:22+0800",
+      "sha256": "045145463ef415bedd345150579aeeff5fb6d91ac8bfd93badd87c754ba8755a"
+    },
+    "retrieval_lexicon.json": {
+      "path": "正式研究/outputs/audit/retrieval_lexicon.json",
+      "exists": true,
+      "size_bytes": 2759,
+      "mtime": "2026-11-24T17:24:50+0800",
+      "sha256": "86861481a31f440d0d3a3711dc8eedd98b93104d91ecbb9c5abcaff301266ed2"
+    },
+    "alias_conflicts.md": {
+      "path": "正式研究/outputs/audit/alias_conflicts.md",
+      "exists": true,
+      "size_bytes": 35395,
+      "mtime": "2026-11-24T17:02:13+0800",
+      "sha256": "5f0d3fa445dc79aa06e458582b81b3e664ac91764aa167d23b2ba00ae1ad98d0"
+    },
+    "capability_check.md": {
+      "path": "正式研究/outputs/audit/capability_check.md",
+      "exists": true,
+      "size_bytes": 4288,
+      "mtime": "2026-11-24T17:28:22+0800",
+      "sha256": "8da1718bfdbdcf3c854c9e8dbc7da71986e8b3670bf707cad0e9ff82e0856759"
+    },
+    "peer_cases.md": {
+      "path": "正式研究/outputs/audit/peer_cases.md",
+      "exists": true,
+      "size_bytes": 17342,
+      "mtime": "2026-11-24T17:17:43+0800",
+      "sha256": "2b41eafe02d7520804a6fa19c5362edc9969ea847349b34abd4fc58f244b74b6"
+    },
+    "recall_sample.csv": {
+      "path": "正式研究/outputs/audit/recall_sample.csv",
+      "exists": true,
+      "size_bytes": 2383400,
+      "mtime": "2026-11-24T17:07:23+0800",
+      "sha256": "a795ffe730c05f5700636b5c90041ee8d5f6e9593e7bf9cae50c0108c1cf3d44"
+    },
+    "recall_judgment.csv": {
+      "path": "正式研究/outputs/audit/recall_judgment.csv",
+      "exists": true,
+      "size_bytes": 19387,
+      "mtime": "2026-11-24T17:07:29+0800",
+      "sha256": "7bcc6d1401ffcd0cb75af3c70b36e4a9143fb57761b6e2b0f3245a00523809e1"
+    },
+    "capability_check_v2.md": {
+      "path": "正式研究/outputs/audit/capability_check_v2.md",
+      "exists": true,
+      "size_bytes": 7362,
+      "mtime": "2026-11-24T17:52:02+0800",
+      "sha256": "06170ae77f174f5e7bc933f882f0fcd88e27a0ea6ff47785c3fde8706cae33e3"
+    },
+    "capability_stats_v2.json": {
+      "path": "正式研究/outputs/audit/capability_stats_v2.json",
+      "exists": true,
+      "size_bytes": 5621,
+      "mtime": "2026-11-24T17:52:02+0800",
+      "sha256": "1ae01febaa82b6a8fea0170362979b764848f75e6ebaec6c5ede17a4defbec21"
+    },
+    "alias_precision_sample.csv": {
+      "path": "正式研究/outputs/audit/alias_precision_sample.csv",
+      "exists": true,
+      "size_bytes": 71856,
+      "mtime": "2026-11-24T17:52:02+0800",
+      "sha256": "5e45e82c62d5147b882249045ca87ebc9943c93730f82aa92ea6ea56648d9103"
+    }
+  },
+  "shared_table_contract": {
+    "documents": "2,220,249 行；14 业务列 + body_len + ym；正文主源",
+    "filtered": "6,716 行；25 列（CSV 原列 + body_len）；tier A2677/B2803/C560/W676",
+    "index_stage": "2,220,249 行；7 列；仅用于对账，不得当正文",
+    "projects": "60 行；锚点 60 项 + observability/candidate_docs（T0.8 校准）",
+    "aliases": "179 行；risk_final {low:139, medium:28, high:12}",
+    "peer_cases": "98 行 = 12 名单 + 86 条目；recognition {confirmed_reported:44, unit_only:42}",
+    "retrieval_log": "4,059 行；candidate_id 唯一；match_type {thematic:2704, alias:934, project_name:421}",
+    "retrieval_log_v2": "4,059 行（口径重切，不重跑召回）；+alias_risk/is_anchor_self/in_main_caliber/caliber_batch_id",
+    "near_dup_clusters": "6,716 篇正文的 5-gram MinHash 近重复聚类"
+  },
+  "notes": [
+    "documents 与 filtered 的 body_text 已全量逐篇比对 exact_equal_rate=1.0（6,716/6,716）",
+    "四基线：全库 2,220,249 / 筛选 6,716 / 精确同文组 5,792 / 筛选媒体 144",
+    "index_stage 与 documents 的 publication_id 双向 EXCEPT 均为 0",
+    "published_at 空值率 90.94%（date_precision=date 时无时刻），时间分析一律用 publish_date",
+    "peer_cases 只登记语料内明确点名的名单与条目；未提及≠未获奖，不得据此推断",
+    "v2 口径：主口径 = exact + alias(low/medium) 且排除锚点 1951603（caliber_batch_id=b955134a9b6858cc5）；v1 的 60/60 为锚点自我指认，已废弃；下游引用 Q1/Q2/Q3 一律以 capability_check_v2.md 的主口径为准",
+    "写入域：outputs/staged、outputs/audit、code/ingest.py|registry.py|retrieve.py|manifest.py、tests/；outputs/staged/panel 属 R2，不在本 manifest 内"
+  ]
+}

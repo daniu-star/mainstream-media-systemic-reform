@@ -1,0 +1,1005 @@
+{
+  "schema": "f3_paths/v1",
+  "finding": "F3 创新的贫困（路径分类）",
+  "status": "exploratory",
+  "generated_at": "2026-11-24T20:47:56+08:00",
+  "inputs": {
+    "events": {
+      "path": "正式研究\\outputs\\staged\\events.parquet",
+      "sha256": "1a1af6243d2629a8be4697a90b4930a1b4fa90b21202cef2469edcb8ed500877",
+      "n_rows_all": 162
+    },
+    "fact_ledger": {
+      "path": "正式研究\\outputs\\staged\\fact_ledger.parquet",
+      "sha256": "e38017f0846ea1f5118f7640600466c943e66a4373fbad9676d169919a4411fe",
+      "n_rows": 134
+    }
+  },
+  "sample": {
+    "definition": "is_adoption_type=true OR event_type=onward_supply",
+    "n_events": 30,
+    "n_fact_groups": 27,
+    "n_projects": 8,
+    "by_event_type": {
+      "deployed": 13,
+      "operating": 8,
+      "onward_supply": 9
+    },
+    "by_subject_role": {
+      "adopter": 1,
+      "applicant_self": 18,
+      "provider": 11
+    },
+    "by_receiver_granularity": {
+      "collective": 12,
+      "named": 18
+    },
+    "events_without_event_date": 16
+  },
+  "path_definitions": {
+    "独立实施": "接收机构自建/自研平台或系统，且有建设、上线或运行证据；控制集团内技术公司建设、集团启用按 own_path 归入。",
+    "联合研发": "接收机构与外部供给方存在共同开发/共建/合作证据（联合研发、共建平台）。",
+    "持续服务接入": "接收机构使用供给方系统/服务（整平台接入、托管、技术服务、内容平台服务），无自建证据；集体接收方按平台方服务关系归类。",
+    "不可归类": "证据不足，或事件为内容合作/资源融合而非技术采纳路径；不得强分。"
+  },
+  "counts": {
+    "event_level": {
+      "独立实施": 12,
+      "联合研发": 3,
+      "持续服务接入": 13,
+      "不可归类": 2
+    },
+    "fact_level": {
+      "独立实施": 10,
+      "联合研发": 3,
+      "持续服务接入": 12,
+      "不可归类": 2
+    },
+    "denominator_note": "分母为事件账本中 30 条采用类事件 / 27 个 fact 组；不是 199 家媒体，也不是 60 项队列。",
+    "path_by_event_type": {
+      "独立实施": {
+        "deployed": 8,
+        "operating": 4,
+        "onward_supply": 0
+      },
+      "联合研发": {
+        "deployed": 3,
+        "operating": 0,
+        "onward_supply": 0
+      },
+      "持续服务接入": {
+        "deployed": 2,
+        "operating": 3,
+        "onward_supply": 8
+      },
+      "不可归类": {
+        "deployed": 0,
+        "operating": 1,
+        "onward_supply": 1
+      }
+    }
+  },
+  "dedupe": {
+    "unit": "fact_group_key（同一事实多篇报道合并）",
+    "n_deduped_groups": 3,
+    "pairs": [
+      {
+        "fact_group_key": "8047df67e430",
+        "kept_event": "P05-1952576-E1",
+        "duplicate_event": "P05-1952632-E1"
+      },
+      {
+        "fact_group_key": "06babfe3c388",
+        "kept_event": "P58-1482138-E2",
+        "duplicate_event": "P58-1482217-E2"
+      },
+      {
+        "fact_group_key": "17e9bdc42be4",
+        "kept_event": "P58-1482138-E3",
+        "duplicate_event": "P58-1482217-E3"
+      }
+    ],
+    "rule": "事件行全部保留（不删样本），计数分别报 event 级与 fact 级。"
+  },
+  "counterexamples": {
+    "A_after_service_self_build": {
+      "question": "是否存在“接收方先持续接入外部服务、后转向自研”的事件链？",
+      "n_named_receivers": 9,
+      "n_orgs_with_both_paths": 1,
+      "orgs_with_both_paths": [
+        "浙江日报报业集团"
+      ],
+      "n_observed_chains": 0,
+      "observed_chains": [],
+      "events_without_date": 16,
+      "conclusion": "未观测到（0 例）",
+      "caveat": "未观测不等于不存在：30 条采用类事件中 16 条无事件日期，集体接收方占多数，且事件账本只覆盖 P3 池 162 篇，不能据此推断该路径转换不存在。"
+    },
+    "B_independent_no_followup": {
+      "question": "独立实施项目在事件账本中是否有后续创新事件？",
+      "n_independent_projects": 5,
+      "projects": {
+        "P02": {
+          "n_adoption_events": 3,
+          "n_innovation_events": 0
+        },
+        "P05": {
+          "n_adoption_events": 2,
+          "n_innovation_events": 0
+        },
+        "P12": {
+          "n_adoption_events": 4,
+          "n_innovation_events": 0
+        },
+        "P55": {
+          "n_adoption_events": 1,
+          "n_innovation_events": 0
+        },
+        "P58": {
+          "n_adoption_events": 14,
+          "n_innovation_events": 7
+        }
+      },
+      "n_projects_without_innovation": 4,
+      "projects_without_innovation": [
+        "P02",
+        "P05",
+        "P12",
+        "P55"
+      ],
+      "projects_with_innovation": [
+        "P58"
+      ],
+      "conclusion": "独立实施项目中 4/5 在事件账本内无 original_innovation 事件；全部 7 条 original_innovation 集中于 P58。",
+      "caveat": "事件账本只覆盖 F1 池 162 篇文档（doc_relevance ∈ {about_project, partial}），非全库；无创新事件≠未创新，只表示本批语料未编码到。"
+    }
+  },
+  "projects": {
+    "P02": {
+      "paths": {
+        "独立实施": 3,
+        "联合研发": 0,
+        "持续服务接入": 0,
+        "不可归类": 0
+      },
+      "n_adoption_events": 3,
+      "n_fact_groups": 3,
+      "first_date": "2024-03-01",
+      "last_date": "2024-03-01",
+      "n_innovation_events": 0,
+      "innovation_fact_groups": []
+    },
+    "P05": {
+      "paths": {
+        "独立实施": 2,
+        "联合研发": 0,
+        "持续服务接入": 0,
+        "不可归类": 0
+      },
+      "n_adoption_events": 2,
+      "n_fact_groups": 1,
+      "first_date": "2023-10",
+      "last_date": "2023-10",
+      "n_innovation_events": 0,
+      "innovation_fact_groups": []
+    },
+    "P12": {
+      "paths": {
+        "独立实施": 3,
+        "联合研发": 0,
+        "持续服务接入": 1,
+        "不可归类": 0
+      },
+      "n_adoption_events": 4,
+      "n_fact_groups": 4,
+      "first_date": "2026-03-19",
+      "last_date": "2026-03-19",
+      "n_innovation_events": 0,
+      "innovation_fact_groups": []
+    },
+    "P26": {
+      "paths": {
+        "独立实施": 0,
+        "联合研发": 0,
+        "持续服务接入": 0,
+        "不可归类": 1
+      },
+      "n_adoption_events": 1,
+      "n_fact_groups": 1,
+      "first_date": null,
+      "last_date": null,
+      "n_innovation_events": 0,
+      "innovation_fact_groups": []
+    },
+    "P35": {
+      "paths": {
+        "独立实施": 0,
+        "联合研发": 3,
+        "持续服务接入": 1,
+        "不可归类": 0
+      },
+      "n_adoption_events": 4,
+      "n_fact_groups": 4,
+      "first_date": "2023-03",
+      "last_date": "2023-03-01",
+      "n_innovation_events": 0,
+      "innovation_fact_groups": []
+    },
+    "P36": {
+      "paths": {
+        "独立实施": 0,
+        "联合研发": 0,
+        "持续服务接入": 0,
+        "不可归类": 1
+      },
+      "n_adoption_events": 1,
+      "n_fact_groups": 1,
+      "first_date": null,
+      "last_date": null,
+      "n_innovation_events": 0,
+      "innovation_fact_groups": []
+    },
+    "P55": {
+      "paths": {
+        "独立实施": 1,
+        "联合研发": 0,
+        "持续服务接入": 0,
+        "不可归类": 0
+      },
+      "n_adoption_events": 1,
+      "n_fact_groups": 1,
+      "first_date": null,
+      "last_date": null,
+      "n_innovation_events": 0,
+      "innovation_fact_groups": []
+    },
+    "P58": {
+      "paths": {
+        "独立实施": 3,
+        "联合研发": 0,
+        "持续服务接入": 11,
+        "不可归类": 0
+      },
+      "n_adoption_events": 14,
+      "n_fact_groups": 12,
+      "first_date": "2023-03",
+      "last_date": "2025-02-18",
+      "n_innovation_events": 7,
+      "innovation_fact_groups": [
+        "4b143ef7c0d0",
+        "8763ea651196",
+        "9a6406e2eb58",
+        "9c217facacad",
+        "fe6f8be7bc1f"
+      ]
+    }
+  },
+  "cannot_infer": [
+    "不得用本计数推断任何路径占比（样本为 30 条采用类事件，且 13/30 为集体接收方，选择性与可观测性偏差不可校正）。",
+    "不得作代际/趋势结论（事件日期缺失 15/30，且观测窗与项目申报时点不同步）。",
+    "不得把“不可归类”当作“无采纳”，也不得把 0 例反例当作“不存在该路径转换”。",
+    "不得将本表与 F4 供给边、F5 功能覆盖混算（单位不同，见 plan.metric_family_exclusivity）。"
+  ],
+  "rows": [
+    {
+      "event_id": "P02-238851-E1",
+      "fact_group_key": "b7b535d97968",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P02",
+      "event_type": "deployed",
+      "subject_role": "applicant_self",
+      "direction": "joint",
+      "receiver_org_name": "解放军新闻传播中心",
+      "receiver_granularity": "named",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": "2024-03-01",
+      "date_source": "body",
+      "publication_id": 238851,
+      "confidence": 0.95,
+      "path": "独立实施",
+      "path_reason_code": "IND_OWN_BUILD",
+      "path_reason": "中国军号移动旗舰传播平台自建上线",
+      "evidence_quote": "解放军新闻传播中心“中国军号”移动旗舰传播平台3月1日正式上线"
+    },
+    {
+      "event_id": "P02-359631-E1",
+      "fact_group_key": "9338411c7b7c",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P02",
+      "event_type": "deployed",
+      "subject_role": "applicant_self",
+      "direction": "unclear",
+      "receiver_org_name": "解放军新闻传播中心",
+      "receiver_granularity": "named",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": "2024-03-01",
+      "date_source": "body",
+      "publication_id": 359631,
+      "confidence": 0.9,
+      "path": "独立实施",
+      "path_reason_code": "IND_OWN_BUILD",
+      "path_reason": "中国军号自建移动旗舰平台正式上线，无外部供给方",
+      "evidence_quote": "今天上午，解放军新闻传播中心中国军号正式上线活动在京举行。"
+    },
+    {
+      "event_id": "P02-377675-E1",
+      "fact_group_key": "aca3508f866b",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P02",
+      "event_type": "deployed",
+      "subject_role": "applicant_self",
+      "direction": "unclear",
+      "receiver_org_name": "解放军新闻传播中心",
+      "receiver_granularity": "named",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": "2024-03-01",
+      "date_source": "body",
+      "publication_id": 377675,
+      "confidence": 1.0,
+      "path": "独立实施",
+      "path_reason_code": "IND_OWN_BUILD",
+      "path_reason": "原文明确“自主可控、聚合呈现”平台自建上线",
+      "evidence_quote": "解放军新闻传播中心自主可控、聚合呈现的移动旗舰传播平台——中国军号1日正式上线"
+    },
+    {
+      "event_id": "P05-1952576-E1",
+      "fact_group_key": "8047df67e430",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P05",
+      "event_type": "deployed",
+      "subject_role": "applicant_self",
+      "direction": "unclear",
+      "receiver_org_name": "北京日报报业集团",
+      "receiver_granularity": "named",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": "2023-10",
+      "date_source": "body",
+      "publication_id": 1952576,
+      "confidence": 0.9,
+      "path": "独立实施",
+      "path_reason_code": "IND_OWN_BUILD",
+      "path_reason": "同一事实第二篇报道（fact 8047df67e430）",
+      "evidence_quote": "北京日报超级客户端2023年10月上线试运行"
+    },
+    {
+      "event_id": "P05-1952632-E1",
+      "fact_group_key": "8047df67e430",
+      "dedupe_role": "duplicate",
+      "dedupe_of": "P05-1952576-E1",
+      "project_id": "P05",
+      "event_type": "deployed",
+      "subject_role": "applicant_self",
+      "direction": "joint",
+      "receiver_org_name": "北京日报报业集团",
+      "receiver_granularity": "named",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": "2023-10",
+      "date_source": "body",
+      "publication_id": 1952632,
+      "confidence": 0.9,
+      "path": "独立实施",
+      "path_reason_code": "IND_OWN_BUILD",
+      "path_reason": "北京日报超级客户端自建上线试运行",
+      "evidence_quote": "北京日报超级客户端2023年10月上线试运行"
+    },
+    {
+      "event_id": "P12-634177-E2",
+      "fact_group_key": "25af3863e25d",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P12",
+      "event_type": "operating",
+      "subject_role": "applicant_self",
+      "direction": "joint",
+      "receiver_org_name": "湖北日报传媒集团",
+      "receiver_granularity": "named",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": null,
+      "date_source": "inferred_from_context",
+      "publication_id": 634177,
+      "confidence": 0.8,
+      "path": "独立实施",
+      "path_reason_code": "IND_OWN_PLATFORM",
+      "path_reason": "自建区域超级传播平台三年建成运行",
+      "evidence_quote": "3年来，湖北日报以区域超级传播平台为枢纽，构建起“省级统筹、市县共振”的传播矩阵，“三年成生态”目标实现"
+    },
+    {
+      "event_id": "P12-812279-E2",
+      "fact_group_key": "0a3c27d8bcf1",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P12",
+      "event_type": "operating",
+      "subject_role": "applicant_self",
+      "direction": "joint",
+      "receiver_org_name": "湖北日报传媒集团",
+      "receiver_granularity": "named",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": null,
+      "date_source": "inferred_from_context",
+      "publication_id": 812279,
+      "confidence": 0.8,
+      "path": "独立实施",
+      "path_reason_code": "IND_OWN_PLATFORM",
+      "path_reason": "自建平台存量运行指标（213 个频道等）",
+      "evidence_quote": "湖北日报新媒体用户量达1.68亿，客户端累计装机量超5570万，在线运营频道213个，日均发稿超4000条"
+    },
+    {
+      "event_id": "P12-815518-E1",
+      "fact_group_key": "34484b5cdb7d",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P12",
+      "event_type": "operating",
+      "subject_role": "applicant_self",
+      "direction": "joint",
+      "receiver_org_name": null,
+      "receiver_granularity": "collective",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": "2026-03-19",
+      "date_source": "body",
+      "publication_id": 815518,
+      "confidence": 0.7,
+      "path": "独立实施",
+      "path_reason_code": "IND_OWN_PLATFORM",
+      "path_reason": "区域超级传播平台运行，联动 100 余家县融同步直播（自建平台）",
+      "evidence_quote": "湖北日报联动全省100余家县市区融媒体中心同步直播，吸引百万网友在线观看"
+    },
+    {
+      "event_id": "P12-882829-E1",
+      "fact_group_key": "2159a1b9fe5f",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P12",
+      "event_type": "onward_supply",
+      "subject_role": "provider",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": "崇阳县融媒体中心",
+      "receiver_granularity": "named",
+      "provider_org_name": "湖北日报传媒集团",
+      "adoption_mode": [
+        "content_cooperation"
+      ],
+      "event_date": null,
+      "date_source": "inferred_from_context",
+      "publication_id": 882829,
+      "confidence": 0.7,
+      "path": "持续服务接入",
+      "path_reason_code": "SVC_PLATFORM",
+      "path_reason": "区域平台向崇阳县融媒体中心提供内容传播服务（provider 角色）",
+      "evidence_quote": "通过区域超级传播平台，让基层好故事突破地域限制，进而广泛传播"
+    },
+    {
+      "event_id": "P26-312266-E1",
+      "fact_group_key": "55cf7b7b77d4",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P26",
+      "event_type": "operating",
+      "subject_role": "applicant_self",
+      "direction": "joint",
+      "receiver_org_name": "重庆日报报业集团",
+      "receiver_granularity": "named",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "content_cooperation"
+      ],
+      "event_date": null,
+      "date_source": "inferred_from_context",
+      "publication_id": 312266,
+      "confidence": 0.8,
+      "path": "不可归类",
+      "path_reason_code": "UNK_CONTENT_COOP",
+      "path_reason": "栏目与 50 余所高校等形成内容合作关系，非技术采纳路径",
+      "evidence_quote": "《理响青年》栏目持续拓展合作范围，与市内外50余所高校以及20余家企事业单位和科研院所形成合作关系，目前已累计刊播视频超300期，全网总播放量超2亿人次"
+    },
+    {
+      "event_id": "P35-372929-E2",
+      "fact_group_key": "d3d8e17aabd5",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P35",
+      "event_type": "deployed",
+      "subject_role": "applicant_self",
+      "direction": "unclear",
+      "receiver_org_name": "广州日报报业集团",
+      "receiver_granularity": "named",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "module"
+      ],
+      "event_date": "2023-03-01",
+      "date_source": "body",
+      "publication_id": 372929,
+      "confidence": 0.9,
+      "path": "联合研发",
+      "path_reason_code": "JOINT_COOP",
+      "path_reason": "与百度合作植入 AIGC 绘画技术（合作证据，第三篇报道）",
+      "evidence_quote": "2023年3月1日，广州日报新花城客户端上线“大湾区 我来画”全民AI作画互动平台，通过与互联网头部企业百度合作，植入AIGC绘画技术"
+    },
+    {
+      "event_id": "P35-466529-E2",
+      "fact_group_key": "fc84ffee1c07",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P35",
+      "event_type": "deployed",
+      "subject_role": "adopter",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": "广州日报报业集团",
+      "receiver_granularity": "named",
+      "provider_org_name": "百度",
+      "adoption_mode": [
+        "module"
+      ],
+      "event_date": "2023-03-01",
+      "date_source": "body",
+      "publication_id": 466529,
+      "confidence": 0.9,
+      "path": "联合研发",
+      "path_reason_code": "JOINT_COOP",
+      "path_reason": "与互联网头部企业百度合作植入 AIGC 绘画技术（合作证据）",
+      "evidence_quote": "2023年3月1日，广州日报新花城客户端上线《大湾区 我来画》全民AI作画互动平台，通过与互联网头部企业百度合作，植入AIGC绘画技术"
+    },
+    {
+      "event_id": "P35-493195-E2",
+      "fact_group_key": "f75e8b599c09",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P35",
+      "event_type": "deployed",
+      "subject_role": "applicant_self",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": "广州日报报业集团",
+      "receiver_granularity": "named",
+      "provider_org_name": "百度",
+      "adoption_mode": [
+        "module"
+      ],
+      "event_date": "2023-03-01",
+      "date_source": "body",
+      "publication_id": 493195,
+      "confidence": 0.9,
+      "path": "联合研发",
+      "path_reason_code": "JOINT_COOP",
+      "path_reason": "与百度合作植入 AIGC 绘画技术（合作证据）",
+      "evidence_quote": "2023年3月1日，广州日报上线《大湾区 我来画》全民AI作画互动平台，通过与百度合作，植入AIGC绘画技术"
+    },
+    {
+      "event_id": "P35-525501-E2",
+      "fact_group_key": "3b5fb2b4d07f",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P35",
+      "event_type": "deployed",
+      "subject_role": "applicant_self",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": "广州日报报业集团",
+      "receiver_granularity": "named",
+      "provider_org_name": "百度公司",
+      "adoption_mode": [
+        "module"
+      ],
+      "event_date": "2023-03",
+      "date_source": "body",
+      "publication_id": 525501,
+      "confidence": 0.8,
+      "path": "持续服务接入",
+      "path_reason_code": "SVC_VENDOR_MODULE",
+      "path_reason": "采用百度提供的 AIGC 模块嵌入客户端，无合作/共建表述",
+      "evidence_quote": "于2023年全国两会期间在“广州日报新花城”客户端上线“大湾区 我来画”全民AI作画活动"
+    },
+    {
+      "event_id": "P36-1951561-E2",
+      "fact_group_key": "17c4e9e90a02",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P36",
+      "event_type": "onward_supply",
+      "subject_role": "provider",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": null,
+      "receiver_granularity": "collective",
+      "provider_org_name": "广西日报传媒集团",
+      "adoption_mode": [
+        "content_cooperation"
+      ],
+      "event_date": null,
+      "date_source": "none",
+      "publication_id": 1951561,
+      "confidence": 0.75,
+      "path": "不可归类",
+      "path_reason_code": "UNK_CONTENT_COLLECTIVE",
+      "path_reason": "云上新闻中心做资源融合，接收方为集体，未给技术采纳证据",
+      "evidence_quote": "通过“云上新闻中心”，将全区市县（区）主流媒体、央媒等平台，以及广西云·国际传播联络站等资源融合，立体呈现了广西在东盟国家开展的多元化交融活动。"
+    },
+    {
+      "event_id": "P55-1952632-E4",
+      "fact_group_key": "e08c6fe3cc61",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P55",
+      "event_type": "operating",
+      "subject_role": "applicant_self",
+      "direction": "joint",
+      "receiver_org_name": "上海报业集团",
+      "receiver_granularity": "named",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": null,
+      "date_source": "inferred_from_context",
+      "publication_id": 1952632,
+      "confidence": 0.75,
+      "path": "独立实施",
+      "path_reason_code": "IND_OWN_PLATFORM",
+      "path_reason": "AI 数字人融媒创作平台自建在用（60 个 IP）",
+      "evidence_quote": "上海报业集团“AI数字人融媒创作平台”打造的60个AI数字人IP矩阵，面向时政民生、文体科技、国际传播等不同领域，在全国两会期间率先“出击”开展热点播报"
+    },
+    {
+      "event_id": "P58-1447872-E2",
+      "fact_group_key": "a54fca8eb9bb",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P58",
+      "event_type": "operating",
+      "subject_role": "applicant_self",
+      "direction": "joint",
+      "receiver_org_name": null,
+      "receiver_granularity": "collective",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": null,
+      "date_source": "inferred_from_context",
+      "publication_id": 1447872,
+      "confidence": 0.85,
+      "path": "持续服务接入",
+      "path_reason_code": "SVC_PLATFORM_COLLECTIVE",
+      "path_reason": "为全省 90 多家市县融媒提供跨区域协同支持（集体）",
+      "evidence_quote": "为全省90多家市县融媒体中心提供了跨区域、跨媒体的协同支持"
+    },
+    {
+      "event_id": "P58-1461534-E1",
+      "fact_group_key": "bd017dfef0e6",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P58",
+      "event_type": "deployed",
+      "subject_role": "applicant_self",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": "浙江日报报业集团",
+      "receiver_granularity": "named",
+      "provider_org_name": "传播大脑科技（浙江）股份有限公司",
+      "adoption_mode": [
+        "module"
+      ],
+      "event_date": "2025-02-18",
+      "date_source": "body",
+      "publication_id": 1461534,
+      "confidence": 0.85,
+      "path": "持续服务接入",
+      "path_reason_code": "SVC_SAME_GROUP",
+      "path_reason": "潮新闻接入集团技术底座（传播大脑）并同步启用应用",
+      "evidence_quote": "传播大模型迎来重点升级、接入DeepSeek能力，数智人矩阵、AI频道、融媒众创空间等一系列线上应用和技术平台同步启用"
+    },
+    {
+      "event_id": "P58-1482138-E2",
+      "fact_group_key": "06babfe3c388",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P58",
+      "event_type": "deployed",
+      "subject_role": "applicant_self",
+      "direction": "unclear",
+      "receiver_org_name": "浙江日报报业集团",
+      "receiver_granularity": "named",
+      "provider_org_name": "传播大脑科技（浙江）股份有限公司",
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": "2023-03-01",
+      "date_source": "body",
+      "publication_id": 1482138,
+      "confidence": 0.9,
+      "path": "独立实施",
+      "path_reason_code": "IND_SAME_GROUP",
+      "path_reason": "天目蓝云由集团内传播大脑建设、集团启用，属控制集团内自建（own_path）",
+      "evidence_quote": "2023年3月，整合升级“媒立方”“天目云”“中国蓝云”等既有平台优势构建的技术底座“天目蓝云”正式启用，标志着以“传播大脑”为支撑的省级融媒体云平台全面投入运行。"
+    },
+    {
+      "event_id": "P58-1482138-E3",
+      "fact_group_key": "17e9bdc42be4",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "subject_role": "provider",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": null,
+      "receiver_granularity": "collective",
+      "provider_org_name": "传播大脑科技（浙江）股份有限公司",
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": null,
+      "date_source": "inferred_from_context",
+      "publication_id": 1482138,
+      "confidence": 0.8,
+      "path": "持续服务接入",
+      "path_reason_code": "SVC_PLATFORM_COLLECTIVE",
+      "path_reason": "91 家主流媒体加入“智慧网”（集体）",
+      "evidence_quote": "截至2025年6月，这张纵横贯通的“智慧网”已成功吸纳91家主流媒体加入，覆盖率高达86.7%"
+    },
+    {
+      "event_id": "P58-1482217-E2",
+      "fact_group_key": "06babfe3c388",
+      "dedupe_role": "duplicate",
+      "dedupe_of": "P58-1482138-E2",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "subject_role": "applicant_self",
+      "direction": "joint",
+      "receiver_org_name": "浙江日报报业集团",
+      "receiver_granularity": "named",
+      "provider_org_name": "浙江日报报业集团",
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": "2023-03",
+      "date_source": "body",
+      "publication_id": 1482217,
+      "confidence": 0.85,
+      "path": "独立实施",
+      "path_reason_code": "IND_SAME_GROUP",
+      "path_reason": "同一事实（fact 06babfe3c388），provider 记为集团自身",
+      "evidence_quote": "2023年3月，整合升级“媒立方”“天目云”“中国蓝云”等既有平台优势构建的技术底座“天目蓝云”正式启用，标志着以“传播大脑”为支撑的省级融媒体云平台全面投入运行"
+    },
+    {
+      "event_id": "P58-1482217-E3",
+      "fact_group_key": "17e9bdc42be4",
+      "dedupe_role": "duplicate",
+      "dedupe_of": "P58-1482138-E3",
+      "project_id": "P58",
+      "event_type": "operating",
+      "subject_role": "provider",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": null,
+      "receiver_granularity": "collective",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": null,
+      "date_source": "inferred_from_context",
+      "publication_id": 1482217,
+      "confidence": 0.8,
+      "path": "持续服务接入",
+      "path_reason_code": "SVC_PLATFORM_COLLECTIVE",
+      "path_reason": "91 家媒体整平台接入（fact 17e9bdc42be4，第二篇）",
+      "evidence_quote": "截至2025年6月，这张纵横贯通的“智慧网”已成功吸纳91家主流媒体加入，覆盖率高达86.7%"
+    },
+    {
+      "event_id": "P58-1501230-E3",
+      "fact_group_key": "a05d914ccea3",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "subject_role": "provider",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": null,
+      "receiver_granularity": "collective",
+      "provider_org_name": "传播大脑科技（浙江）股份有限公司",
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": null,
+      "date_source": "inferred_from_context",
+      "publication_id": 1501230,
+      "confidence": 0.8,
+      "path": "持续服务接入",
+      "path_reason_code": "SVC_PLATFORM_COLLECTIVE",
+      "path_reason": "输出“技术平台+治理机制+运营方案”至 25 省（集体）",
+      "evidence_quote": "传播大脑则已从浙江走向全国25个省份，输出“技术平台+治理机制+运营方案”整体解决方案，从一省之“脑”成长为服务全国主流媒体的“能力中台”。"
+    },
+    {
+      "event_id": "P58-1943795-E2",
+      "fact_group_key": "d07fb4c06b4a",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "subject_role": "provider",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": null,
+      "receiver_granularity": "collective",
+      "provider_org_name": "传播大脑",
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": null,
+      "date_source": "inferred_from_context",
+      "publication_id": 1943795,
+      "confidence": 0.8,
+      "path": "持续服务接入",
+      "path_reason_code": "SVC_PLATFORM_COLLECTIVE",
+      "path_reason": "传播大脑技术方案输出 26 省 200 余家媒体（集体接收方）",
+      "evidence_quote": "目前，“传播大脑”已服务全国26个省份200余家媒体机构，技术方案推广到青海、新疆、西藏等地区。"
+    },
+    {
+      "event_id": "P58-1981566-E2",
+      "fact_group_key": "6e76f9fbcc65",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "subject_role": "provider",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": null,
+      "receiver_granularity": "collective",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": null,
+      "date_source": "inferred_from_context",
+      "publication_id": 1981566,
+      "confidence": 0.85,
+      "path": "持续服务接入",
+      "path_reason_code": "SVC_PLATFORM_COLLECTIVE",
+      "path_reason": "81 个区县、8 个市级、2 个省级媒体接入同一张网（集体）",
+      "evidence_quote": "目前已有81个区县、8个市级媒体和两个省级媒体跑在这张网上"
+    },
+    {
+      "event_id": "P58-1981566-E3",
+      "fact_group_key": "2de5ed855134",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "subject_role": "provider",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": null,
+      "receiver_granularity": "collective",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": null,
+      "date_source": "none",
+      "publication_id": 1981566,
+      "confidence": 0.85,
+      "path": "持续服务接入",
+      "path_reason_code": "SVC_PLATFORM_COLLECTIVE",
+      "path_reason": "跨省承建省域媒体一张网/媒体大脑（集体接收方）",
+      "evidence_quote": "目前，传播大脑的业务版图拓展至江西、广西、福建、西藏、重庆、贵州等多个省份，承建了全国总工会项目、江西省域媒体一张网项目、重庆媒体大脑项目、福建智能媒体资源库升级平台项目等一系列标志性成果"
+    },
+    {
+      "event_id": "P58-2002136-E3",
+      "fact_group_key": "cd80da932a84",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P58",
+      "event_type": "operating",
+      "subject_role": "provider",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": null,
+      "receiver_granularity": "collective",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": null,
+      "date_source": "inferred_from_context",
+      "publication_id": 2002136,
+      "confidence": 0.85,
+      "path": "持续服务接入",
+      "path_reason_code": "SVC_PLATFORM_COLLECTIVE",
+      "path_reason": "为省内 90 余家媒体单位提供技术服务（集体）",
+      "evidence_quote": "目前已为省内90余家媒体单位提供技术服务"
+    },
+    {
+      "event_id": "P58-2175599-E1",
+      "fact_group_key": "96b72a2a8949",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P58",
+      "event_type": "deployed",
+      "subject_role": "applicant_self",
+      "direction": "unclear",
+      "receiver_org_name": "传播大脑科技（浙江）股份有限公司",
+      "receiver_granularity": "named",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": "2023-03-01",
+      "date_source": "body",
+      "publication_id": 2175599,
+      "confidence": 0.85,
+      "path": "独立实施",
+      "path_reason_code": "IND_OWN_BUILD",
+      "path_reason": "传播大脑自身平台上线启用",
+      "evidence_quote": "2023年3月，整合升级“媒立方”“天目云”“中国蓝云”等既有平台优势构建的技术底座“天目蓝云”正式启用，标志着以“传播大脑”为支撑的省级融媒体云平台全面投入运行。"
+    },
+    {
+      "event_id": "P58-2175599-E3",
+      "fact_group_key": "b5b3f3768c13",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "subject_role": "provider",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": null,
+      "receiver_granularity": "collective",
+      "provider_org_name": "传播大脑科技（浙江）股份有限公司",
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": null,
+      "date_source": "inferred_from_context",
+      "publication_id": 2175599,
+      "confidence": 0.7,
+      "path": "持续服务接入",
+      "path_reason_code": "SVC_PLATFORM_COLLECTIVE",
+      "path_reason": "91 家媒体整平台接入智慧网（集体）",
+      "evidence_quote": "截至2025年6月，这张纵横贯通的“智慧网”已成功吸纳91家主流媒体加入，覆盖率高达86.7%"
+    },
+    {
+      "event_id": "P58-84238-E2",
+      "fact_group_key": "a10c3523e591",
+      "dedupe_role": "first",
+      "dedupe_of": null,
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "subject_role": "provider",
+      "direction": "provider_to_receiver",
+      "receiver_org_name": null,
+      "receiver_granularity": "collective",
+      "provider_org_name": null,
+      "adoption_mode": [
+        "full_system"
+      ],
+      "event_date": null,
+      "date_source": "none",
+      "publication_id": 84238,
+      "confidence": 0.7,
+      "path": "持续服务接入",
+      "path_reason_code": "SVC_PLATFORM_COLLECTIVE",
+      "path_reason": "产品服务对接拓展至 21 个省份（集体）",
+      "evidence_quote": "相关产品服务对接拓展至21个省份"
+    }
+  ]
+}

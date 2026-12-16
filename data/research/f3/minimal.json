@@ -1,0 +1,573 @@
+{
+  "finding": "F3",
+  "analysis": "minimal_T1.2",
+  "run_at": "2026-11-24T18:23:16+08:00",
+  "script": "正式研究/code/f3/paths.py",
+  "script_sha256": "9a37d66a7d5060062b5cb1edc7db19f8d4822d4706528a9c5ef5aacbff54aee6",
+  "replication_command": "PYTHONUTF8=1 ./.venv/Scripts/python.exe 正式研究/code/f3/paths.py",
+  "plan_ref": "config/analysis_plan.yaml#findings.F3（plan_version v1）",
+  "status": "exploratory",
+  "can_enter_text": "partial（只可进案例分析表；三类占比不可作分布估计）",
+  "status_reason": "起点 16<20 触发 DG-F3-1，按降级矩阵只做路径类型分布 + 案例对照；另可分类 10<8 的单窗口门槛，占比不做推断。",
+  "sample": {
+    "start_events": 16,
+    "classifiable": 10,
+    "unknown": 6,
+    "projects_with_start": [
+      "P02",
+      "P26",
+      "P35",
+      "P58"
+    ],
+    "projects_without_start": [
+      "P18",
+      "P36"
+    ]
+  },
+  "denominator": {
+    "definition": "n_paths = 起点事件中 path≠unknown 且窗口可观测者；unknown 单列不进分母",
+    "n_paths": 10,
+    "n_starts": 16,
+    "unknown_share": 0.375
+  },
+  "path_counts": {
+    "联合研发": 3,
+    "独立实施": 6,
+    "持续服务接入": 1
+  },
+  "path_counts_deduped": {
+    "联合研发": 1,
+    "独立实施": 3,
+    "持续服务接入": 1
+  },
+  "dedupe_note": {
+    "rule": "同 project×receiver×path×date 视为同一采用事件（同文多次转载）",
+    "raw_classifiable": 10,
+    "deduped_events": 5,
+    "duplicate_groups": [
+      {
+        "key": [
+          "P35",
+          "广州日报报业集团",
+          "联合研发",
+          "2023-03-01"
+        ],
+        "event_ids": [
+          "P35-372929-E2",
+          "P35-493195-E2",
+          "P35-466529-E2"
+        ]
+      },
+      {
+        "key": [
+          "P02",
+          "解放军新闻传播中心",
+          "独立实施",
+          "2024-03-01"
+        ],
+        "event_ids": [
+          "P02-359631-E1",
+          "P02-377675-E1",
+          "P02-238851-E1"
+        ]
+      },
+      {
+        "key": [
+          "P58",
+          "传播大脑科技（浙江）股份有限公司",
+          "独立实施",
+          "2025-01-18"
+        ],
+        "event_ids": [
+          "P58-1981566-E1",
+          "P58-1981492-E2"
+        ]
+      }
+    ]
+  },
+  "path_share": {
+    "联合研发": 0.3,
+    "独立实施": 0.6,
+    "持续服务接入": 0.1
+  },
+  "ci_95_wilson": null,
+  "ci_reason": "可分类 10 条，Wilson 区间宽度约 0.30—0.55，超过 plan C-F3-1 的 0.30 门槛，按 DG-F3-1 不报占比推断（数值附后仅备查）",
+  "coarse_share_check": {
+    "n": 10,
+    "note": "占比仅作描述性参考，不得进摘要；C-F3-1 不成立",
+    "rule_violation": true
+  },
+  "window_observability": {
+    "6m_observed_n": 16,
+    "12m_observed_n": 16,
+    "censored_6m_n": 0,
+    "censored_12m_n": 0,
+    "censored_share_12m": 0.0
+  },
+  "cases": [
+    {
+      "path": "独立实施",
+      "case": "P02-359631-E1",
+      "project_id": "P02",
+      "receiver": "解放军新闻传播中心",
+      "provider": null,
+      "d1": "2024-03-01",
+      "basis": "本机构自建/自研/自主可控证据",
+      "quote": "今天上午，解放军新闻传播中心中国军号正式上线活动在京举行"
+    },
+    {
+      "path": "独立实施",
+      "case": "P02-377675-E1",
+      "project_id": "P02",
+      "receiver": "解放军新闻传播中心",
+      "provider": null,
+      "d1": "2024-03-01",
+      "basis": "本机构自建/自研/自主可控证据",
+      "quote": "解放军新闻传播中心自主可控、聚合呈现的移动旗舰传播平台——中国军号1日正式上线"
+    },
+    {
+      "path": "联合研发",
+      "case": "P35-372929-E2",
+      "project_id": "P35",
+      "receiver": "广州日报报业集团",
+      "provider": "百度",
+      "d1": "2023-03-01",
+      "basis": "provider=百度，原文含合作/共建证据",
+      "quote": "2023年3月1日，广州日报新花城客户端上线“大湾区 我来画”全民AI作画互动平台，通过与互联网头部企业百度合作，植入AIGC绘画技术"
+    },
+    {
+      "path": "联合研发",
+      "case": "P35-493195-E2",
+      "project_id": "P35",
+      "receiver": "广州日报报业集团",
+      "provider": "百度",
+      "d1": "2023-03-01",
+      "basis": "provider=百度，原文含合作/共建证据",
+      "quote": "2023年3月1日，广州日报上线《大湾区 我来画》全民AI作画互动平台，通过与百度合作，植入AIGC绘画技术，用户登录广州日报新花城客户端，进入AI作画平台，即"
+    },
+    {
+      "path": "持续服务接入",
+      "case": "P58-1461514-E1",
+      "project_id": "P58",
+      "receiver": "潮新闻（浙江日报报业集团）",
+      "provider": "传播大脑科技（浙江）股份有限公司",
+      "d1": "2025-02-19",
+      "basis": "接收方持续使用供给方系统/服务；provider=传播大脑科技（浙江）股份有限公司",
+      "quote": "依托传播大脑的技术底座和动力引擎优势，在其技术护卫和支撑之下，实现了版本“周周有更新、月月在迭代”"
+    }
+  ],
+  "case_control_count": 5,
+  "unknown_detail": [
+    {
+      "event_id": "P02-359631-E2",
+      "project_id": "P02",
+      "receiver_org_name": "解放军新闻传播中心",
+      "path_rule": "R7",
+      "path_basis": "无路径判定的直接证据（event_type=operating）"
+    },
+    {
+      "event_id": "P02-377675-E2",
+      "project_id": "P02",
+      "receiver_org_name": "解放军新闻传播中心",
+      "path_rule": "R7",
+      "path_basis": "无路径判定的直接证据（event_type=operating）"
+    },
+    {
+      "event_id": "P58-1461514-E2",
+      "project_id": "P58",
+      "receiver_org_name": "潮新闻（浙江日报报业集团）",
+      "path_rule": "R7",
+      "path_basis": "无路径判定的直接证据（event_type=deployed）"
+    },
+    {
+      "event_id": "P26-312266-E1",
+      "project_id": "P26",
+      "receiver_org_name": "重庆日报报业集团",
+      "path_rule": "R3",
+      "path_basis": "栏目型项目（内容是栏目运营，非技术系统/服务采用路径）"
+    },
+    {
+      "event_id": "P58-2002136-E1",
+      "project_id": "P58",
+      "receiver_org_name": "传播大脑科技（浙江）股份有限公司",
+      "path_rule": "R2",
+      "path_basis": "机构揭牌=项目建设主体设立，不是被采用路径"
+    },
+    {
+      "event_id": "P58-2002136-E2",
+      "project_id": "P58",
+      "receiver_org_name": "浙江省内90余家媒体单位",
+      "path_rule": "R1",
+      "path_basis": "接收方为群体名（近百家/区县/各级媒体），无法确定单一采用机构"
+    }
+  ],
+  "deg_rules_triggered": [
+    {
+      "rule": "DG-F3-1",
+      "trigger": "起点事件 16 < 20",
+      "action": "只做路径类型分布 + 3—5 组案例对照，标 exploratory",
+      "triggered": true
+    },
+    {
+      "rule": "DG-F3-DATE",
+      "trigger": "4 条起点无 event_date，退回 publish_date",
+      "action": "窗口起点按发布日计，路径判定不受影响但窗口边界标日期来源",
+      "triggered": true
+    }
+  ],
+  "competing_explanations_status": {
+    "CE-F3-1 项目类型差异": "reported（案例按项目列，P02 平台型/P35 技术合作型/P58 技术供给型）",
+    "CE-F3-2 时间假象": "reported（D1 早于窗口的起点单列：P35 2023-03、P58 2023/2025）",
+    "CE-F3-3 供给方口径": "reported（same_group 单列，传播大脑→潮新闻属同集团）",
+    "CE-F3-4 证据可得性": "reported（unknown 10 条，原因逐条列）"
+  },
+  "limitations": [
+    "16 条起点事件中 10 条可分类、7 条为群体接收方/栏目/揭牌，路径样本远小于 plan 的 20 门槛。",
+    "持续服务接入侧几乎全是传播大脑同集团（浙江日报系）内部供给，不能当跨机构扩散证据。",
+    "P35 的 2023-03 上线早于 D0（2024-09-02），属基线而非认可后扩散，案例对照须标注。",
+    "P18 无 deployed/operating 事件，F3 无起点。"
+  ],
+  "cannot_enter_paper": [
+    "三类路径占比（如 独立实施 60%）不得进正文/摘要，样本 10 且 CI 宽。",
+    "不得声称『采用以独立实施为主』，只能作为案例描述。",
+    "不得做多项 logit / 路径选择模型。"
+  ],
+  "rows": [
+    {
+      "event_id": "P35-372929-E2",
+      "project_id": "P35",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "receiver_org_name": "广州日报报业集团",
+      "provider_org_name": "百度",
+      "d1": "2023-03-01",
+      "d1_precision": "day",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "path": "联合研发",
+      "path_rule": "R4",
+      "path_basis": "provider=百度，原文含合作/共建证据",
+      "same_group": false,
+      "quote": "2023年3月1日，广州日报新花城客户端上线“大湾区 我来画”全民AI作画互动平台，通过与互联网头部企业百度合作，植入AIGC绘画技术",
+      "horizon_6m_end": "2023-08-31",
+      "horizon_12m_end": "2024-02-29",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P35-493195-E2",
+      "project_id": "P35",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "receiver_org_name": "广州日报报业集团",
+      "provider_org_name": "百度",
+      "d1": "2023-03-01",
+      "d1_precision": "day",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "path": "联合研发",
+      "path_rule": "R4",
+      "path_basis": "provider=百度，原文含合作/共建证据",
+      "same_group": false,
+      "quote": "2023年3月1日，广州日报上线《大湾区 我来画》全民AI作画互动平台，通过与百度合作，植入AIGC绘画技术，用户登录广州日报新花城客户端，进入AI作画平台，即",
+      "horizon_6m_end": "2023-08-31",
+      "horizon_12m_end": "2024-02-29",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P02-359631-E1",
+      "project_id": "P02",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "receiver_org_name": "解放军新闻传播中心",
+      "provider_org_name": null,
+      "d1": "2024-03-01",
+      "d1_precision": "day",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "path": "独立实施",
+      "path_rule": "R6",
+      "path_basis": "本机构自建/自研/自主可控证据",
+      "same_group": false,
+      "quote": "今天上午，解放军新闻传播中心中国军号正式上线活动在京举行",
+      "horizon_6m_end": "2024-08-31",
+      "horizon_12m_end": "2025-03-01",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P02-359631-E2",
+      "project_id": "P02",
+      "event_type": "operating",
+      "status": "reported_occurring",
+      "receiver_org_name": "解放军新闻传播中心",
+      "provider_org_name": null,
+      "d1": "2024-02-01",
+      "d1_precision": "month",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "path": "unknown",
+      "path_rule": "R7",
+      "path_basis": "无路径判定的直接证据（event_type=operating）",
+      "same_group": false,
+      "quote": "截至2024年2月，中国军号平台入驻的来自各战区、军兵种和武警部队、省市县级融媒体、各院校的内容生产者达到300余家；用户自发下载量已超过310万",
+      "horizon_6m_end": "2024-08-02",
+      "horizon_12m_end": "2025-01-31",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P02-377675-E1",
+      "project_id": "P02",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "receiver_org_name": "解放军新闻传播中心",
+      "provider_org_name": null,
+      "d1": "2024-03-01",
+      "d1_precision": "day",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "path": "独立实施",
+      "path_rule": "R6",
+      "path_basis": "本机构自建/自研/自主可控证据",
+      "same_group": false,
+      "quote": "解放军新闻传播中心自主可控、聚合呈现的移动旗舰传播平台——中国军号1日正式上线",
+      "horizon_6m_end": "2024-08-31",
+      "horizon_12m_end": "2025-03-01",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P02-377675-E2",
+      "project_id": "P02",
+      "event_type": "operating",
+      "status": "reported_occurring",
+      "receiver_org_name": "解放军新闻传播中心",
+      "provider_org_name": null,
+      "d1": "2024-02-01",
+      "d1_precision": "month",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "path": "unknown",
+      "path_rule": "R7",
+      "path_basis": "无路径判定的直接证据（event_type=operating）",
+      "same_group": false,
+      "quote": "截至2024年2月，中国军号平台入驻的来自各战区、军兵种和武警部队、省市县级融媒体、各院校的内容生产者达到300余家；用户自发下载量已超过310万",
+      "horizon_6m_end": "2024-08-02",
+      "horizon_12m_end": "2025-01-31",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P35-525501-E2",
+      "project_id": "P35",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "receiver_org_name": "广州日报报业集团",
+      "provider_org_name": "百度公司",
+      "d1": "2023-03-01",
+      "d1_precision": "month",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "path": "独立实施",
+      "path_rule": "R6",
+      "path_basis": "本机构自建/自研/自主可控证据",
+      "same_group": false,
+      "quote": "于2023年全国两会期间在“广州日报新花城”客户端上线“大湾区 我来画”全民AI作画活动",
+      "horizon_6m_end": "2023-08-31",
+      "horizon_12m_end": "2024-02-29",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P58-1981566-E1",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "receiver_org_name": "传播大脑科技（浙江）股份有限公司",
+      "provider_org_name": null,
+      "d1": "2025-01-18",
+      "d1_precision": "day",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "path": "独立实施",
+      "path_rule": "R6",
+      "path_basis": "本机构自建/自研/自主可控证据",
+      "same_group": false,
+      "quote": "在两周年发布会上，传播大脑一口气发布了“万媒”媒体一站式智能办公平台、传播大模型和数智人众创平台三款重磅产品",
+      "horizon_6m_end": "2025-07-20",
+      "horizon_12m_end": "2026-01-18",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P58-1461514-E1",
+      "project_id": "P58",
+      "event_type": "operating",
+      "status": "reported_occurring",
+      "receiver_org_name": "潮新闻（浙江日报报业集团）",
+      "provider_org_name": "传播大脑科技（浙江）股份有限公司",
+      "d1": "2025-02-19",
+      "d1_precision": "day",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "path": "持续服务接入",
+      "path_rule": "R5",
+      "path_basis": "接收方持续使用供给方系统/服务；provider=传播大脑科技（浙江）股份有限公司",
+      "same_group": false,
+      "quote": "依托传播大脑的技术底座和动力引擎优势，在其技术护卫和支撑之下，实现了版本“周周有更新、月月在迭代”",
+      "horizon_6m_end": "2025-08-21",
+      "horizon_12m_end": "2026-02-19",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P58-1461514-E2",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "receiver_org_name": "潮新闻（浙江日报报业集团）",
+      "provider_org_name": "传播大脑科技（浙江）股份有限公司",
+      "d1": "2025-02-19",
+      "d1_precision": "day",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "path": "unknown",
+      "path_rule": "R7",
+      "path_basis": "无路径判定的直接证据（event_type=deployed）",
+      "same_group": false,
+      "quote": "该传播大模型目前已形成了包括文生图文、文生视频在内的智能对话、创作、多模检索、创意设计及审校五大核心功能",
+      "horizon_6m_end": "2025-08-21",
+      "horizon_12m_end": "2026-02-19",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P02-238851-E1",
+      "project_id": "P02",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "receiver_org_name": "解放军新闻传播中心",
+      "provider_org_name": null,
+      "d1": "2024-03-01",
+      "d1_precision": "day",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "path": "独立实施",
+      "path_rule": "R6",
+      "path_basis": "本机构自建/自研/自主可控证据",
+      "same_group": false,
+      "quote": "解放军新闻传播中心“中国军号”移动旗舰传播平台3月1日正式上线",
+      "horizon_6m_end": "2024-08-31",
+      "horizon_12m_end": "2025-03-01",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P26-312266-E1",
+      "project_id": "P26",
+      "event_type": "operating",
+      "status": "reported_occurring",
+      "receiver_org_name": "重庆日报报业集团",
+      "provider_org_name": null,
+      "d1": "2024-09-06",
+      "d1_precision": "day",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "path": "unknown",
+      "path_rule": "R3",
+      "path_basis": "栏目型项目（内容是栏目运营，非技术系统/服务采用路径）",
+      "same_group": false,
+      "quote": "《理响青年》栏目持续拓展合作范围，与市内外50余所高校以及20余家企事业单位和科研院所形成合作关系，目前已累计刊播视频超300期",
+      "horizon_6m_end": "2025-03-08",
+      "horizon_12m_end": "2025-09-06",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P35-466529-E2",
+      "project_id": "P35",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "receiver_org_name": "广州日报报业集团",
+      "provider_org_name": "百度",
+      "d1": "2023-03-01",
+      "d1_precision": "day",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "path": "联合研发",
+      "path_rule": "R4",
+      "path_basis": "provider=百度，原文含合作/共建证据",
+      "same_group": false,
+      "quote": "2023年3月1日，广州日报新花城客户端上线《大湾区 我来画》全民AI作画互动平台，通过与互联网头部企业百度合作，植入AIGC绘画技术",
+      "horizon_6m_end": "2023-08-31",
+      "horizon_12m_end": "2024-02-29",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P58-1981492-E2",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "receiver_org_name": "传播大脑科技（浙江）股份有限公司",
+      "provider_org_name": null,
+      "d1": "2025-01-18",
+      "d1_precision": "day",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "path": "独立实施",
+      "path_rule": "R6",
+      "path_basis": "本机构自建/自研/自主可控证据",
+      "same_group": false,
+      "quote": "传播大脑发布了媒体一站式智能办公平台“万媒”、传播大模型、数智人众创平台三款产品",
+      "horizon_6m_end": "2025-07-20",
+      "horizon_12m_end": "2026-01-18",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P58-2002136-E1",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "receiver_org_name": "传播大脑科技（浙江）股份有限公司",
+      "provider_org_name": null,
+      "d1": "2023-01-18",
+      "d1_precision": "day",
+      "date_source_used": "body",
+      "assigned_from_publish": false,
+      "path": "unknown",
+      "path_rule": "R2",
+      "path_basis": "机构揭牌=项目建设主体设立，不是被采用路径",
+      "same_group": false,
+      "quote": "2023年1月18日，传播大脑科技（浙江）股份有限公司正式在杭州揭牌成立",
+      "horizon_6m_end": "2023-07-20",
+      "horizon_12m_end": "2024-01-18",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    },
+    {
+      "event_id": "P58-2002136-E2",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "status": "reported_completed",
+      "receiver_org_name": "浙江省内90余家媒体单位",
+      "provider_org_name": "传播大脑科技（浙江）股份有限公司",
+      "d1": "2025-01-19",
+      "d1_precision": "day",
+      "date_source_used": "publish_date",
+      "assigned_from_publish": true,
+      "path": "unknown",
+      "path_rule": "R1",
+      "path_basis": "接收方为群体名（近百家/区县/各级媒体），无法确定单一采用机构",
+      "same_group": false,
+      "quote": "整合原有“天目云”“新蓝云”，并推出全省统一融媒体云——“天目蓝云”，共建大脑、共用平台、共享技术，目前已为省内90余家媒体单位提供技术服务",
+      "horizon_6m_end": "2025-07-21",
+      "horizon_12m_end": "2026-01-19",
+      "window_observed_6m": true,
+      "window_observed_12m": true
+    }
+  ]
+}

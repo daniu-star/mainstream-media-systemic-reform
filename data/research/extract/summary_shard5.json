@@ -1,0 +1,340 @@
+{
+  "shard": 5,
+  "n_docs_read": 102,
+  "n_docs_full_text": 6,
+  "n_events": 23,
+  "by_event_type": {
+    "deployed": 3,
+    "operating": 4,
+    "product_launch": 1,
+    "publicity": 15
+  },
+  "by_subject_role": {
+    "applicant_self": 23
+  },
+  "by_receiver_granularity": {
+    "collective": 2,
+    "named": 21
+  },
+  "by_status": {
+    "reported_completed": 19,
+    "reported_occurring": 4
+  },
+  "doc_relevance": {
+    "about_project": 14,
+    "mention_only": 14,
+    "partial": 1,
+    "false_positive": 73
+  },
+  "citation_hit_rate": 1.0,
+  "n_fact_keys": 19,
+  "false_positive_candidates": [
+    {
+      "publication_id": 57923,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 101916,
+      "reason": "全国性论坛报道，“看见”为通用动词，与湖州《看见》栏目无关"
+    },
+    {
+      "publication_id": 176609,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 180243,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 198493,
+      "reason": "地方理论文章，仅统计《新华每日电讯》上稿篇数"
+    },
+    {
+      "publication_id": 357834,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 400256,
+      "reason": "文化强国论坛报道，“看见”为通用动词，与湖州《看见》栏目无关"
+    },
+    {
+      "publication_id": 453128,
+      "reason": "品牌价值稿，项目仅在成果清单中被一句列举"
+    },
+    {
+      "publication_id": 482810,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 493680,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 501131,
+      "reason": "青年国潮品牌计划活动，“少年志”为通用词"
+    },
+    {
+      "publication_id": 529737,
+      "reason": "“中国山水工程”指自然资源部生态修复工程，非媒体产品"
+    },
+    {
+      "publication_id": 570039,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 628026,
+      "reason": "品牌价值稿，项目仅在成果清单中被一句列举"
+    },
+    {
+      "publication_id": 630480,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 703735,
+      "reason": "人物报道，“一碗福州”为通用词"
+    },
+    {
+      "publication_id": 713718,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 734480,
+      "reason": "通用词“三村”（两镇三村上榜），与海南“三村”品牌无关"
+    },
+    {
+      "publication_id": 825069,
+      "reason": "通用词“三村”（一镇三村养牛），与海南“三村”品牌无关"
+    },
+    {
+      "publication_id": 873095,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 907404,
+      "reason": "“村秀村歌村宴”旅游推广，与海南“三村”品牌无关"
+    },
+    {
+      "publication_id": 958353,
+      "reason": "五三村养鸽产业报道，通用词命中"
+    },
+    {
+      "publication_id": 995309,
+      "reason": "石泉县“三村联动”蚕桑，通用词命中"
+    },
+    {
+      "publication_id": 1339409,
+      "reason": "“理响中国·图个明白”栏目条目，与合肥日报同名产品不同主体"
+    },
+    {
+      "publication_id": 1429946,
+      "reason": "短剧产业调查，“看见”为通用词，与《看见》栏目无关"
+    },
+    {
+      "publication_id": 1495980,
+      "reason": "浙江省委“十五五”规划建议，“看见”为通用表述"
+    },
+    {
+      "publication_id": 1496006,
+      "reason": "浙江省委“十五五”规划建议（同文），“看见”为通用表述"
+    },
+    {
+      "publication_id": 1502693,
+      "reason": "浙江省“十五五”规划纲要，“看见”为通用表述"
+    },
+    {
+      "publication_id": 1541019,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1610360,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1697091,
+      "reason": "人民日报“外媒看中国”专栏，与上海日报社脱口秀同名不同主体"
+    },
+    {
+      "publication_id": 1724223,
+      "reason": "人民日报“外媒看中国”专栏，与上海日报社脱口秀同名不同主体"
+    },
+    {
+      "publication_id": 1729102,
+      "reason": "“理响中国·图个明白”栏目标题条，与合肥日报同名产品不同主体"
+    },
+    {
+      "publication_id": 1793971,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1795586,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1839728,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1839945,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1840318,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1840596,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1840644,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1841345,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1841402,
+      "reason": "《新华每日电讯》版面报道转载，未涉“每日学习”栏目"
+    },
+    {
+      "publication_id": 1841429,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1841914,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1842934,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1843580,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1845471,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1847588,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1849401,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1850761,
+      "reason": "《新华每日电讯》版面报道转载，未涉“每日学习”栏目"
+    },
+    {
+      "publication_id": 1855523,
+      "reason": "《新华每日电讯》版面报道转载，未涉“每日学习”栏目"
+    },
+    {
+      "publication_id": 1871640,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1872237,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1875522,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1876426,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1878807,
+      "reason": "河北广播电视台“正午学习时间”同名栏目，与中央纪委国家监委中心无关"
+    },
+    {
+      "publication_id": 1882672,
+      "reason": "浙江广电Z视介战略发布会，与本项目无关"
+    },
+    {
+      "publication_id": 1889688,
+      "reason": "《新华每日电讯》版面报道转载，未涉“每日学习”栏目"
+    },
+    {
+      "publication_id": 1891508,
+      "reason": "汉川府三村修路报道，通用词命中"
+    },
+    {
+      "publication_id": 1911051,
+      "reason": "军事评论，“中国军号”仅为转载账号"
+    },
+    {
+      "publication_id": 1928171,
+      "reason": "《新华每日电讯》版面调查报道，未涉“每日学习”栏目"
+    },
+    {
+      "publication_id": 1955071,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1955191,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1970444,
+      "reason": "纪录片《开机》消息，与《看见》栏目无关"
+    },
+    {
+      "publication_id": 1995499,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 2092096,
+      "reason": "国际传播理论文章，未提“元曦”"
+    },
+    {
+      "publication_id": 2132957,
+      "reason": "图书馆进李十三村活动，通用词命中"
+    },
+    {
+      "publication_id": 2156121,
+      "reason": "“理响中国·图个明白”栏目条目，与合肥日报同名产品不同主体"
+    },
+    {
+      "publication_id": 2163473,
+      "reason": "哈尔滨新闻网“有声手账”栏目，与光明日报社同名栏目不同主体"
+    },
+    {
+      "publication_id": 2163569,
+      "reason": "哈尔滨新闻网“有声手账”栏目，与光明日报社同名栏目不同主体"
+    },
+    {
+      "publication_id": 2165284,
+      "reason": "哈尔滨新闻网“有声手账”栏目，与光明日报社同名栏目不同主体"
+    },
+    {
+      "publication_id": 2201880,
+      "reason": "人民日报“外媒看中国式现代化”专栏，同名不同主体"
+    },
+    {
+      "publication_id": 2236372,
+      "reason": "人民日报“外媒看中国”专栏，同名不同主体"
+    }
+  ],
+  "difficulties": [
+    "任务书写102篇，p2_shard5.parquet实为102篇，一致；truncated 6篇已回documents.parquet取全文。",
+    "同名不同主体仍占多数：17篇河北“正午学习时间”(P21)、18篇各地“我们的节日”(P44)、4篇人民日报“外媒看中国”(P06)、3篇“理响中国·图个明白”(P31)、3篇哈尔滨新闻网“有声手账”(P19)，均按R17记false_positive。",
+    "330167同句提及《理响青年》/“蔷薇”/厢遇三平台且均为案例负责人分享经验，按R7记publicity（非learning），并按R11各项目各抽一行。",
+    "1952632涉及8个项目：仅北京日报客户端上线记deployed、广西2个入选案例（P36/P47）记publicity、上海报业AI数字人平台记operating；其余为会议综述式列举，记mention_only。",
+    "第34届中国新闻奖目录3篇（352985/528075/528216）仅《现代化 中国“画”》作品标题＝项目名可抽publicity，P02/P21/P26/P36仅为发布端/原创单位或论文名，不抽。",
+    "525501中“大湾区 我来画”为2023年全国两会期间客户端上线活动，记deployed(function_online)；P35项目本身“推出”记product_launch留在另篇。",
+    "732248/732431为南海网25年回顾上下篇，项目成果句无独立时点，event_date仅到年份2023。"
+  ],
+  "self_check": {
+    "dates_in_range": true,
+    "no_enum_violation": true,
+    "one_row_per_receiver": true
+  },
+  "runtime_minutes": 41
+}

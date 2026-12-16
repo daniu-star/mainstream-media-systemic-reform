@@ -1,0 +1,15 @@
+# local / runtime
+release_parts/
+release/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.env
+# large local artifacts not tracked (use Release)
+*.dump
+*.parquet.part*

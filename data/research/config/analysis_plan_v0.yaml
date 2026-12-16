@@ -1,0 +1,101 @@
+# config/analysis_plan_v0.yaml — 分析计划草案（v0，G1 冻结前可改）
+# 冻结后移入 config/frozen/ 并记录 sha256；解冻须写解冻记录。
+schema_version: 1
+status: draft_v0
+created: 2026-11-24
+owner: R3 research-design
+freeze_gate: G1
+
+data_base:
+  source_of_truth: 正式研究/outputs/staged/
+  document_unit: publication_id
+  org_unit: media_id（刊发机构） vs reform_subject_id（改革主体）严格分开
+  text_source: 全库正文（articles_full.parquet / DB publication.body_text）
+  filtered_layer: A/B/C 为主，W 仅作敏感性
+  dedupe: content_sha256_full 精确同文组；保留全部刊发记录
+
+time:
+  window: [2024-01-01, 2026-10-31]
+  calendar_table: staged/panel/calendar.parquet
+  full_quarters: 2024Q1—2026Q3（11 个）
+  partial: 2026Q4
+  annual_rule: 各年 1—10 月
+  truncation: 2026-10-31 右截尾；首次观测记左截断
+  project_clock: 认可日 D0 → 30/90/180/365 天互斥区间；6/12/18/24 月
+  org_clock: 部署日 → 6/12 月；成熟队列 18/24 月
+  equal_length: 月度=自然月；季度=3 个自然月；所有窗口取等长
+
+findings:
+  F1:
+    unit: source_knowledge_item × target_report_version
+    numerator: retained_t
+    denominator: known_disclosed_t（仅计已披露项，缺失不计入分母）
+    main_estimate: D = R_成果 − R_实施（项目等权）
+    bootstrap: 项目级重抽样 2000 次
+    strict_rule: full=1
+    loose_rule: full+partial=1
+    controls: 篇幅压缩（按目标/源长度比分位分层；匹配同期普通报道）
+    windows: [0-30d, 31-90d, 91-180d, 181-365d]
+    min_acceptance: 至少两个时段可估
+  F2:
+    unit: project × receiver_org
+    risk_set: 明确可识别接收机构，不预设 199 家；未获奖不赋 0
+    recognition: 完整名单 + 明确证据；未确认记 unknown
+    outcomes: [awareness, learning, intent, signed, deployed, operating]
+    followups: [6m, 12m, 18m, 24m]
+    main_model: 离散时间事件史（logit hazard），项目簇稳健
+    covariates: 资源禀赋（层级/形态/地区/基期发稿量）、行政位置、创新属性（类别/申报单位类型）
+    min_acceptance: 至少两个随访期限
+  F3:
+    unit: receiver_org × project（起点=F2 已部署）
+    paths: [持续服务接入, 独立实施, 联合研发]
+    innovation_event: 需原文 + 主体证据（实质独立二次开发/原创功能/产品）
+    counters: [持续接入后获自主研发, 独立建设无后续创新]
+    windows: "6m、12m；成熟队列 18m、24m"
+    min_acceptance: 至少两个共同期限，否则 limited
+  F4:
+    unit: provider_control_group → receiver_org（有向边，按功能分层）
+    functions: [智能采编, 媒资管理, 技术运维, 内容供给, 培训]
+    metrics: [C, HHI, effective_suppliers=1/HHI, k_i]
+    calibers: [新增边, 当期运行边, 累计历史边]
+    snapshots: 11 个季度 + 6 月等长窗口
+    rules: 同集团合并；自有路径单独计；情景/置换仅为观察，不等于现实停运
+    min_acceptance: 至少两个快照
+  F5:
+    unit: reform_subject × quarter
+    U: 固定适用功能集中有部署/运行证据的功能覆盖比例
+    I: 等长窗口内独立完成或有可辨独立贡献的实质创新事件数
+    gaps: G_U(t)=mean(U_lead,t)−mean(U_follow,t)；G_I 同理
+    main_test: delta_U = G_U(late)−G_U(base) < 0 且 delta_I > 0
+    grouping: 事前固定（行政位置或基期能力分位），禁止期末结果定义
+    bootstrap: 机构成簇联合 2000 次，报 95% 区间与联合支持
+    base_period: 2024-01—2024-06
+    distribution: σ / Gini / Theil
+    coverage: eligible_org_panel 固定面板（2024 年即有稿者）主分析，全样本作敏感性
+    min_acceptance: 至少两个观察期
+    P1_optional: [convergence(β), mobility(转移矩阵), generation_lag, mechanism]
+
+metric_family_exclusivity:   # D6：同一指标家族不得充当两个发现的证据
+  F1: 保留率/配对差
+  F2: 认可→采用转化率/事件史风险
+  F3: 采用路径类型/后续创新事件
+  F4: 网络集中度/独立路径数/供需覆盖
+  F5: 功能覆盖差距/创新产出差距/分布离散度
+
+uncertainty:
+  missing_policy: unknown 不填零；not_observed ≠ 没有能力
+  denominator_policy: 每次报告必须写清分母、覆盖规则、不可观测比例
+  ci: 95%，bootstrap 优先；样本不足则报区间不可估
+  multi_test: 预注册主对比 1 项/发现；其余标 exploratory
+
+confirmatory_vs_exploratory:
+  confirmatory: [F1 主配对差, F2 6/12 月部署转化, F3 路径类型分布, F4 集中度与独立路径, F5 双差距方向]
+  exploratory: [F1 篇幅分层细节, F2 资源适配子组, F3 案例对照, F4 置换/删除情景, F5 分布指标与 P1 扩展]
+  rule: 冻结后新增分析一律标 exploratory，写入论文限制部分
+
+dispute_rules:
+  - 抽取三方不一致 → 主控抽原文独立判读，仍不一致记 disputed 并排除主分析
+  - 计划/签约 vs 已发生 → 一律按 status 字段分层，不算作部署
+  - 供受方向不明 → 不建边，记 unknown
+  - 控制权归属不明 → 归 unknown 集团，不并入已知集团
+  - 项目归属多义 → 保留多归属并用主归属做敏感性

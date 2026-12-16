@@ -1,0 +1,83 @@
+{
+  "script": "code/retrieve.py",
+  "script_version": "1.0.0",
+  "run_at": "2026-11-24T17:27:39+08:00",
+  "batch_id": "b6cbc6b2a65c52dbc",
+  "inputs": {
+    "documents": "outputs\\staged\\documents.parquet",
+    "filtered": "outputs\\staged\\filtered.parquet",
+    "projects": "outputs\\staged\\projects.parquet",
+    "aliases": "outputs\\staged\\aliases.parquet"
+  },
+  "outputs": {
+    "retrieval_log": "outputs\\staged\\retrieval_log.parquet",
+    "near_dup": "outputs\\staged\\near_dup_clusters.parquet",
+    "lexicon": "outputs\\audit\\retrieval_lexicon.json"
+  },
+  "counts": {
+    "A_title": {
+      "alias_scanned": 179,
+      "raw_title_hits": 3689,
+      "rows_logged": 811,
+      "weak_suppressed": 3591,
+      "weak_dropped_by_cap": 2878,
+      "runtime_seconds": 95.0
+    },
+    "A_body": {
+      "rows_logged": 544,
+      "docs_with_hits": 189,
+      "project_doc_pairs": 328,
+      "weak_body_suppressed": 476,
+      "runtime_seconds": 15.6
+    },
+    "B_thematic": {
+      "rows_logged": 2704,
+      "per_group": {
+        "学习": 1588,
+        "供给": 524,
+        "采用": 79,
+        "部署": 296,
+        "研发": 217
+      },
+      "runtime_seconds": 0.7,
+      "cap_per_doc_project": 12
+    },
+    "C_neardup": {
+      "docs": 6716,
+      "clusters": 4974,
+      "docs_in_multi_clusters": 2253,
+      "max_cluster_size": 123,
+      "candidate_pairs_checked": 325804,
+      "anchor_jaccard_ge_0.8": 1,
+      "anchor_jaccard_ge_0.5": 1,
+      "anchor_jaccard_ge_0.3": 1,
+      "runtime_seconds": 57.8
+    },
+    "log_rows": 4059,
+    "by_batch": {
+      "B_thematic": 2704,
+      "A_title": 811,
+      "A_body": 544
+    },
+    "by_match_type": {
+      "thematic": 2704,
+      "alias": 934,
+      "project_name": 421
+    },
+    "cooccur_ok_rows": 3346,
+    "candidate_docs_unique": 273,
+    "projects_with_candidates": 60
+  },
+  "integrity": {
+    "rows": 4059,
+    "dup_candidate_id": 0,
+    "null_publication_id": 0,
+    "null_project_id": 0,
+    "bad_char_range": 0,
+    "projects_covered": 60,
+    "media_covered": 90,
+    "projects_with_zero_candidates": []
+  },
+  "runtime_seconds": 175.3,
+  "verdict": "PASS"
+}

@@ -1,0 +1,4390 @@
+{
+ "schema": "g3_reconcile/v1",
+ "generated_at": "2026-11-24T21:41:00",
+ "paper": {
+  "path": "outputs/paper/论文全文.md",
+  "lines": 485,
+  "body_lines": 311,
+  "chars": 34021
+ },
+ "method": {
+  "unit": "一个条目 = 一处数据性数字断言（同一句中的并列计数合并为一条）",
+  "buckets": "match / mismatch / untraceable / policy_violation",
+  "verify": "来源以 parquet SQL、JSON 键路、产物文件文本包含、计算式四种方式之一回读，失败即记 problem",
+  "numeric_token_rule": "正文（第 1—311 行）抽取数字 token，排除 4 位年份；其余必须被条目覆盖"
+ },
+ "totals": {
+  "entries": 212,
+  "numeric_tokens_raw": 639,
+  "numeric_tokens_in_body": 533,
+  "tokens_mapped": 533,
+  "tokens_unmapped": 0,
+  "match": 185,
+  "mismatch": 24,
+  "untraceable": 1,
+  "policy_violation": 2
+ },
+ "f1_backfill": {
+  "before": {
+   "total_claims": 48,
+   "pending_source": 4,
+   "status": {
+    "confirmed": 22,
+    "exploratory": 6,
+    "limited": 16,
+    "pending_source": 4
+   }
+  },
+  "after": {
+   "total_claims": 49,
+   "pending_source": 0,
+   "status": {
+    "confirmed": 22,
+    "exploratory": 10,
+    "limited": 17,
+    "pending_source": 0
+   }
+  },
+  "note": "C-F1-02…05 由 pending_source 改为 exploratory，C-F1-06（D_t 不可估）limited；C-F1-01 池口径保持 confirmed。数字全部来自 outputs/F1/f1_effects.json（21:01 版，全文口径分母 450,249 字）。"
+ },
+ "entries": [
+  {
+   "id": "N-001",
+   "line": 9,
+   "section": "摘要",
+   "paper_value": "222 万条",
+   "status": "match",
+   "verify": [
+    "const",
+    "docs",
+    "2220249"
+   ],
+   "claim_id": "C-DATA-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const docs=2220249",
+   "excerpt": "一家媒体的成功，在什么条件下能够成为整个行业的进步？本文以 2024 年 1 月至 2026 年 10 月的 222 万条新闻刊发记录为底座，筛出 6,716 篇主题正文，并以第四届中国报业深度融合发展创新案例 60 个项目为冻结队列，考察…"
+  },
+  {
+   "id": "N-002",
+   "line": 9,
+   "section": "摘要",
+   "paper_value": "6,716 篇",
+   "status": "match",
+   "verify": [
+    "const",
+    "filtered",
+    "6716"
+   ],
+   "claim_id": "C-DATA-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const filtered=6716",
+   "excerpt": "一家媒体的成功，在什么条件下能够成为整个行业的进步？本文以 2024 年 1 月至 2026 年 10 月的 222 万条新闻刊发记录为底座，筛出 6,716 篇主题正文，并以第四届中国报业深度融合发展创新案例 60 个项目为冻结队列，考察…"
+  },
+  {
+   "id": "N-003",
+   "line": 9,
+   "section": "摘要",
+   "paper_value": "60 个项目",
+   "status": "match",
+   "verify": [
+    "const",
+    "projects",
+    "60"
+   ],
+   "claim_id": "C-DATA-04",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const projects=60",
+   "excerpt": "一家媒体的成功，在什么条件下能够成为整个行业的进步？本文以 2024 年 1 月至 2026 年 10 月的 222 万条新闻刊发记录为底座，筛出 6,716 篇主题正文，并以第四届中国报业深度融合发展创新案例 60 个项目为冻结队列，考察…"
+  },
+  {
+   "id": "N-004",
+   "line": 21,
+   "section": "1 引言",
+   "paper_value": "222 万条",
+   "status": "match",
+   "verify": [
+    "const",
+    "docs",
+    "2220249"
+   ],
+   "claim_id": "C-DATA-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const docs=2220249",
+   "excerpt": "经验材料是一批覆盖 2024 年 1 月至 2026 年 10 月的新闻文本。全集索引包含 222 万条刊发记录，经主题筛选得到 6,716 篇正文，来自 144 家刊发媒体。在此基础上，本文固定了一个项目队列：2024 年 9 月 2 日…"
+  },
+  {
+   "id": "N-005",
+   "line": 21,
+   "section": "1 引言",
+   "paper_value": "6,716 篇",
+   "status": "match",
+   "verify": [
+    "const",
+    "filtered",
+    "6716"
+   ],
+   "claim_id": "C-DATA-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const filtered=6716",
+   "excerpt": "经验材料是一批覆盖 2024 年 1 月至 2026 年 10 月的新闻文本。全集索引包含 222 万条刊发记录，经主题筛选得到 6,716 篇正文，来自 144 家刊发媒体。在此基础上，本文固定了一个项目队列：2024 年 9 月 2 日…"
+  },
+  {
+   "id": "N-006",
+   "line": 21,
+   "section": "1 引言",
+   "paper_value": "144 家刊发媒体",
+   "status": "match",
+   "verify": [
+    "const",
+    "media_n",
+    "144"
+   ],
+   "claim_id": "C-DATA-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const media_n=144",
+   "excerpt": "经验材料是一批覆盖 2024 年 1 月至 2026 年 10 月的新闻文本。全集索引包含 222 万条刊发记录，经主题筛选得到 6,716 篇正文，来自 144 家刊发媒体。在此基础上，本文固定了一个项目队列：2024 年 9 月 2 日…"
+  },
+  {
+   "id": "N-007",
+   "line": 21,
+   "section": "1 引言",
+   "paper_value": "60 项",
+   "status": "match",
+   "verify": [
+    "const",
+    "projects",
+    "60"
+   ],
+   "claim_id": "C-DATA-04",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const projects=60",
+   "excerpt": "经验材料是一批覆盖 2024 年 1 月至 2026 年 10 月的新闻文本。全集索引包含 222 万条刊发记录，经主题筛选得到 6,716 篇正文，来自 144 家刊发媒体。在此基础上，本文固定了一个项目队列：2024 年 9 月 2 日…"
+  },
+  {
+   "id": "N-008",
+   "line": 27,
+   "section": "1 引言",
+   "paper_value": "34 个月",
+   "status": "match",
+   "verify": [
+    "const",
+    "months",
+    "34"
+   ],
+   "claim_id": "C-DATA-06",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const months=34",
+   "excerpt": "本文的贡献有三点。方法上，它把\"可见度\"与\"可迁移性\"、\"使用\"与\"自造\"拆成可分别测量的维度，使\"成功的扩散\"不再是一个默认成立的背景假设。经验上，它用一批横跨 34 个月的公开报道，记录了本轮系统性变革中知识流动的实际形态，其中包括大量…"
+  },
+  {
+   "id": "N-009",
+   "line": 65,
+   "section": "2 文献综述",
+   "paper_value": "34 个月",
+   "status": "match",
+   "verify": [
+    "const",
+    "months",
+    "34"
+   ],
+   "claim_id": "C-DATA-06",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const months=34",
+   "excerpt": "三组文献合起来界定了本文的位置。新闻流通研究说明成果如何被看见，知识转移研究说明知识为何难以搬运，制度扩散研究说明样本如何被适配，能力积累研究说明长期后果如何分化。四条线索的交点是一个尚未被系统检验的经验命题：**行业层面的成功，在什么条件…"
+  },
+  {
+   "id": "N-010",
+   "line": 71,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "34 个月",
+   "status": "match",
+   "verify": [
+    "const",
+    "months",
+    "34"
+   ],
+   "claim_id": "C-DATA-06",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const months=34",
+   "excerpt": "研究窗口为 2024 年 1 月 1 日至 2026 年 10 月 31 日，共 34 个月。基础语料是同一采集系统持续抓取的新闻文本，全集索引包含 2,220,249 条刊发记录，覆盖 199 家媒体，其中 177 家在窗口内有实际发稿。…"
+  },
+  {
+   "id": "N-011",
+   "line": 71,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "2,220,249 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "docs",
+    "2220249"
+   ],
+   "claim_id": "C-DATA-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const docs=2220249",
+   "excerpt": "研究窗口为 2024 年 1 月 1 日至 2026 年 10 月 31 日，共 34 个月。基础语料是同一采集系统持续抓取的新闻文本，全集索引包含 2,220,249 条刊发记录，覆盖 199 家媒体，其中 177 家在窗口内有实际发稿。…"
+  },
+  {
+   "id": "N-012",
+   "line": 71,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "199 家媒体",
+   "status": "match",
+   "verify": [
+    "const",
+    "media_pool",
+    "199"
+   ],
+   "claim_id": "C-DATA-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const media_pool=199",
+   "excerpt": "研究窗口为 2024 年 1 月 1 日至 2026 年 10 月 31 日，共 34 个月。基础语料是同一采集系统持续抓取的新闻文本，全集索引包含 2,220,249 条刊发记录，覆盖 199 家媒体，其中 177 家在窗口内有实际发稿。…"
+  },
+  {
+   "id": "N-013",
+   "line": 71,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "177 家",
+   "status": "match",
+   "verify": [
+    "const",
+    "media_in_library",
+    "177"
+   ],
+   "claim_id": "C-DATA-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const media_in_library=177",
+   "excerpt": "研究窗口为 2024 年 1 月 1 日至 2026 年 10 月 31 日，共 34 个月。基础语料是同一采集系统持续抓取的新闻文本，全集索引包含 2,220,249 条刊发记录，覆盖 199 家媒体，其中 177 家在窗口内有实际发稿。…"
+  },
+  {
+   "id": "N-014",
+   "line": 71,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "97ea45df",
+   "status": "untraceable",
+   "verify": [
+    "none",
+    null,
+    null
+   ],
+   "claim_id": "",
+   "severity": "high",
+   "note": "主题词库『规则哈希 97ea45df』在全部产物中不存在：retrieval_lexicon.json 记录的哈希为 thematic_sha256=34cdb51d…、aliases_sha256=4f434071…、文件 sha256=86861481…；filtered.parquet 的 lexicon_version=6 可核。",
+   "correct": "",
+   "suggested_fix": "删除该哈希，或改为『主题词库版本 6（manifest: outputs/audit/retrieval_lexicon.json，thematic_sha256 34cdb51d…）』",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "",
+   "excerpt": "研究窗口为 2024 年 1 月 1 日至 2026 年 10 月 31 日，共 34 个月。基础语料是同一采集系统持续抓取的新闻文本，全集索引包含 2,220,249 条刊发记录，覆盖 199 家媒体，其中 177 家在窗口内有实际发稿。…"
+  },
+  {
+   "id": "N-015",
+   "line": 71,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "6,716 篇",
+   "status": "match",
+   "verify": [
+    "const",
+    "filtered",
+    "6716"
+   ],
+   "claim_id": "C-DATA-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const filtered=6716",
+   "excerpt": "研究窗口为 2024 年 1 月 1 日至 2026 年 10 月 31 日，共 34 个月。基础语料是同一采集系统持续抓取的新闻文本，全集索引包含 2,220,249 条刊发记录，覆盖 199 家媒体，其中 177 家在窗口内有实际发稿。…"
+  },
+  {
+   "id": "N-016",
+   "line": 71,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "144 家",
+   "status": "match",
+   "verify": [
+    "const",
+    "media_n",
+    "144"
+   ],
+   "claim_id": "C-DATA-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const media_n=144",
+   "excerpt": "研究窗口为 2024 年 1 月 1 日至 2026 年 10 月 31 日，共 34 个月。基础语料是同一采集系统持续抓取的新闻文本，全集索引包含 2,220,249 条刊发记录，覆盖 199 家媒体，其中 177 家在窗口内有实际发稿。…"
+  },
+  {
+   "id": "N-017",
+   "line": 71,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "2,677",
+   "status": "match",
+   "verify": [
+    "const",
+    "tier_A",
+    "2677"
+   ],
+   "claim_id": "C-DATA-07",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const tier_A=2677",
+   "excerpt": "研究窗口为 2024 年 1 月 1 日至 2026 年 10 月 31 日，共 34 个月。基础语料是同一采集系统持续抓取的新闻文本，全集索引包含 2,220,249 条刊发记录，覆盖 199 家媒体，其中 177 家在窗口内有实际发稿。…"
+  },
+  {
+   "id": "N-018",
+   "line": 71,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "2,803",
+   "status": "match",
+   "verify": [
+    "const",
+    "tier_B",
+    "2803"
+   ],
+   "claim_id": "C-DATA-07",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const tier_B=2803",
+   "excerpt": "研究窗口为 2024 年 1 月 1 日至 2026 年 10 月 31 日，共 34 个月。基础语料是同一采集系统持续抓取的新闻文本，全集索引包含 2,220,249 条刊发记录，覆盖 199 家媒体，其中 177 家在窗口内有实际发稿。…"
+  },
+  {
+   "id": "N-019",
+   "line": 71,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "560",
+   "status": "match",
+   "verify": [
+    "const",
+    "tier_C",
+    "560"
+   ],
+   "claim_id": "C-DATA-07",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const tier_C=560",
+   "excerpt": "研究窗口为 2024 年 1 月 1 日至 2026 年 10 月 31 日，共 34 个月。基础语料是同一采集系统持续抓取的新闻文本，全集索引包含 2,220,249 条刊发记录，覆盖 199 家媒体，其中 177 家在窗口内有实际发稿。…"
+  },
+  {
+   "id": "N-020",
+   "line": 71,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "676",
+   "status": "match",
+   "verify": [
+    "const",
+    "tier_W",
+    "676"
+   ],
+   "claim_id": "C-DATA-07",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const tier_W=676",
+   "excerpt": "研究窗口为 2024 年 1 月 1 日至 2026 年 10 月 31 日，共 34 个月。基础语料是同一采集系统持续抓取的新闻文本，全集索引包含 2,220,249 条刊发记录，覆盖 199 家媒体，其中 177 家在窗口内有实际发稿。…"
+  },
+  {
+   "id": "N-021",
+   "line": 73,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "200 字",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/paper/03_研究设计.md",
+    "200 字"
+   ],
+   "claim_id": "",
+   "severity": "low",
+   "note": "阈值口径，非数据值；与 filtered.parquet 的 body_len 阈值一致",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "text outputs/paper/03_研究设计.md contains '200 字'",
+   "excerpt": "数据底座有两点需要提前说明。第一，正文可得性并不均匀：以 200 字为阈值，6,586 篇有实质正文，135 篇被标记为 thin。第二，**观测覆盖随月份显著变化**——2024 年 1 月有 98 家媒体发稿，同年 4 月至 8 月降至…"
+  },
+  {
+   "id": "N-022",
+   "line": 73,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "6,586 篇",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "ge200",
+    "6586"
+   ],
+   "claim_id": "C-DATA-08",
+   "severity": "medium",
+   "note": "6,586 篇与 135 篇 thin 相加得 6,721 > 6,716；实测 body_len≥200 为 6,586 篇、thin=135 篇，二者重叠 5 篇（thin 且 body≥200）。",
+   "correct": "6,586 / 5",
+   "suggested_fix": "改为『6,586 篇正文≥200 字；另有 135 篇被标记为 thin（其中 5 篇正文亦≥200 字）』",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const ge200=6586",
+   "excerpt": "数据底座有两点需要提前说明。第一，正文可得性并不均匀：以 200 字为阈值，6,586 篇有实质正文，135 篇被标记为 thin。第二，**观测覆盖随月份显著变化**——2024 年 1 月有 98 家媒体发稿，同年 4 月至 8 月降至…"
+  },
+  {
+   "id": "N-023",
+   "line": 73,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "135 篇",
+   "status": "match",
+   "verify": [
+    "const",
+    "thin",
+    "135"
+   ],
+   "claim_id": "C-DATA-08",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const thin=135",
+   "excerpt": "数据底座有两点需要提前说明。第一，正文可得性并不均匀：以 200 字为阈值，6,586 篇有实质正文，135 篇被标记为 thin。第二，**观测覆盖随月份显著变化**——2024 年 1 月有 98 家媒体发稿，同年 4 月至 8 月降至…"
+  },
+  {
+   "id": "N-024",
+   "line": 73,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "98 家",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/paper/figures/fig2_data.csv",
+    "2024-01,98"
+   ],
+   "claim_id": "C-F2-14",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "text outputs/paper/figures/fig2_data.csv contains '2024-01,98'",
+   "excerpt": "数据底座有两点需要提前说明。第一，正文可得性并不均匀：以 200 字为阈值，6,586 篇有实质正文，135 篇被标记为 thin。第二，**观测覆盖随月份显著变化**——2024 年 1 月有 98 家媒体发稿，同年 4 月至 8 月降至…"
+  },
+  {
+   "id": "N-025",
+   "line": 73,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "56—58 家",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/paper/figures/fig2_data.csv",
+    "2024-04,58"
+   ],
+   "claim_id": "C-F2-14",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "text outputs/paper/figures/fig2_data.csv contains '2024-04,58'",
+   "excerpt": "数据底座有两点需要提前说明。第一，正文可得性并不均匀：以 200 字为阈值，6,586 篇有实质正文，135 篇被标记为 thin。第二，**观测覆盖随月份显著变化**——2024 年 1 月有 98 家媒体发稿，同年 4 月至 8 月降至…"
+  },
+  {
+   "id": "N-026",
+   "line": 73,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "56 家",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/paper/figures/fig2_data.csv",
+    "2024-06,56"
+   ],
+   "claim_id": "C-F2-14",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "text outputs/paper/figures/fig2_data.csv contains '2024-06,56'",
+   "excerpt": "数据底座有两点需要提前说明。第一，正文可得性并不均匀：以 200 字为阈值，6,586 篇有实质正文，135 篇被标记为 thin。第二，**观测覆盖随月份显著变化**——2024 年 1 月有 98 家媒体发稿，同年 4 月至 8 月降至…"
+  },
+  {
+   "id": "N-027",
+   "line": 73,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "138 家",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/paper/figures/fig2_data.csv",
+    "2026-10,138"
+   ],
+   "claim_id": "C-F2-14",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "text outputs/paper/figures/fig2_data.csv contains '2026-10,138'",
+   "excerpt": "数据底座有两点需要提前说明。第一，正文可得性并不均匀：以 200 字为阈值，6,586 篇有实质正文，135 篇被标记为 thin。第二，**观测覆盖随月份显著变化**——2024 年 1 月有 98 家媒体发稿，同年 4 月至 8 月降至…"
+  },
+  {
+   "id": "N-028",
+   "line": 78,
+   "section": "图 2 注",
+   "paper_value": "177 家",
+   "status": "match",
+   "verify": [
+    "const",
+    "media_in_library",
+    "177"
+   ],
+   "claim_id": "C-DATA-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const media_in_library=177",
+   "excerpt": "注：纵轴为当月有发稿的机构数，虚线为媒体池内机构总数（177 家）；数据见 `figures/fig2_data.csv`。2024 年 4—8 月为覆盖低谷（56—58 家），此后逐步回升至 138 家。"
+  },
+  {
+   "id": "N-029",
+   "line": 78,
+   "section": "图 2 注",
+   "paper_value": "56—58 家",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/paper/figures/fig2_data.csv",
+    "2024-04,58"
+   ],
+   "claim_id": "C-F2-14",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "text outputs/paper/figures/fig2_data.csv contains '2024-04,58'",
+   "excerpt": "注：纵轴为当月有发稿的机构数，虚线为媒体池内机构总数（177 家）；数据见 `figures/fig2_data.csv`。2024 年 4—8 月为覆盖低谷（56—58 家），此后逐步回升至 138 家。"
+  },
+  {
+   "id": "N-030",
+   "line": 78,
+   "section": "图 2 注",
+   "paper_value": "138 家",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/paper/figures/fig2_data.csv",
+    "2026-10,138"
+   ],
+   "claim_id": "C-F2-14",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "text outputs/paper/figures/fig2_data.csv contains '2026-10,138'",
+   "excerpt": "注：纵轴为当月有发稿的机构数，虚线为媒体池内机构总数（177 家）；数据见 `figures/fig2_data.csv`。2024 年 4—8 月为覆盖低谷（56—58 家），此后逐步回升至 138 家。"
+  },
+  {
+   "id": "N-031",
+   "line": 80,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "60 项",
+   "status": "match",
+   "verify": [
+    "const",
+    "projects",
+    "60"
+   ],
+   "claim_id": "C-DATA-04",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const projects=60",
+   "excerpt": "项目队列取自 2024 年 9 月 2 日《广西日报》刊发的第四届中国报业深度融合发展创新案例名单（原始记录 publication_id = 1951603），共 60 项，按类别分为传播建设 17、内容供给 21、运营服务 12、数字技…"
+  },
+  {
+   "id": "N-032",
+   "line": 80,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "17",
+   "status": "match",
+   "verify": [
+    "const",
+    "cat_传播建设",
+    "17"
+   ],
+   "claim_id": "C-DATA-09",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const cat_传播建设=17",
+   "excerpt": "项目队列取自 2024 年 9 月 2 日《广西日报》刊发的第四届中国报业深度融合发展创新案例名单（原始记录 publication_id = 1951603），共 60 项，按类别分为传播建设 17、内容供给 21、运营服务 12、数字技…"
+  },
+  {
+   "id": "N-033",
+   "line": 80,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "21",
+   "status": "match",
+   "verify": [
+    "const",
+    "cat_内容供给",
+    "21"
+   ],
+   "claim_id": "C-DATA-09",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const cat_内容供给=21",
+   "excerpt": "项目队列取自 2024 年 9 月 2 日《广西日报》刊发的第四届中国报业深度融合发展创新案例名单（原始记录 publication_id = 1951603），共 60 项，按类别分为传播建设 17、内容供给 21、运营服务 12、数字技…"
+  },
+  {
+   "id": "N-034",
+   "line": 80,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "12",
+   "status": "match",
+   "verify": [
+    "const",
+    "cat_运营服务",
+    "12"
+   ],
+   "claim_id": "C-DATA-09",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const cat_运营服务=12",
+   "excerpt": "项目队列取自 2024 年 9 月 2 日《广西日报》刊发的第四届中国报业深度融合发展创新案例名单（原始记录 publication_id = 1951603），共 60 项，按类别分为传播建设 17、内容供给 21、运营服务 12、数字技…"
+  },
+  {
+   "id": "N-035",
+   "line": 80,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "7",
+   "status": "match",
+   "verify": [
+    "const",
+    "cat_数字技术",
+    "7"
+   ],
+   "claim_id": "C-DATA-09",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const cat_数字技术=7",
+   "excerpt": "项目队列取自 2024 年 9 月 2 日《广西日报》刊发的第四届中国报业深度融合发展创新案例名单（原始记录 publication_id = 1951603），共 60 项，按类别分为传播建设 17、内容供给 21、运营服务 12、数字技…"
+  },
+  {
+   "id": "N-036",
+   "line": 80,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "3",
+   "status": "match",
+   "verify": [
+    "const",
+    "cat_体制机制",
+    "3"
+   ],
+   "claim_id": "C-DATA-09",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const cat_体制机制=3",
+   "excerpt": "项目队列取自 2024 年 9 月 2 日《广西日报》刊发的第四届中国报业深度融合发展创新案例名单（原始记录 publication_id = 1951603），共 60 项，按类别分为传播建设 17、内容供给 21、运营服务 12、数字技…"
+  },
+  {
+   "id": "N-037",
+   "line": 84,
+   "section": "3.2 三类时间尺度",
+   "paper_value": "34 个月",
+   "status": "match",
+   "verify": [
+    "const",
+    "months",
+    "34"
+   ],
+   "claim_id": "C-DATA-06",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const months=34",
+   "excerpt": "研究涉及三种互不相同的时间。**历史时间**是 34 个月的自然日历，包含 11 个完整季度（2024Q1—2026Q3）与 2026 年第四季度的部分月份；年度口径统一取各年 1 月至 10 月，以避开右端截尾。**项目时间**以认可日 …"
+  },
+  {
+   "id": "N-038",
+   "line": 84,
+   "section": "3.2 三类时间尺度",
+   "paper_value": "11 个完整季度",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/F4/findings.md",
+    "11 个完整季"
+   ],
+   "claim_id": "",
+   "severity": "low",
+   "note": "与 F4 findings『11 个完整季 2024Q1—2026Q3』一致",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "text outputs/F4/findings.md contains '11 个完整季'",
+   "excerpt": "研究涉及三种互不相同的时间。**历史时间**是 34 个月的自然日历，包含 11 个完整季度（2024Q1—2026Q3）与 2026 年第四季度的部分月份；年度口径统一取各年 1 月至 10 月，以避开右端截尾。**项目时间**以认可日 …"
+  },
+  {
+   "id": "N-039",
+   "line": 84,
+   "section": "3.2 三类时间尺度",
+   "paper_value": "181 天",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_bins",
+    "181"
+   ],
+   "claim_id": "",
+   "severity": "low",
+   "note": "计划表述为 181-365d 区间与 6/12/18/24 月；天数换算为派生",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "const f1_bins=181",
+   "excerpt": "研究涉及三种互不相同的时间。**历史时间**是 34 个月的自然日历，包含 11 个完整季度（2024Q1—2026Q3）与 2026 年第四季度的部分月份；年度口径统一取各年 1 月至 10 月，以避开右端截尾。**项目时间**以认可日 …"
+  },
+  {
+   "id": "N-040",
+   "line": 84,
+   "section": "3.2 三类时间尺度",
+   "paper_value": "365 天",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_bins",
+    "365"
+   ],
+   "claim_id": "",
+   "severity": "low",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "const f1_bins=181",
+   "excerpt": "研究涉及三种互不相同的时间。**历史时间**是 34 个月的自然日历，包含 11 个完整季度（2024Q1—2026Q3）与 2026 年第四季度的部分月份；年度口径统一取各年 1 月至 10 月，以避开右端截尾。**项目时间**以认可日 …"
+  },
+  {
+   "id": "N-041",
+   "line": 84,
+   "section": "3.2 三类时间尺度",
+   "paper_value": "546 天",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_bins",
+    "546"
+   ],
+   "claim_id": "",
+   "severity": "low",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "const f1_bins=181",
+   "excerpt": "研究涉及三种互不相同的时间。**历史时间**是 34 个月的自然日历，包含 11 个完整季度（2024Q1—2026Q3）与 2026 年第四季度的部分月份；年度口径统一取各年 1 月至 10 月，以避开右端截尾。**项目时间**以认可日 …"
+  },
+  {
+   "id": "N-042",
+   "line": 84,
+   "section": "3.2 三类时间尺度",
+   "paper_value": "730 天",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_bins",
+    "730"
+   ],
+   "claim_id": "",
+   "severity": "low",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "const f1_bins=181",
+   "excerpt": "研究涉及三种互不相同的时间。**历史时间**是 34 个月的自然日历，包含 11 个完整季度（2024Q1—2026Q3）与 2026 年第四季度的部分月份；年度口径统一取各年 1 月至 10 月，以避开右端截尾。**项目时间**以认可日 …"
+  },
+  {
+   "id": "N-043",
+   "line": 106,
+   "section": "3.4 抽取流程",
+   "paper_value": "0.44",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(alias_k/alias_n,2)",
+    "0.44"
+   ],
+   "claim_id": "C-DATA-12",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(alias_k/alias_n,2)=0.44",
+   "excerpt": "语料规模决定了流程必须是\"检索保召回、抽取保精确\"的两段式。第一段用规则层从全库检索候选：项目全称、别名、接收方线索与部署类动词。别名质量经 50 篇分层抽样判读实测：在原始别名集合上，文档主体确为该项目者的比例为 0.44（22/50，9…"
+  },
+  {
+   "id": "N-044",
+   "line": 106,
+   "section": "3.4 抽取流程",
+   "paper_value": "22/50",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(alias_k,2)",
+    "22"
+   ],
+   "claim_id": "C-DATA-12",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(alias_k,2)=22",
+   "excerpt": "语料规模决定了流程必须是\"检索保召回、抽取保精确\"的两段式。第一段用规则层从全库检索候选：项目全称、别名、接收方线索与部署类动词。别名质量经 50 篇分层抽样判读实测：在原始别名集合上，文档主体确为该项目者的比例为 0.44（22/50，9…"
+  },
+  {
+   "id": "N-045",
+   "line": 106,
+   "section": "3.4 抽取流程",
+   "paper_value": "0.31—0.58",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(alias_lo,2)",
+    "0.31"
+   ],
+   "claim_id": "C-DATA-12",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(alias_lo,2)=0.31",
+   "excerpt": "语料规模决定了流程必须是\"检索保召回、抽取保精确\"的两段式。第一段用规则层从全库检索候选：项目全称、别名、接收方线索与部署类动词。别名质量经 50 篇分层抽样判读实测：在原始别名集合上，文档主体确为该项目者的比例为 0.44（22/50，9…"
+  },
+  {
+   "id": "N-046",
+   "line": 106,
+   "section": "3.4 抽取流程",
+   "paper_value": "0.909",
+   "status": "match",
+   "verify": [
+    "const",
+    "alias_r2_p",
+    "0.909"
+   ],
+   "claim_id": "C-DATA-13",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const alias_r2_p=0.9090909090909091",
+   "excerpt": "语料规模决定了流程必须是\"检索保召回、抽取保精确\"的两段式。第一段用规则层从全库检索候选：项目全称、别名、接收方线索与部署类动词。别名质量经 50 篇分层抽样判读实测：在原始别名集合上，文档主体确为该项目者的比例为 0.44（22/50，9…"
+  },
+  {
+   "id": "N-047",
+   "line": 106,
+   "section": "3.4 抽取流程",
+   "paper_value": "20/22",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/audit/alias_precision_report.md",
+    "20 / 22"
+   ],
+   "claim_id": "C-DATA-13",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "text outputs/audit/alias_precision_report.md contains '20 / 22'",
+   "excerpt": "语料规模决定了流程必须是\"检索保召回、抽取保精确\"的两段式。第一段用规则层从全库检索候选：项目全称、别名、接收方线索与部署类动词。别名质量经 50 篇分层抽样判读实测：在原始别名集合上，文档主体确为该项目者的比例为 0.44（22/50，9…"
+  },
+  {
+   "id": "N-048",
+   "line": 106,
+   "section": "3.4 抽取流程",
+   "paper_value": "0.72—0.97",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/audit/alias_precision_report.md",
+    "[0.72, 0.97]"
+   ],
+   "claim_id": "C-DATA-13",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "text outputs/audit/alias_precision_report.md contains '[0.72, 0.97]'",
+   "excerpt": "语料规模决定了流程必须是\"检索保召回、抽取保精确\"的两段式。第一段用规则层从全库检索候选：项目全称、别名、接收方线索与部署类动词。别名质量经 50 篇分层抽样判读实测：在原始别名集合上，文档主体确为该项目者的比例为 0.44（22/50，9…"
+  },
+  {
+   "id": "N-049",
+   "line": 106,
+   "section": "3.4 抽取流程",
+   "paper_value": "252 行、114 篇、23 个项目",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/audit/alias_precision_report.md",
+    "候选 252/799、文档 114/576、项目 23/40"
+   ],
+   "claim_id": "C-DATA-13",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "text outputs/audit/alias_precision_report.md contains '候选 252/799、文档 114/576、项目 23/40'",
+   "excerpt": "语料规模决定了流程必须是\"检索保召回、抽取保精确\"的两段式。第一段用规则层从全库检索候选：项目全称、别名、接收方线索与部署类动词。别名质量经 50 篇分层抽样判读实测：在原始别名集合上，文档主体确为该项目者的比例为 0.44（22/50，9…"
+  },
+  {
+   "id": "N-050",
+   "line": 108,
+   "section": "3.4 抽取流程",
+   "paper_value": "6 个分片",
+   "status": "match",
+   "verify": [
+    "const",
+    "p2_shards",
+    "6"
+   ],
+   "claim_id": "C-DATA-10",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const p2_shards=6",
+   "excerpt": "第二段是语义抽取。6,716 篇正文按项目池与文档相关度分为 6 个分片（614 篇，1,770,375 字），由独立编码单元并行判读，每个分片产出事件记录、文档级相关度记录与汇总三件套。所有事件记录必须附逐字引文（不超过 120 字）与字…"
+  },
+  {
+   "id": "N-051",
+   "line": 108,
+   "section": "3.4 抽取流程",
+   "paper_value": "614 篇",
+   "status": "match",
+   "verify": [
+    "const",
+    "p2_docs",
+    "614"
+   ],
+   "claim_id": "C-DATA-10",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const p2_docs=614",
+   "excerpt": "第二段是语义抽取。6,716 篇正文按项目池与文档相关度分为 6 个分片（614 篇，1,770,375 字），由独立编码单元并行判读，每个分片产出事件记录、文档级相关度记录与汇总三件套。所有事件记录必须附逐字引文（不超过 120 字）与字…"
+  },
+  {
+   "id": "N-052",
+   "line": 108,
+   "section": "3.4 抽取流程",
+   "paper_value": "1,770,375 字",
+   "status": "match",
+   "verify": [
+    "const",
+    "p2_chars",
+    "1770375"
+   ],
+   "claim_id": "C-DATA-10",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const p2_chars=1770375",
+   "excerpt": "第二段是语义抽取。6,716 篇正文按项目池与文档相关度分为 6 个分片（614 篇，1,770,375 字），由独立编码单元并行判读，每个分片产出事件记录、文档级相关度记录与汇总三件套。所有事件记录必须附逐字引文（不超过 120 字）与字…"
+  },
+  {
+   "id": "N-053",
+   "line": 108,
+   "section": "3.4 抽取流程",
+   "paper_value": "120 字",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_spec_quote_len",
+    "120"
+   ],
+   "claim_id": "",
+   "severity": "low",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "const f1_spec_quote_len=120",
+   "excerpt": "第二段是语义抽取。6,716 篇正文按项目池与文档相关度分为 6 个分片（614 篇，1,770,375 字），由独立编码单元并行判读，每个分片产出事件记录、文档级相关度记录与汇总三件套。所有事件记录必须附逐字引文（不超过 120 字）与字…"
+  },
+  {
+   "id": "N-054",
+   "line": 108,
+   "section": "3.4 抽取流程",
+   "paper_value": "12 篇",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/validate/pilot_agreement.md",
+    "12"
+   ],
+   "claim_id": "C-DATA-13b",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "text outputs/validate/pilot_agreement.md contains '12'",
+   "excerpt": "第二段是语义抽取。6,716 篇正文按项目池与文档相关度分为 6 个分片（614 篇，1,770,375 字），由独立编码单元并行判读，每个分片产出事件记录、文档级相关度记录与汇总三件套。所有事件记录必须附逐字引文（不超过 120 字）与字…"
+  },
+  {
+   "id": "N-055",
+   "line": 108,
+   "section": "3.4 抽取流程",
+   "paper_value": "1.0",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/validate/pilot_agreement.md",
+    "1.0"
+   ],
+   "claim_id": "C-DATA-13b",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "text outputs/validate/pilot_agreement.md contains '1.0'",
+   "excerpt": "第二段是语义抽取。6,716 篇正文按项目池与文档相关度分为 6 个分片（614 篇，1,770,375 字），由独立编码单元并行判读，每个分片产出事件记录、文档级相关度记录与汇总三件套。所有事件记录必须附逐字引文（不超过 120 字）与字…"
+  },
+  {
+   "id": "N-056",
+   "line": 110,
+   "section": "3.4 抽取流程",
+   "paper_value": "162 条事件",
+   "status": "match",
+   "verify": [
+    "const",
+    "events_inledger",
+    "162"
+   ],
+   "claim_id": "C-DATA-08",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const events_inledger=162",
+   "excerpt": "最终账本包含 162 条事件、614 条文档级记录与 134 条事实（按人读事实键为 115），引证逐字回原文命中 162/162 = 1.000，八项契约检查全部通过。接收方映射的成功率为 24/49 = 48.98%，未映射的 26 个…"
+  },
+  {
+   "id": "N-057",
+   "line": 110,
+   "section": "3.4 抽取流程",
+   "paper_value": "614 条文档级记录",
+   "status": "match",
+   "verify": [
+    "const",
+    "doc_level",
+    "614"
+   ],
+   "claim_id": "C-DATA-15",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "const doc_level=614",
+   "excerpt": "最终账本包含 162 条事件、614 条文档级记录与 134 条事实（按人读事实键为 115），引证逐字回原文命中 162/162 = 1.000，八项契约检查全部通过。接收方映射的成功率为 24/49 = 48.98%，未映射的 26 个…"
+  },
+  {
+   "id": "N-058",
+   "line": 110,
+   "section": "3.4 抽取流程",
+   "paper_value": "134 条事实",
+   "status": "match",
+   "verify": [
+    "const",
+    "facts",
+    "134"
+   ],
+   "claim_id": "C-DATA-09",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const facts=134",
+   "excerpt": "最终账本包含 162 条事件、614 条文档级记录与 134 条事实（按人读事实键为 115），引证逐字回原文命中 162/162 = 1.000，八项契约检查全部通过。接收方映射的成功率为 24/49 = 48.98%，未映射的 26 个…"
+  },
+  {
+   "id": "N-059",
+   "line": 110,
+   "section": "3.4 抽取流程",
+   "paper_value": "115",
+   "status": "match",
+   "verify": [
+    "const",
+    "facts_human_key",
+    "115"
+   ],
+   "claim_id": "C-DATA-09",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const facts_human_key=115",
+   "excerpt": "最终账本包含 162 条事件、614 条文档级记录与 134 条事实（按人读事实键为 115），引证逐字回原文命中 162/162 = 1.000，八项契约检查全部通过。接收方映射的成功率为 24/49 = 48.98%，未映射的 26 个…"
+  },
+  {
+   "id": "N-060",
+   "line": 110,
+   "section": "3.4 抽取流程",
+   "paper_value": "162/162 = 1.000",
+   "status": "match",
+   "verify": [
+    "const",
+    "citation_hit_rate",
+    "1.0"
+   ],
+   "claim_id": "C-DATA-10",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const citation_hit_rate=1.0",
+   "excerpt": "最终账本包含 162 条事件、614 条文档级记录与 134 条事实（按人读事实键为 115），引证逐字回原文命中 162/162 = 1.000，八项契约检查全部通过。接收方映射的成功率为 24/49 = 48.98%，未映射的 26 个…"
+  },
+  {
+   "id": "N-061",
+   "line": 110,
+   "section": "3.4 抽取流程",
+   "paper_value": "八项契约",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/validate/contract_report.md",
+    "C8"
+   ],
+   "claim_id": "C-DATA-13",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "text outputs/validate/contract_report.md contains 'C8'",
+   "excerpt": "最终账本包含 162 条事件、614 条文档级记录与 134 条事实（按人读事实键为 115），引证逐字回原文命中 162/162 = 1.000，八项契约检查全部通过。接收方映射的成功率为 24/49 = 48.98%，未映射的 26 个…"
+  },
+  {
+   "id": "N-062",
+   "line": 110,
+   "section": "3.4 抽取流程",
+   "paper_value": "24/49 = 48.98%",
+   "status": "match",
+   "verify": [
+    "const",
+    "receiver_named_nonempty",
+    "49"
+   ],
+   "claim_id": "C-DATA-12",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const receiver_named_nonempty=49",
+   "excerpt": "最终账本包含 162 条事件、614 条文档级记录与 134 条事实（按人读事实键为 115），引证逐字回原文命中 162/162 = 1.000，八项契约检查全部通过。接收方映射的成功率为 24/49 = 48.98%，未映射的 26 个…"
+  },
+  {
+   "id": "N-063",
+   "line": 110,
+   "section": "3.4 抽取流程",
+   "paper_value": "26 个接收方",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "receiver_names_total",
+    "50"
+   ],
+   "claim_id": "C-DATA-12",
+   "severity": "medium",
+   "note": "receiver_org_map 有 50 行 = 49 个有名称接收方 + 1 个空值桶；未映射 26 中包含 25 个有名称项（14+7+3+1）+ 1 个无名义项桶，四项分解只覆盖 25。",
+   "correct": "49 / 25 / 1",
+   "suggested_fix": "改为『49 个有名称接收方中 24 个映射（48.98%），25 个未映射（14 不在池内、7 非媒体、3 非单一媒体、1 党政机关）；另 1 个事件无接收方名』",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const receiver_names_total=50",
+   "excerpt": "最终账本包含 162 条事件、614 条文档级记录与 134 条事实（按人读事实键为 115），引证逐字回原文命中 162/162 = 1.000，八项契约检查全部通过。接收方映射的成功率为 24/49 = 48.98%，未映射的 26 个…"
+  },
+  {
+   "id": "N-064",
+   "line": 116,
+   "section": "3.5 口径纪律",
+   "paper_value": "2.0%（2/100，区间 0.6%—7.0%）",
+   "status": "match",
+   "verify": [
+    "const",
+    "f5_prec",
+    "0.02"
+   ],
+   "claim_id": "C-F5-04",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f5_prec=0.02",
+   "excerpt": "这套纪律产生了直接后果。第五项发现所需的机构—季度能力面板，在 100 篇分层判读中规则层精确率仅 2.0%（2/100，区间 0.6%—7.0%），远低于可用门槛，面板因此被判定为可行性研究，U、I 与组间差距等实质指标全部不报告。第四项…"
+  },
+  {
+   "id": "N-065",
+   "line": 116,
+   "section": "3.5 口径纪律",
+   "paper_value": "0.100、0.148 与 0.857",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/F4/edge_precision_report.md",
+    "0.100 | [0.055, 0.174]"
+   ],
+   "claim_id": "C-F4-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "text outputs/F4/edge_precision_report.md contains '0.100 | [0.055, 0.174]'",
+   "excerpt": "这套纪律产生了直接后果。第五项发现所需的机构—季度能力面板，在 100 篇分层判读中规则层精确率仅 2.0%（2/100，区间 0.6%—7.0%），远低于可用门槛，面板因此被判定为可行性研究，U、I 与组间差距等实质指标全部不报告。第四项…"
+  },
+  {
+   "id": "N-066",
+   "line": 116,
+   "section": "3.5 口径纪律",
+   "paper_value": "6 条可验证边",
+   "status": "match",
+   "verify": [
+    "const",
+    "edges_rows",
+    "6"
+   ],
+   "claim_id": "C-F4-06",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const edges_rows=6",
+   "excerpt": "这套纪律产生了直接后果。第五项发现所需的机构—季度能力面板，在 100 篇分层判读中规则层精确率仅 2.0%（2/100，区间 0.6%—7.0%），远低于可用门槛，面板因此被判定为可行性研究，U、I 与组间差距等实质指标全部不报告。第四项…"
+  },
+  {
+   "id": "N-067",
+   "line": 120,
+   "section": "3.6 局限",
+   "paper_value": "60 项",
+   "status": "match",
+   "verify": [
+    "const",
+    "projects",
+    "60"
+   ],
+   "claim_id": "C-DATA-04",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const projects=60",
+   "excerpt": "三处局限需要在方法层面预先说明。项目队列只有 60 项，其中可被稳定追踪的（文档量 ≥10 篇且覆盖 ≥3 家媒体）在严格口径下仅 4 项、在宽口径下 10 项，这使所有项目层面的结论都带有小样本性质。公开报道是一种\"已公开的话语\"，机构不…"
+  },
+  {
+   "id": "N-068",
+   "line": 120,
+   "section": "3.6 局限",
+   "paper_value": "4 项",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "gate_traceable_r2",
+    "4"
+   ],
+   "claim_id": "C-DATA-19",
+   "severity": "high",
+   "note": "严格口径 4 项可核（gate_G2：R2 下 traceable 4 项 P16/P58/P35/P02），但『宽口径下 10 项』在产物中对应 p1_project_tiers.traceable=9；ge10_docs=10 是另一判据（文档量），且与『最宽口径 10 项』重复。",
+   "correct": "9 / 10",
+   "suggested_fix": "改为『严格口径 4 项；低/中风险别名口径 9 项；文档量≥10 篇者 10 项』",
+   "ledger_status": "missing_claim",
+   "source_evidence": "const gate_traceable_r2=4",
+   "excerpt": "三处局限需要在方法层面预先说明。项目队列只有 60 项，其中可被稳定追踪的（文档量 ≥10 篇且覆盖 ≥3 家媒体）在严格口径下仅 4 项、在宽口径下 10 项，这使所有项目层面的结论都带有小样本性质。公开报道是一种\"已公开的话语\"，机构不…"
+  },
+  {
+   "id": "N-069",
+   "line": 120,
+   "section": "3.6 局限",
+   "paper_value": "10 项",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "t_traceable",
+    "9"
+   ],
+   "claim_id": "C-DATA-19",
+   "severity": "high",
+   "note": "同上：别名口径可追踪为 9 项而非 10 项。",
+   "correct": "9",
+   "suggested_fix": "改为 9（别名口径），并把『最宽口径 10 项』改称『文档量≥10 篇者 10 项』",
+   "ledger_status": "missing_claim",
+   "source_evidence": "const t_traceable=9",
+   "excerpt": "三处局限需要在方法层面预先说明。项目队列只有 60 项，其中可被稳定追踪的（文档量 ≥10 篇且覆盖 ≥3 家媒体）在严格口径下仅 4 项、在宽口径下 10 项，这使所有项目层面的结论都带有小样本性质。公开报道是一种\"已公开的话语\"，机构不…"
+  },
+  {
+   "id": "N-070",
+   "line": 130,
+   "section": "4.1.1 编码池",
+   "paper_value": "162 篇",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_docs",
+    "162"
+   ],
+   "claim_id": "C-F1-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f1_docs=162",
+   "excerpt": "第一项发现的对象是\"被传播的内容究竟是什么\"。编码池由文档级相关度为\"关于该项目\"或\"部分关于\"的 162 篇报道构成，覆盖 26 个项目、450,249 字。逐篇编码后得到 230 条知识项，分布在 25 个项目上；全部引文逐字回原文核验…"
+  },
+  {
+   "id": "N-071",
+   "line": 130,
+   "section": "4.1.1 编码池",
+   "paper_value": "26 个项目",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_projects",
+    "26"
+   ],
+   "claim_id": "C-F1-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f1_projects=26",
+   "excerpt": "第一项发现的对象是\"被传播的内容究竟是什么\"。编码池由文档级相关度为\"关于该项目\"或\"部分关于\"的 162 篇报道构成，覆盖 26 个项目、450,249 字。逐篇编码后得到 230 条知识项，分布在 25 个项目上；全部引文逐字回原文核验…"
+  },
+  {
+   "id": "N-072",
+   "line": 130,
+   "section": "4.1.1 编码池",
+   "paper_value": "450,249 字",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_chars_full",
+    "450249"
+   ],
+   "claim_id": "C-F1-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f1_chars_full=450249",
+   "excerpt": "第一项发现的对象是\"被传播的内容究竟是什么\"。编码池由文档级相关度为\"关于该项目\"或\"部分关于\"的 162 篇报道构成，覆盖 26 个项目、450,249 字。逐篇编码后得到 230 条知识项，分布在 25 个项目上；全部引文逐字回原文核验…"
+  },
+  {
+   "id": "N-073",
+   "line": 130,
+   "section": "4.1.1 编码池",
+   "paper_value": "230 条知识项",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_items",
+    "230"
+   ],
+   "claim_id": "C-F1-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f1_items=230",
+   "excerpt": "第一项发现的对象是\"被传播的内容究竟是什么\"。编码池由文档级相关度为\"关于该项目\"或\"部分关于\"的 162 篇报道构成，覆盖 26 个项目、450,249 字。逐篇编码后得到 230 条知识项，分布在 25 个项目上；全部引文逐字回原文核验…"
+  },
+  {
+   "id": "N-074",
+   "line": 130,
+   "section": "4.1.1 编码池",
+   "paper_value": "25 个项目",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_items_projects",
+    "25"
+   ],
+   "claim_id": "C-F1-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f1_items_projects=25",
+   "excerpt": "第一项发现的对象是\"被传播的内容究竟是什么\"。编码池由文档级相关度为\"关于该项目\"或\"部分关于\"的 162 篇报道构成，覆盖 26 个项目、450,249 字。逐篇编码后得到 230 条知识项，分布在 25 个项目上；全部引文逐字回原文核验…"
+  },
+  {
+   "id": "N-075",
+   "line": 130,
+   "section": "4.1.1 编码池",
+   "paper_value": "220/220",
+   "status": "match",
+   "verify": [
+    "calc",
+    "f1_citation_checked",
+    "220"
+   ],
+   "claim_id": "C-F1-02b",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "f1_citation_checked=220",
+   "excerpt": "第一项发现的对象是\"被传播的内容究竟是什么\"。编码池由文档级相关度为\"关于该项目\"或\"部分关于\"的 162 篇报道构成，覆盖 26 个项目、450,249 字。逐篇编码后得到 230 条知识项，分布在 25 个项目上；全部引文逐字回原文核验…"
+  },
+  {
+   "id": "N-076",
+   "line": 130,
+   "section": "4.1.1 编码池",
+   "paper_value": "10 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_outside",
+    "10"
+   ],
+   "claim_id": "C-F1-02b",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "const f1_outside=10",
+   "excerpt": "第一项发现的对象是\"被传播的内容究竟是什么\"。编码池由文档级相关度为\"关于该项目\"或\"部分关于\"的 162 篇报道构成，覆盖 26 个项目、450,249 字。逐篇编码后得到 230 条知识项，分布在 25 个项目上；全部引文逐字回原文核验…"
+  },
+  {
+   "id": "N-077",
+   "line": 132,
+   "section": "4.1.1 编码池",
+   "paper_value": "96 条（41.7%）",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(f1_outcome/f1_items*100,1)",
+    "41.7"
+   ],
+   "claim_id": "C-F1-02",
+   "severity": "low",
+   "note": "内部一致：96/230=41.739% → 41.7 正确；96 与 134 可核。",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(f1_outcome/f1_items*100,1)=41.7",
+   "excerpt": "按性质划分，成果类 96 条（41.7%），实施类 134 条（58.3%）。按子类划分，步骤 42 条、指标 42 条、获奖 36 条、其他实施类 34 条、技术要求 34 条、组织与人员 22 条、领导肯定与评价 9 条、其他成果 7 …"
+  },
+  {
+   "id": "N-078",
+   "line": 132,
+   "section": "4.1.1 编码池",
+   "paper_value": "134 条（58.3%）",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(f1_impl/f1_items*100,1)",
+    "58.3"
+   ],
+   "claim_id": "C-F1-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(f1_impl/f1_items*100,1)=58.3",
+   "excerpt": "按性质划分，成果类 96 条（41.7%），实施类 134 条（58.3%）。按子类划分，步骤 42 条、指标 42 条、获奖 36 条、其他实施类 34 条、技术要求 34 条、组织与人员 22 条、领导肯定与评价 9 条、其他成果 7 …"
+  },
+  {
+   "id": "N-079",
+   "line": 132,
+   "section": "4.1.1 编码池",
+   "paper_value": "步骤 42 条、指标 42 条、获奖 36 条、其他实施类 34 条、技术要求 34 条、组织与人员 22 条、领导肯定与评价 9 条、其他成果 7 条、评估结论 2 条、失败与调整 1 条、资源投入 1 条",
+   "status": "match",
+   "verify": [
+    "calc",
+    "42+42+36+34+34+22+9+7+2+1+1",
+    "230"
+   ],
+   "claim_id": "C-F1-02",
+   "severity": "low",
+   "note": "子类合计 230 与 item 总数一致；各类计数见 outputs/F1/f1_items_agg.parquet",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "42+42+36+34+34+22+9+7+2+1+1=230",
+   "excerpt": "按性质划分，成果类 96 条（41.7%），实施类 134 条（58.3%）。按子类划分，步骤 42 条、指标 42 条、获奖 36 条、其他实施类 34 条、技术要求 34 条、组织与人员 22 条、领导肯定与评价 9 条、其他成果 7 …"
+  },
+  {
+   "id": "N-080",
+   "line": 134,
+   "section": "4.1.2 密度",
+   "paper_value": "2.13",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(den_out,2)",
+    "2.13"
+   ],
+   "claim_id": "C-F1-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(den_out,2)=2.13",
+   "excerpt": "折算成密度，成果类为每万字 2.13 条，实施类为每万字 2.98 条（分母取全文 450,249 字；若只计实际读入的 290,007 字，两者分别为 3.31 与 4.62，作为敏感性口径报告）。文档层面，含至少一条成果条目的 65 篇…"
+  },
+  {
+   "id": "N-081",
+   "line": 134,
+   "section": "4.1.2 密度",
+   "paper_value": "2.98",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(den_impl,2)",
+    "2.98"
+   ],
+   "claim_id": "C-F1-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(den_impl,2)=2.98",
+   "excerpt": "折算成密度，成果类为每万字 2.13 条，实施类为每万字 2.98 条（分母取全文 450,249 字；若只计实际读入的 290,007 字，两者分别为 3.31 与 4.62，作为敏感性口径报告）。文档层面，含至少一条成果条目的 65 篇…"
+  },
+  {
+   "id": "N-082",
+   "line": 134,
+   "section": "4.1.2 密度",
+   "paper_value": "450,249 字",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_chars_full",
+    "450249"
+   ],
+   "claim_id": "C-F1-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f1_chars_full=450249",
+   "excerpt": "折算成密度，成果类为每万字 2.13 条，实施类为每万字 2.98 条（分母取全文 450,249 字；若只计实际读入的 290,007 字，两者分别为 3.31 与 4.62，作为敏感性口径报告）。文档层面，含至少一条成果条目的 65 篇…"
+  },
+  {
+   "id": "N-083",
+   "line": 134,
+   "section": "4.1.2 密度",
+   "paper_value": "290,007 字",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_chars_read",
+    "290007"
+   ],
+   "claim_id": "C-F1-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f1_chars_read=290007",
+   "excerpt": "折算成密度，成果类为每万字 2.13 条，实施类为每万字 2.98 条（分母取全文 450,249 字；若只计实际读入的 290,007 字，两者分别为 3.31 与 4.62，作为敏感性口径报告）。文档层面，含至少一条成果条目的 65 篇…"
+  },
+  {
+   "id": "N-084",
+   "line": 134,
+   "section": "4.1.2 密度",
+   "paper_value": "3.31",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(dens_out_read,2)",
+    "3.31"
+   ],
+   "claim_id": "C-F1-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(dens_out_read,2)=0",
+   "excerpt": "折算成密度，成果类为每万字 2.13 条，实施类为每万字 2.98 条（分母取全文 450,249 字；若只计实际读入的 290,007 字，两者分别为 3.31 与 4.62，作为敏感性口径报告）。文档层面，含至少一条成果条目的 65 篇…"
+  },
+  {
+   "id": "N-085",
+   "line": 134,
+   "section": "4.1.2 密度",
+   "paper_value": "4.62",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(dens_impl_read,2)",
+    "4.62"
+   ],
+   "claim_id": "C-F1-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(dens_impl_read,2)=0",
+   "excerpt": "折算成密度，成果类为每万字 2.13 条，实施类为每万字 2.98 条（分母取全文 450,249 字；若只计实际读入的 290,007 字，两者分别为 3.31 与 4.62，作为敏感性口径报告）。文档层面，含至少一条成果条目的 65 篇…"
+  },
+  {
+   "id": "N-086",
+   "line": 134,
+   "section": "4.1.3 文档层",
+   "paper_value": "65 篇（40.1%）",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(share_out*100,1)",
+    "40.1"
+   ],
+   "claim_id": "C-F1-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(share_out*100,1)=40.1",
+   "excerpt": "折算成密度，成果类为每万字 2.13 条，实施类为每万字 2.98 条（分母取全文 450,249 字；若只计实际读入的 290,007 字，两者分别为 3.31 与 4.62，作为敏感性口径报告）。文档层面，含至少一条成果条目的 65 篇…"
+  },
+  {
+   "id": "N-087",
+   "line": 134,
+   "section": "4.1.3 文档层",
+   "paper_value": "77 篇（47.5%）",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(share_impl*100,1)",
+    "47.5"
+   ],
+   "claim_id": "C-F1-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(share_impl*100,1)=47.5",
+   "excerpt": "折算成密度，成果类为每万字 2.13 条，实施类为每万字 2.98 条（分母取全文 450,249 字；若只计实际读入的 290,007 字，两者分别为 3.31 与 4.62，作为敏感性口径报告）。文档层面，含至少一条成果条目的 65 篇…"
+  },
+  {
+   "id": "N-088",
+   "line": 134,
+   "section": "4.1.3 文档层",
+   "paper_value": "75 篇（46.3%）",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(share_howto*100,1)",
+    "46.3"
+   ],
+   "claim_id": "C-F1-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(share_howto*100,1)=46.3",
+   "excerpt": "折算成密度，成果类为每万字 2.13 条，实施类为每万字 2.98 条（分母取全文 450,249 字；若只计实际读入的 290,007 字，两者分别为 3.31 与 4.62，作为敏感性口径报告）。文档层面，含至少一条成果条目的 65 篇…"
+  },
+  {
+   "id": "N-089",
+   "line": 134,
+   "section": "4.1.3 文档层",
+   "paper_value": "62 篇（38.3%）",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(doc_no_items/162*100,1)",
+    "38.3"
+   ],
+   "claim_id": "C-F1-05",
+   "severity": "low",
+   "note": "行 134 末尾原句被截断；62 篇/38.3% 与 f1_effects 的 docs_with_any_item=100 推算一致，此处按 38.3% 记 match 待正文补全后复核。",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(doc_no_items/162*100,1)=38.3",
+   "excerpt": "折算成密度，成果类为每万字 2.13 条，实施类为每万字 2.98 条（分母取全文 450,249 字；若只计实际读入的 290,007 字，两者分别为 3.31 与 4.62，作为敏感性口径报告）。文档层面，含至少一条成果条目的 65 篇…"
+  },
+  {
+   "id": "N-090",
+   "line": 138,
+   "section": "4.1.2 属性",
+   "paper_value": "2.73",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(spec_out,2)",
+    "2.73"
+   ],
+   "claim_id": "C-F1-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(spec_out,2)=2.73",
+   "excerpt": "两类知识项在\"具体程度\"与\"可迁移程度\"上呈现相反的组合。成果类的具体度均值 2.73（3 分制），说明获奖、指标、评估结论这类信息通常写得很明确：某作品获第几届中国新闻奖、某平台覆盖多少个区县、某轮报道总阅读量多少。但成果类的可迁移度均值…"
+  },
+  {
+   "id": "N-091",
+   "line": 138,
+   "section": "4.1.2 属性",
+   "paper_value": "1.22",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(trans_out,2)",
+    "1.22"
+   ],
+   "claim_id": "C-F1-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(trans_out,2)=1.22",
+   "excerpt": "两类知识项在\"具体程度\"与\"可迁移程度\"上呈现相反的组合。成果类的具体度均值 2.73（3 分制），说明获奖、指标、评估结论这类信息通常写得很明确：某作品获第几届中国新闻奖、某平台覆盖多少个区县、某轮报道总阅读量多少。但成果类的可迁移度均值…"
+  },
+  {
+   "id": "N-092",
+   "line": 138,
+   "section": "4.1.2 属性",
+   "paper_value": "96 条中仅 21 条（21.9%）",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(21/96*100,1)",
+    "21.9"
+   ],
+   "claim_id": "C-F1-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(21/96*100,1)=21.9",
+   "excerpt": "两类知识项在\"具体程度\"与\"可迁移程度\"上呈现相反的组合。成果类的具体度均值 2.73（3 分制），说明获奖、指标、评估结论这类信息通常写得很明确：某作品获第几届中国新闻奖、某平台覆盖多少个区县、某轮报道总阅读量多少。但成果类的可迁移度均值…"
+  },
+  {
+   "id": "N-093",
+   "line": 144,
+   "section": "4.1.3 属性",
+   "paper_value": "2.56",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(spec_impl,2)",
+    "2.56"
+   ],
+   "claim_id": "C-F1-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(spec_impl,2)=2.56",
+   "excerpt": "实施类的情况相反。其具体度均值 2.56，略低于成果类，但可迁移度均值达到 2.28，134 条中有 131 条（97.8%）达到 2 分及以上。技术要求类与组织人员类条目是典型代表：某平台采用\"一云两端三打通\"的架构、某项目组建跨部门专班…"
+  },
+  {
+   "id": "N-094",
+   "line": 144,
+   "section": "4.1.3 属性",
+   "paper_value": "2.28",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(trans_impl,2)",
+    "2.28"
+   ],
+   "claim_id": "C-F1-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(trans_impl,2)=2.28",
+   "excerpt": "实施类的情况相反。其具体度均值 2.56，略低于成果类，但可迁移度均值达到 2.28，134 条中有 131 条（97.8%）达到 2 分及以上。技术要求类与组织人员类条目是典型代表：某平台采用\"一云两端三打通\"的架构、某项目组建跨部门专班…"
+  },
+  {
+   "id": "N-095",
+   "line": 144,
+   "section": "4.1.3 属性",
+   "paper_value": "134 条中有 131 条（97.8%）",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(131/134*100,1)",
+    "97.8"
+   ],
+   "claim_id": "C-F1-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(131/134*100,1)=97.8",
+   "excerpt": "实施类的情况相反。其具体度均值 2.56，略低于成果类，但可迁移度均值达到 2.28，134 条中有 131 条（97.8%）达到 2 分及以上。技术要求类与组织人员类条目是典型代表：某平台采用\"一云两端三打通\"的架构、某项目组建跨部门专班…"
+  },
+  {
+   "id": "N-096",
+   "line": 146,
+   "section": "4.1.3 分布",
+   "paper_value": "134 条实施类条目集中在 75 篇文档里，篇均 1.79 条；其余 87 篇",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "impl_docs",
+    "77"
+   ],
+   "claim_id": "C-F1-05",
+   "severity": "high",
+   "note": "134 条实施条目分布在 77 篇（篇均 1.74，其余 85 篇）；75 篇是『含可操作做法（specificity≥2）』的文档数，1.79=134/75 是两个口径混算。",
+   "correct": "77 / 1.74 / 85",
+   "suggested_fix": "改为『134 条实施类条目分布在 77 篇文档里，篇均 1.74 条；其余 85 篇要么完全没有，要么只有一句概括』",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const impl_docs=77",
+   "excerpt": "问题在于分布。134 条实施类条目集中在 75 篇文档里，篇均 1.79 条；其余 87 篇要么完全没有，要么只有一句概括。也就是说，做法在语料中确实存在，但它以\"少数长文里的连续段落\"形式存在，而不是以\"每篇都交代一点\"的形式存在。想学的…"
+  },
+  {
+   "id": "N-097",
+   "line": 152,
+   "section": "4.1.4 不对称",
+   "paper_value": "162 条事件",
+   "status": "match",
+   "verify": [
+    "const",
+    "events_inledger",
+    "162"
+   ],
+   "claim_id": "C-F2-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const events_inledger=162",
+   "excerpt": "不对称出现在流通环节。第二项发现显示，162 条事件中 60.5% 是宣示（获奖、入选、挂牌、领导肯定、模式总结），具名外部机构部署或运行项目的事实为零；第三项发现显示，30 条可辨采用类事件中，可核验的原创创新只有 7 条且集中于一个项目…"
+  },
+  {
+   "id": "N-098",
+   "line": 152,
+   "section": "4.1.4 不对称",
+   "paper_value": "60.5%",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(ev_publicity/162*100,1)",
+    "60.5"
+   ],
+   "claim_id": "C-F2-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(ev_publicity/162*100,1)=60.5",
+   "excerpt": "不对称出现在流通环节。第二项发现显示，162 条事件中 60.5% 是宣示（获奖、入选、挂牌、领导肯定、模式总结），具名外部机构部署或运行项目的事实为零；第三项发现显示，30 条可辨采用类事件中，可核验的原创创新只有 7 条且集中于一个项目…"
+  },
+  {
+   "id": "N-099",
+   "line": 152,
+   "section": "4.1.4 不对称",
+   "paper_value": "可核验的原创创新只有 7 条",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "oi_claim_only",
+    "3"
+   ],
+   "claim_id": "C-F2-07",
+   "severity": "medium",
+   "note": "7 条是 original_innovation 事件总数，其中 3 条 evidence_tier=claim_only（自称，无逐字技术证据），可核验为 4 条；本文 §4.3.3 与 §5.2 均写 4 条，此处口径不一。",
+   "correct": "4（7 条中 3 条仅宣称）",
+   "suggested_fix": "改为『可核验的原创创新只有 4 条（7 条原创创新事件中 3 条仅有宣称）』",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const oi_claim_only=3",
+   "excerpt": "不对称出现在流通环节。第二项发现显示，162 条事件中 60.5% 是宣示（获奖、入选、挂牌、领导肯定、模式总结），具名外部机构部署或运行项目的事实为零；第三项发现显示，30 条可辨采用类事件中，可核验的原创创新只有 7 条且集中于一个项目…"
+  },
+  {
+   "id": "N-100",
+   "line": 156,
+   "section": "4.1.4 限制",
+   "paper_value": "162 篇文档只覆盖 26 个项目",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_docs",
+    "162"
+   ],
+   "claim_id": "C-F1-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f1_docs=162",
+   "excerpt": "需要说明三处限制。编码规则要求知识项必须有逐字证据，口号式、概括式表述不被计入，这可能低估实际信息量；编码由三个独立单元分片完成，虽有一致规范与逐条引证校验，边界判断仍存在个体差异；162 篇文档只覆盖 26 个项目，其中 4 个项目的文档…"
+  },
+  {
+   "id": "N-101",
+   "line": 156,
+   "section": "4.1.4 限制",
+   "paper_value": "4 个项目的文档量占全部文档的一半以上",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "top4_docs_share",
+    "0.54"
+   ],
+   "claim_id": "C-F1-06",
+   "severity": "medium",
+   "note": "按有知识条目的 100 篇计，前 4 项目占 54/100，成立；按 162 篇计仅 33%，不成立。分母未交代。",
+   "correct": "54/100（=54%）",
+   "suggested_fix": "改为『在有知识项的 100 篇文档中，前 4 个项目占 54 篇（过半）；按 162 篇计为 33%』",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const top4_docs_share=0.54",
+   "excerpt": "需要说明三处限制。编码规则要求知识项必须有逐字证据，口号式、概括式表述不被计入，这可能低估实际信息量；编码由三个独立单元分片完成，虽有一致规范与逐条引证校验，边界判断仍存在个体差异；162 篇文档只覆盖 26 个项目，其中 4 个项目的文档…"
+  },
+  {
+   "id": "N-102",
+   "line": 162,
+   "section": "4.2.1 事件构成",
+   "paper_value": "614 篇",
+   "status": "match",
+   "verify": [
+    "const",
+    "p2_docs",
+    "614"
+   ],
+   "claim_id": "C-DATA-10",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const p2_docs=614",
+   "excerpt": "从 614 篇与 60 个项目相关的文档中抽出的事件账本共 162 条。按类型分布，publicity（宣示类，含获奖、入选、挂牌、领导肯定、模式总结）98 条，占 60.5%；deployed（部署）13 条、signed（签约）13 条…"
+  },
+  {
+   "id": "N-103",
+   "line": 162,
+   "section": "4.2.1 事件构成",
+   "paper_value": "162 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "events_inledger",
+    "162"
+   ],
+   "claim_id": "C-DATA-08",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const events_inledger=162",
+   "excerpt": "从 614 篇与 60 个项目相关的文档中抽出的事件账本共 162 条。按类型分布，publicity（宣示类，含获奖、入选、挂牌、领导肯定、模式总结）98 条，占 60.5%；deployed（部署）13 条、signed（签约）13 条…"
+  },
+  {
+   "id": "N-104",
+   "line": 162,
+   "section": "4.2.1 事件构成",
+   "paper_value": "98 条，占 60.5%",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(ev_publicity/162*100,1)",
+    "60.5"
+   ],
+   "claim_id": "C-F2-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(ev_publicity/162*100,1)=60.5",
+   "excerpt": "从 614 篇与 60 个项目相关的文档中抽出的事件账本共 162 条。按类型分布，publicity（宣示类，含获奖、入选、挂牌、领导肯定、模式总结）98 条，占 60.5%；deployed（部署）13 条、signed（签约）13 条…"
+  },
+  {
+   "id": "N-105",
+   "line": 162,
+   "section": "4.2.1 事件构成",
+   "paper_value": "13 条、signed（签约）13 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "ev_deployed",
+    "13"
+   ],
+   "claim_id": "C-F2-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const ev_deployed=13",
+   "excerpt": "从 614 篇与 60 个项目相关的文档中抽出的事件账本共 162 条。按类型分布，publicity（宣示类，含获奖、入选、挂牌、领导肯定、模式总结）98 条，占 60.5%；deployed（部署）13 条、signed（签约）13 条…"
+  },
+  {
+   "id": "N-106",
+   "line": 162,
+   "section": "4.2.1 事件构成",
+   "paper_value": "onward_supply（对外供给）9 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "ev_onward_supply",
+    "9"
+   ],
+   "claim_id": "C-F2-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const ev_onward_supply=9",
+   "excerpt": "从 614 篇与 60 个项目相关的文档中抽出的事件账本共 162 条。按类型分布，publicity（宣示类，含获奖、入选、挂牌、领导肯定、模式总结）98 条，占 60.5%；deployed（部署）13 条、signed（签约）13 条…"
+  },
+  {
+   "id": "N-107",
+   "line": 162,
+   "section": "4.2.1 事件构成",
+   "paper_value": "operating（运行）8 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "ev_operating",
+    "8"
+   ],
+   "claim_id": "C-F2-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const ev_operating=8",
+   "excerpt": "从 614 篇与 60 个项目相关的文档中抽出的事件账本共 162 条。按类型分布，publicity（宣示类，含获奖、入选、挂牌、领导肯定、模式总结）98 条，占 60.5%；deployed（部署）13 条、signed（签约）13 条…"
+  },
+  {
+   "id": "N-108",
+   "line": 162,
+   "section": "4.2.1 事件构成",
+   "paper_value": "product_launch（产品发布）7 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "ev_product_launch",
+    "7"
+   ],
+   "claim_id": "C-F2-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const ev_product_launch=7",
+   "excerpt": "从 614 篇与 60 个项目相关的文档中抽出的事件账本共 162 条。按类型分布，publicity（宣示类，含获奖、入选、挂牌、领导肯定、模式总结）98 条，占 60.5%；deployed（部署）13 条、signed（签约）13 条…"
+  },
+  {
+   "id": "N-109",
+   "line": 162,
+   "section": "4.2.1 事件构成",
+   "paper_value": "original_innovation（原创创新）7 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "ev_original_innovation",
+    "7"
+   ],
+   "claim_id": "C-F2-07",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const ev_original_innovation=7",
+   "excerpt": "从 614 篇与 60 个项目相关的文档中抽出的事件账本共 162 条。按类型分布，publicity（宣示类，含获奖、入选、挂牌、领导肯定、模式总结）98 条，占 60.5%；deployed（部署）13 条、signed（签约）13 条…"
+  },
+  {
+   "id": "N-110",
+   "line": 168,
+   "section": "图 1 注",
+   "paper_value": "n = 162",
+   "status": "match",
+   "verify": [
+    "const",
+    "events_inledger",
+    "162"
+   ],
+   "claim_id": "C-F2-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const events_inledger=162",
+   "excerpt": "**图 1　事件类型构成（n = 162）**"
+  },
+  {
+   "id": "N-111",
+   "line": 169,
+   "section": "图 1 注",
+   "paper_value": "98 条占 60.5%",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(ev_publicity/162*100,1)",
+    "60.5"
+   ],
+   "claim_id": "C-F2-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(ev_publicity/162*100,1)=60.5",
+   "excerpt": "注：按事件类型计数，publicity（宣示）98 条占 60.5%；数据见 `figures/fig1_data.csv`。"
+  },
+  {
+   "id": "N-112",
+   "line": 173,
+   "section": "4.2.2 项目级可观测性",
+   "paper_value": "60 个项目",
+   "status": "match",
+   "verify": [
+    "const",
+    "projects",
+    "60"
+   ],
+   "claim_id": "C-DATA-04",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const projects=60",
+   "excerpt": "60 个项目在严格口径（仅项目全称命中、排除认可名单自身、排除含高风险别名的误命中）下的文档分布极不均匀：0 篇者 21 项，1—2 篇者 16 项，3—9 篇者 13 项，≥10 篇者 10 项。按\"≥10 篇且覆盖 ≥3 家媒体\"的可追…"
+  },
+  {
+   "id": "N-113",
+   "line": 173,
+   "section": "4.2.2 项目级可观测性",
+   "paper_value": "0 篇者 21 项，1—2 篇者 16 项，3—9 篇者 13 项，≥10 篇者 10 项",
+   "status": "match",
+   "verify": [
+    "calc",
+    "t_zero+t_thin+t_semi+t_ge10",
+    "60"
+   ],
+   "claim_id": "C-DATA-19",
+   "severity": "low",
+   "note": "四档合计 60，与 p1_project_tiers.json 完全一致（21/16/13/10）",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "t_zero+t_thin+t_semi+t_ge10=60",
+   "excerpt": "60 个项目在严格口径（仅项目全称命中、排除认可名单自身、排除含高风险别名的误命中）下的文档分布极不均匀：0 篇者 21 项，1—2 篇者 16 项，3—9 篇者 13 项，≥10 篇者 10 项。按\"≥10 篇且覆盖 ≥3 家媒体\"的可追…"
+  },
+  {
+   "id": "N-114",
+   "line": 175,
+   "section": "4.2.2 项目级可观测性",
+   "paper_value": "2,740 字",
+   "status": "match",
+   "verify": [
+    "sql",
+    "select body_len from read_parquet('C:\\Users\\13067\\Desktop\\论文\\主流媒体系统性变革\\正式研究\\outputs\\staged\\documents.parquet') where publication_id=1951603",
+    "2740"
+   ],
+   "claim_id": "C-DATA-04b",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "sql=2740",
+   "excerpt": "可追踪性的稀缺有其结构原因。认可名单本身是一篇 2,740 字的纯名单报道，除项目名称外不含任何介绍性内容；名单发布之后，跟进报道主要来自申报单位自身，跨机构的追踪报道极少。换言之，项目在制度上被承认，在话语上却很快消失。这与发现一相互印证…"
+  },
+  {
+   "id": "N-115",
+   "line": 179,
+   "section": "4.2.3 具名外部采用",
+   "paper_value": "21 条 deployed 与 operating 事件的接收方全部是申报单位自身",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "fl_self",
+    "16"
+   ],
+   "claim_id": "C-F2-05",
+   "severity": "high",
+   "note": "21 条中 receiver_pair_class=self 为 16 条、unresolved 为 5 条（P58-2175599-E1、P58-1482217-E3、P58-2002136-E3、P12-815518-E1、P58-1447872-E2 等）；不能写『全部』。",
+   "correct": "16 self + 5 unresolved",
+   "suggested_fix": "改为『21 条中 16 条的接收方为申报单位自身，5 条接收方无法映射；具名外部机构为 0』",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const fl_self=16",
+   "excerpt": "在 162 条事件中，明确指向\"外部具名机构部署或运行了该项目\"的事实为 0 条。21 条 deployed 与 operating 事件的接收方全部是申报单位自身；signed 13 条中，5 条为同一场发布会上与 5 家媒体的合作签约，…"
+  },
+  {
+   "id": "N-116",
+   "line": 179,
+   "section": "4.2.3 具名外部采用",
+   "paper_value": "另有 5 条记为联合方向",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "signed_joint",
+    "7"
+   ],
+   "claim_id": "C-F2-06",
+   "severity": "high",
+   "note": "signed 13 条 direction=joint 7 条、provider_to_receiver 6 条；『5 条同一发布会』对应 p2r 中的 5 条，另有 1 条 p2r（P58-1549860-E1 安徽日报）被漏计。",
+   "correct": "7 joint + 6 p2r",
+   "suggested_fix": "改为『5 条为同一发布会与 5 家媒体的签约（供方—接收方），另有 1 条同类签约；7 条记为联合方向』",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const signed_joint=7",
+   "excerpt": "在 162 条事件中，明确指向\"外部具名机构部署或运行了该项目\"的事实为 0 条。21 条 deployed 与 operating 事件的接收方全部是申报单位自身；signed 13 条中，5 条为同一场发布会上与 5 家媒体的合作签约，…"
+  },
+  {
+   "id": "N-117",
+   "line": 179,
+   "section": "4.2.3 具名外部采用",
+   "paper_value": "采用类记录共 30 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "f3_events",
+    "30"
+   ],
+   "claim_id": "C-F3-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f3_events=30",
+   "excerpt": "在 162 条事件中，明确指向\"外部具名机构部署或运行了该项目\"的事实为 0 条。21 条 deployed 与 operating 事件的接收方全部是申报单位自身；signed 13 条中，5 条为同一场发布会上与 5 家媒体的合作签约，…"
+  },
+  {
+   "id": "N-118",
+   "line": 179,
+   "section": "4.2.3 具名外部采用",
+   "paper_value": "主体角色为 adopter 的仅 1 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "role_adopter",
+    "1"
+   ],
+   "claim_id": "C-F2-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const role_adopter=1",
+   "excerpt": "在 162 条事件中，明确指向\"外部具名机构部署或运行了该项目\"的事实为 0 条。21 条 deployed 与 operating 事件的接收方全部是申报单位自身；signed 13 条中，5 条为同一场发布会上与 5 家媒体的合作签约，…"
+  },
+  {
+   "id": "N-119",
+   "line": 181,
+   "section": "4.2.3 具名外部采用",
+   "paper_value": "49 个有名称的接收方中，24 个（48.98%）",
+   "status": "match",
+   "verify": [
+    "const",
+    "receiver_named_nonempty",
+    "49"
+   ],
+   "claim_id": "C-DATA-12",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const receiver_named_nonempty=49",
+   "excerpt": "接收方映射的结果解释了\"零\"的一部分成因，也限定了它的解释力。49 个有名称的接收方中，24 个（48.98%）成功映射到媒体池中的具体机构；未映射的 26 个里，14 个不在媒体池内，7 个不是媒体机构，3 个不是单一媒体，1 个为党政机…"
+  },
+  {
+   "id": "N-120",
+   "line": 181,
+   "section": "4.2.3 具名外部采用",
+   "paper_value": "未映射的 26 个里，14 个不在媒体池内，7 个不是媒体机构，3 个不是单一媒体，1 个为党政机关",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "receiver_names_total",
+    "50"
+   ],
+   "claim_id": "C-DATA-12",
+   "severity": "medium",
+   "note": "14+7+3+1=25，不等于 26；26 中的第 26 个是『无接收方名』空值桶。",
+   "correct": "25 (14+7+3+1) + 1 无名桶",
+   "suggested_fix": "改为『25 个有名称的未映射接收方：14 不在池内、7 非媒体、3 非单一媒体、1 党政机关；另有 1 个事件无接收方名』",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const receiver_names_total=50",
+   "excerpt": "接收方映射的结果解释了\"零\"的一部分成因，也限定了它的解释力。49 个有名称的接收方中，24 个（48.98%）成功映射到媒体池中的具体机构；未映射的 26 个里，14 个不在媒体池内，7 个不是媒体机构，3 个不是单一媒体，1 个为党政机…"
+  },
+  {
+   "id": "N-121",
+   "line": 185,
+   "section": "4.2.4 分母",
+   "paper_value": "6 对",
+   "status": "match",
+   "verify": [
+    "const",
+    "n_pairs",
+    "6"
+   ],
+   "claim_id": "C-F2-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const n_pairs=6",
+   "excerpt": "项目层扩散本应建立在\"项目×机构×月\"的风险集上。按固定方案构造后，可用配对数只有 6 对（全部来自同一家供方与 5 家接收方的签约事件），对应 26 个月共 156 个项目—月观测，其中可观测 54 项、不可观测 26 项，不可观测比例为…"
+  },
+  {
+   "id": "N-122",
+   "line": 185,
+   "section": "4.2.4 分母",
+   "paper_value": "26 个月",
+   "status": "match",
+   "verify": [
+    "const",
+    "f2_months",
+    "26"
+   ],
+   "claim_id": "C-F2-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f2_months=26",
+   "excerpt": "项目层扩散本应建立在\"项目×机构×月\"的风险集上。按固定方案构造后，可用配对数只有 6 对（全部来自同一家供方与 5 家接收方的签约事件），对应 26 个月共 156 个项目—月观测，其中可观测 54 项、不可观测 26 项，不可观测比例为…"
+  },
+  {
+   "id": "N-123",
+   "line": 185,
+   "section": "4.2.4 分母",
+   "paper_value": "156 个项目—月",
+   "status": "match",
+   "verify": [
+    "const",
+    "n_pair_months",
+    "156"
+   ],
+   "claim_id": "C-F2-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const n_pair_months=156",
+   "excerpt": "项目层扩散本应建立在\"项目×机构×月\"的风险集上。按固定方案构造后，可用配对数只有 6 对（全部来自同一家供方与 5 家接收方的签约事件），对应 26 个月共 156 个项目—月观测，其中可观测 54 项、不可观测 26 项，不可观测比例为…"
+  },
+  {
+   "id": "N-124",
+   "line": 185,
+   "section": "4.2.4 分母",
+   "paper_value": "可观测 54 项、不可观测 26 项，不可观测比例为 0.167",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "pm_doc",
+    "54"
+   ],
+   "claim_id": "C-F2-04",
+   "severity": "high",
+   "note": "156 个 pair-month 结构为：有稿 54 + 无稿 76 = 池内可观测 130，池外不可观测 26（0.167）。原句把 54 标为『可观测』、漏掉 76，语义颠倒。",
+   "correct": "54 有稿 / 76 无稿 / 26 池外不可观测（0.167）",
+   "suggested_fix": "改为『其中池内有稿 54 项、无稿 76 项（合计 130 项可观测），池外不可观测 26 项（占 0.167）；池内可观测比例 0.8333』",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const pm_doc=54",
+   "excerpt": "项目层扩散本应建立在\"项目×机构×月\"的风险集上。按固定方案构造后，可用配对数只有 6 对（全部来自同一家供方与 5 家接收方的签约事件），对应 26 个月共 156 个项目—月观测，其中可观测 54 项、不可观测 26 项，不可观测比例为…"
+  },
+  {
+   "id": "N-125",
+   "line": 185,
+   "section": "4.2.4 分母",
+   "paper_value": "可观测 76 项",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "pm_nodoc",
+    "76"
+   ],
+   "claim_id": "C-F2-04",
+   "severity": "high",
+   "note": "76 是『无稿』的 pair-month 数，不是更宽定义下的『可观测』；更宽定义应为 130（54+76）。",
+   "correct": "130",
+   "suggested_fix": "见上条合并改写",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const pm_nodoc=76",
+   "excerpt": "项目层扩散本应建立在\"项目×机构×月\"的风险集上。按固定方案构造后，可用配对数只有 6 对（全部来自同一家供方与 5 家接收方的签约事件），对应 26 个月共 156 个项目—月观测，其中可观测 54 项、不可观测 26 项，不可观测比例为…"
+  },
+  {
+   "id": "N-126",
+   "line": 185,
+   "section": "4.2.4 分母",
+   "paper_value": "0.8333",
+   "status": "match",
+   "verify": [
+    "const",
+    "obs_share",
+    "0.8333"
+   ],
+   "claim_id": "C-F2-04",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const obs_share=0.8333",
+   "excerpt": "项目层扩散本应建立在\"项目×机构×月\"的风险集上。按固定方案构造后，可用配对数只有 6 对（全部来自同一家供方与 5 家接收方的签约事件），对应 26 个月共 156 个项目—月观测，其中可观测 54 项、不可观测 26 项，不可观测比例为…"
+  },
+  {
+   "id": "N-127",
+   "line": 193,
+   "section": "4.3.1 路径分布",
+   "paper_value": "30 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "f3_events",
+    "30"
+   ],
+   "claim_id": "C-F3-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f3_events=30",
+   "excerpt": "第三项发现以采用类事件为起点。事件账本中，标记为采用性质的记录（deployed、operating、onward_supply，以及具备采用含义的 product_launch）共 30 条，对应 27 个事实组、8 个项目。按三条路径逐…"
+  },
+  {
+   "id": "N-128",
+   "line": 193,
+   "section": "4.3.1 路径分布",
+   "paper_value": "27 个事实组、8 个项目",
+   "status": "match",
+   "verify": [
+    "const",
+    "f3_facts",
+    "27"
+   ],
+   "claim_id": "C-F3-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f3_facts=27",
+   "excerpt": "第三项发现以采用类事件为起点。事件账本中，标记为采用性质的记录（deployed、operating、onward_supply，以及具备采用含义的 product_launch）共 30 条，对应 27 个事实组、8 个项目。按三条路径逐…"
+  },
+  {
+   "id": "N-129",
+   "line": 193,
+   "section": "4.3.1 路径分布",
+   "paper_value": "独立实施 12 条（事实级 10 条），联合研发 3 条（3 条），持续服务接入 13 条（12 条），不可归类 2 条（2 条）",
+   "status": "match",
+   "verify": [
+    "calc",
+    "path_独立实施+path_联合研发+path_持续服务接入+path_不可归类",
+    "30"
+   ],
+   "claim_id": "C-F3-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "path_独立实施+path_联合研发+path_持续服务接入+path_不可归类=30",
+   "excerpt": "第三项发现以采用类事件为起点。事件账本中，标记为采用性质的记录（deployed、operating、onward_supply，以及具备采用含义的 product_launch）共 30 条，对应 27 个事实组、8 个项目。按三条路径逐…"
+  },
+  {
+   "id": "N-130",
+   "line": 193,
+   "section": "4.3.1 路径分布",
+   "paper_value": "deployed 的 13 条中独立实施 8 条、联合研发 3 条、持续服务接入 2 条",
+   "status": "match",
+   "verify": [
+    "calc",
+    "8+3+2",
+    "13"
+   ],
+   "claim_id": "C-F3-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "8+3+2=13",
+   "excerpt": "第三项发现以采用类事件为起点。事件账本中，标记为采用性质的记录（deployed、operating、onward_supply，以及具备采用含义的 product_launch）共 30 条，对应 27 个事实组、8 个项目。按三条路径逐…"
+  },
+  {
+   "id": "N-131",
+   "line": 193,
+   "section": "4.3.1 路径分布",
+   "paper_value": "operating 的 8 条中独立实施 4 条、持续服务接入 3 条、不可归类 1 条",
+   "status": "match",
+   "verify": [
+    "calc",
+    "4+3+1",
+    "8"
+   ],
+   "claim_id": "C-F3-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "4+3+1=8",
+   "excerpt": "第三项发现以采用类事件为起点。事件账本中，标记为采用性质的记录（deployed、operating、onward_supply，以及具备采用含义的 product_launch）共 30 条，对应 27 个事实组、8 个项目。按三条路径逐…"
+  },
+  {
+   "id": "N-132",
+   "line": 193,
+   "section": "4.3.1 路径分布",
+   "paper_value": "onward_supply 的 9 条中持续服务接入 8 条、不可归类 1 条",
+   "status": "match",
+   "verify": [
+    "calc",
+    "8+1",
+    "9"
+   ],
+   "claim_id": "C-F3-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "8+1=9",
+   "excerpt": "第三项发现以采用类事件为起点。事件账本中，标记为采用性质的记录（deployed、operating、onward_supply，以及具备采用含义的 product_launch）共 30 条，对应 27 个事实组、8 个项目。按三条路径逐…"
+  },
+  {
+   "id": "N-133",
+   "line": 199,
+   "section": "4.3.2 能力形态",
+   "paper_value": "这一类共 5 个项目",
+   "status": "match",
+   "verify": [
+    "const",
+    "indep_projects",
+    "5"
+   ],
+   "claim_id": "C-F3-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "const indep_projects=5",
+   "excerpt": "案例对照显示四种可辨识的形态。第一种是**自建平台**：北京日报超级客户端、广州日报 AI 作画平台、湖北日报区域超级传播平台等，由媒体自身立项建设、上线试运行，事件记录中主体角色为申报单位自身。这一类共 5 个项目，独立实施路径的 12 …"
+  },
+  {
+   "id": "N-134",
+   "line": 203,
+   "section": "4.3.2 能力形态",
+   "paper_value": "只有 3 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "path_联合研发",
+    "3"
+   ],
+   "claim_id": "C-F3-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const path_联合研发=3",
+   "excerpt": "第三种是**外部联合研发**：广州日报的\"大湾区 我来画\"嵌入新花城客户端，同时与百度合作植入图像生成能力，事件被记为联合研发。这类记录只有 3 条，且全部来自同一项目。"
+  },
+  {
+   "id": "N-135",
+   "line": 205,
+   "section": "4.3.2 能力形态",
+   "paper_value": "91 家媒体",
+   "status": "match",
+   "verify": [
+    "sql",
+    "select count(*) from read_parquet('C:\\Users\\13067\\Desktop\\论文\\主流媒体系统性变革\\正式研究\\outputs\\staged\\events.parquet') where evidence_quote like '%91家%'",
+    "3"
+   ],
+   "claim_id": "C-F3-04",
+   "severity": "low",
+   "note": "三处同引证（P58-2175599-E3/P58-1482217-E3/P58-1482138-E3）均逐字含『91家』，引文可核。",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "sql=3",
+   "excerpt": "第四种是**平台化外溢**：传播大脑向省内 91 家媒体提供技术底座，个别记录还提到向省外输出。这类事件在账本中记为对外供给（onward_supply），共 9 条，其中 8 条归入持续服务接入路径。"
+  },
+  {
+   "id": "N-136",
+   "line": 205,
+   "section": "4.3.2 能力形态",
+   "paper_value": "共 9 条，其中 8 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "ev_onward_supply",
+    "9"
+   ],
+   "claim_id": "C-F3-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const ev_onward_supply=9",
+   "excerpt": "第四种是**平台化外溢**：传播大脑向省内 91 家媒体提供技术底座，个别记录还提到向省外输出。这类事件在账本中记为对外供给（onward_supply），共 9 条，其中 8 条归入持续服务接入路径。"
+  },
+  {
+   "id": "N-137",
+   "line": 209,
+   "section": "4.3.3 反例",
+   "paper_value": "这一类为 0 例",
+   "status": "match",
+   "verify": [
+    "const",
+    "counters_a",
+    "0"
+   ],
+   "claim_id": "C-F3-03",
+   "severity": "low",
+   "note": "F3 counterexamples 明确反例 A=0",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const counters_a=0",
+   "excerpt": "检验\"扩散是否带来能力转移\"，最直接的办法是找两类反例。第一类是\"先接入、后自研\"：某机构使用了外部平台，随后发展出自己的研发能力。在 30 条采用类事件中，这一类为 0 例。需要说明的是，这不是\"不存在\"的证据——16 条事件没有日期，1…"
+  },
+  {
+   "id": "N-138",
+   "line": 209,
+   "section": "4.3.3 反例",
+   "paper_value": "16 条事件没有日期",
+   "status": "match",
+   "verify": [
+    "const",
+    "f3_nodate",
+    "16"
+   ],
+   "claim_id": "C-F3-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f3_nodate=16",
+   "excerpt": "检验\"扩散是否带来能力转移\"，最直接的办法是找两类反例。第一类是\"先接入、后自研\"：某机构使用了外部平台，随后发展出自己的研发能力。在 30 条采用类事件中，这一类为 0 例。需要说明的是，这不是\"不存在\"的证据——16 条事件没有日期，1…"
+  },
+  {
+   "id": "N-139",
+   "line": 209,
+   "section": "4.3.3 反例",
+   "paper_value": "13 条事件的接收方是不可枚举的集体",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "gran_collective",
+    "12"
+   ],
+   "claim_id": "C-F3-03",
+   "severity": "medium",
+   "note": "paths.json 的 30 条中 named 18 / collective 12；全文 §4.3.4 亦写 12/30，此处 13 与自身冲突。",
+   "correct": "12",
+   "suggested_fix": "改为 12 条",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const gran_collective=12",
+   "excerpt": "检验\"扩散是否带来能力转移\"，最直接的办法是找两类反例。第一类是\"先接入、后自研\"：某机构使用了外部平台，随后发展出自己的研发能力。在 30 条采用类事件中，这一类为 0 例。需要说明的是，这不是\"不存在\"的证据——16 条事件没有日期，1…"
+  },
+  {
+   "id": "N-140",
+   "line": 211,
+   "section": "4.3.3 反例",
+   "paper_value": "独立实施的 5 个项目中，4 个",
+   "status": "match",
+   "verify": [
+    "const",
+    "indep_projects",
+    "5"
+   ],
+   "claim_id": "C-F3-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const indep_projects=5",
+   "excerpt": "第二类是\"独立建设、无后续创新\"：某机构自建了平台，但此后再无实质创新事件。独立实施的 5 个项目中，4 个在事件账本内没有任何原创创新记录，唯一例外是传播大脑项目，全账本 7 条原创创新事件全部与它相关。这 7 条中又有 3 条属于仅有宣…"
+  },
+  {
+   "id": "N-141",
+   "line": 211,
+   "section": "4.3.3 反例",
+   "paper_value": "7 条原创创新事件",
+   "status": "match",
+   "verify": [
+    "const",
+    "ev_original_innovation",
+    "7"
+   ],
+   "claim_id": "C-F2-07",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const ev_original_innovation=7",
+   "excerpt": "第二类是\"独立建设、无后续创新\"：某机构自建了平台，但此后再无实质创新事件。独立实施的 5 个项目中，4 个在事件账本内没有任何原创创新记录，唯一例外是传播大脑项目，全账本 7 条原创创新事件全部与它相关。这 7 条中又有 3 条属于仅有宣…"
+  },
+  {
+   "id": "N-142",
+   "line": 211,
+   "section": "4.3.3 反例",
+   "paper_value": "3 条属于仅有宣称",
+   "status": "match",
+   "verify": [
+    "const",
+    "oi_claim_only",
+    "3"
+   ],
+   "claim_id": "C-F2-07",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const oi_claim_only=3",
+   "excerpt": "第二类是\"独立建设、无后续创新\"：某机构自建了平台，但此后再无实质创新事件。独立实施的 5 个项目中，4 个在事件账本内没有任何原创创新记录，唯一例外是传播大脑项目，全账本 7 条原创创新事件全部与它相关。这 7 条中又有 3 条属于仅有宣…"
+  },
+  {
+   "id": "N-143",
+   "line": 217,
+   "section": "4.3.4 分化形态",
+   "paper_value": "集体接收方占 12/30",
+   "status": "match",
+   "verify": [
+    "const",
+    "gran_collective",
+    "12"
+   ],
+   "claim_id": "C-F3-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const gran_collective=12",
+   "excerpt": "这一判断有三处限制必须同时给出。事件日期缺失使任何\"先—后\"关系都不可判定，本文因此不报告任何路径转换率。集体接收方占 12/30，使\"谁接入了什么\"在很多情况下无法落到具体机构。事件账本只有 162 条，任何关于\"谁创新多、谁创新少\"的排…"
+  },
+  {
+   "id": "N-144",
+   "line": 217,
+   "section": "4.3.4 分化形态",
+   "paper_value": "162 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "events_inledger",
+    "162"
+   ],
+   "claim_id": "C-DATA-08",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const events_inledger=162",
+   "excerpt": "这一判断有三处限制必须同时给出。事件日期缺失使任何\"先—后\"关系都不可判定，本文因此不报告任何路径转换率。集体接收方占 12/30，使\"谁接入了什么\"在很多情况下无法落到具体机构。事件账本只有 162 条，任何关于\"谁创新多、谁创新少\"的排…"
+  },
+  {
+   "id": "N-145",
+   "line": 223,
+   "section": "4.4.1 漏斗",
+   "paper_value": "10 家技术供给方",
+   "status": "match",
+   "verify": [
+    "const",
+    "f4_providers",
+    "10"
+   ],
+   "claim_id": "C-F4-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f4_providers=10",
+   "excerpt": "第四项发现的理论对象是组织间的技术供给关系：谁为谁提供了平台、系统或算法能力，这种关系在行业话语中留下了多少可核验的记录。检索以 10 家技术供给方（含商业平台、通信与云计算厂商、报业集团下属技术公司）的名称与部署类动词为入口，在全库范围内…"
+  },
+  {
+   "id": "N-146",
+   "line": 223,
+   "section": "4.4.1 漏斗",
+   "paper_value": "18,398 篇",
+   "status": "match",
+   "verify": [
+    "const",
+    "f4_candidates",
+    "18398"
+   ],
+   "claim_id": "C-F4-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f4_candidates=18398",
+   "excerpt": "第四项发现的理论对象是组织间的技术供给关系：谁为谁提供了平台、系统或算法能力，这种关系在行业话语中留下了多少可核验的记录。检索以 10 家技术供给方（含商业平台、通信与云计算厂商、报业集团下属技术公司）的名称与部署类动词为入口，在全库范围内…"
+  },
+  {
+   "id": "N-147",
+   "line": 228,
+   "section": "图 3 注",
+   "paper_value": "18,398 篇",
+   "status": "match",
+   "verify": [
+    "const",
+    "f4_candidates",
+    "18398"
+   ],
+   "claim_id": "C-F4-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f4_candidates=18398",
+   "excerpt": "注：各阶段数值见 `figures/fig3_data.csv`；18,398 篇为「供方别名 ∧ 部署/签约动词同篇」的候选，不含精度含义；最终可核验边 6 条。"
+  },
+  {
+   "id": "N-148",
+   "line": 228,
+   "section": "图 3 注",
+   "paper_value": "6 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "edges_rows",
+    "6"
+   ],
+   "claim_id": "C-F4-06",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const edges_rows=6",
+   "excerpt": "注：各阶段数值见 `figures/fig3_data.csv`；18,398 篇为「供方别名 ∧ 部署/签约动词同篇」的候选，不含精度含义；最终可核验边 6 条。"
+  },
+  {
+   "id": "N-149",
+   "line": 230,
+   "section": "4.4.1 漏斗",
+   "paper_value": "7,476 行、5,394 篇文档",
+   "status": "match",
+   "verify": [
+    "const",
+    "f4_raw_rows",
+    "7476"
+   ],
+   "claim_id": "C-F4-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f4_raw_rows=7476",
+   "excerpt": "第一层规则（供方名称与部署动词在同一段落、跨度 ±300 字以内）产出 7,476 行、5,394 篇文档。方向可判定的记录只有 404 行，占 5.4%。去噪（排除广告、招聘、股市、会展等非供给语境 2,049 行，其中汽车 385、学院…"
+  },
+  {
+   "id": "N-150",
+   "line": 230,
+   "section": "4.4.1 漏斗",
+   "paper_value": "404 行，占 5.4%",
+   "status": "match",
+   "verify": [
+    "const",
+    "f4_dir_known",
+    "404"
+   ],
+   "claim_id": "C-F4-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f4_dir_known=404",
+   "excerpt": "第一层规则（供方名称与部署动词在同一段落、跨度 ±300 字以内）产出 7,476 行、5,394 篇文档。方向可判定的记录只有 404 行，占 5.4%。去噪（排除广告、招聘、股市、会展等非供给语境 2,049 行，其中汽车 385、学院…"
+  },
+  {
+   "id": "N-151",
+   "line": 230,
+   "section": "4.4.1 漏斗",
+   "paper_value": "2,049 行",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "f4_noise",
+    "2060"
+   ],
+   "claim_id": "C-F4-03",
+   "severity": "high",
+   "note": "provider_edges_stats.noise_excluded=2,060；fig3_data.csv 亦写 2,060。",
+   "correct": "2,060",
+   "suggested_fix": "改为 2,060 行",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f4_noise=2060",
+   "excerpt": "第一层规则（供方名称与部署动词在同一段落、跨度 ±300 字以内）产出 7,476 行、5,394 篇文档。方向可判定的记录只有 404 行，占 5.4%。去噪（排除广告、招聘、股市、会展等非供给语境 2,049 行，其中汽车 385、学院…"
+  },
+  {
+   "id": "N-152",
+   "line": 230,
+   "section": "4.4.1 漏斗",
+   "paper_value": "汽车 385",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "noise_car",
+    "389"
+   ],
+   "claim_id": "C-F4-03",
+   "severity": "high",
+   "note": "噪声分项：汽车 389（非 385）。",
+   "correct": "389",
+   "suggested_fix": "改为 389",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const noise_car=389",
+   "excerpt": "第一层规则（供方名称与部署动词在同一段落、跨度 ±300 字以内）产出 7,476 行、5,394 篇文档。方向可判定的记录只有 404 行，占 5.4%。去噪（排除广告、招聘、股市、会展等非供给语境 2,049 行，其中汽车 385、学院…"
+  },
+  {
+   "id": "N-153",
+   "line": 230,
+   "section": "4.4.1 漏斗",
+   "paper_value": "学院 343",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "noise_college",
+    "345"
+   ],
+   "claim_id": "C-F4-03",
+   "severity": "high",
+   "note": "学院 345（非 343）。",
+   "correct": "345",
+   "suggested_fix": "改为 345",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const noise_college=345",
+   "excerpt": "第一层规则（供方名称与部署动词在同一段落、跨度 ±300 字以内）产出 7,476 行、5,394 篇文档。方向可判定的记录只有 404 行，占 5.4%。去噪（排除广告、招聘、股市、会展等非供给语境 2,049 行，其中汽车 385、学院…"
+  },
+  {
+   "id": "N-154",
+   "line": 230,
+   "section": "4.4.1 漏斗",
+   "paper_value": "大学 322",
+   "status": "match",
+   "verify": [
+    "const",
+    "noise_univ",
+    "322"
+   ],
+   "claim_id": "C-F4-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const noise_univ=322",
+   "excerpt": "第一层规则（供方名称与部署动词在同一段落、跨度 ±300 字以内）产出 7,476 行、5,394 篇文档。方向可判定的记录只有 404 行，占 5.4%。去噪（排除广告、招聘、股市、会展等非供给语境 2,049 行，其中汽车 385、学院…"
+  },
+  {
+   "id": "N-155",
+   "line": 230,
+   "section": "4.4.1 漏斗",
+   "paper_value": "学校 203",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "noise_school",
+    "204"
+   ],
+   "claim_id": "C-F4-03",
+   "severity": "high",
+   "note": "学校 204（非 203）。",
+   "correct": "204",
+   "suggested_fix": "改为 204",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const noise_school=204",
+   "excerpt": "第一层规则（供方名称与部署动词在同一段落、跨度 ±300 字以内）产出 7,476 行、5,394 篇文档。方向可判定的记录只有 404 行，占 5.4%。去噪（排除广告、招聘、股市、会展等非供给语境 2,049 行，其中汽车 385、学院…"
+  },
+  {
+   "id": "N-156",
+   "line": 230,
+   "section": "4.4.1 漏斗",
+   "paper_value": "会展 141",
+   "status": "match",
+   "verify": [
+    "const",
+    "noise_expo",
+    "141"
+   ],
+   "claim_id": "C-F4-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const noise_expo=141",
+   "excerpt": "第一层规则（供方名称与部署动词在同一段落、跨度 ±300 字以内）产出 7,476 行、5,394 篇文档。方向可判定的记录只有 404 行，占 5.4%。去噪（排除广告、招聘、股市、会展等非供给语境 2,049 行，其中汽车 385、学院…"
+  },
+  {
+   "id": "N-157",
+   "line": 230,
+   "section": "4.4.1 漏斗",
+   "paper_value": "广告 77",
+   "status": "match",
+   "verify": [
+    "const",
+    "noise_ad",
+    "77"
+   ],
+   "claim_id": "C-F4-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const noise_ad=77",
+   "excerpt": "第一层规则（供方名称与部署动词在同一段落、跨度 ±300 字以内）产出 7,476 行、5,394 篇文档。方向可判定的记录只有 404 行，占 5.4%。去噪（排除广告、招聘、股市、会展等非供给语境 2,049 行，其中汽车 385、学院…"
+  },
+  {
+   "id": "N-158",
+   "line": 230,
+   "section": "4.4.1 漏斗",
+   "paper_value": "326 行、148 对",
+   "status": "match",
+   "verify": [
+    "const",
+    "f4_clean",
+    "326"
+   ],
+   "claim_id": "C-F4-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f4_clean=326",
+   "excerpt": "第一层规则（供方名称与部署动词在同一段落、跨度 ±300 字以内）产出 7,476 行、5,394 篇文档。方向可判定的记录只有 404 行，占 5.4%。去噪（排除广告、招聘、股市、会展等非供给语境 2,049 行，其中汽车 385、学院…"
+  },
+  {
+   "id": "N-159",
+   "line": 230,
+   "section": "4.4.1 漏斗",
+   "paper_value": "同一段落、跨度 ±300 字以内",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/paper/figures/fig3_data.csv",
+    "同句±120 字"
+   ],
+   "claim_id": "",
+   "severity": "medium",
+   "note": "fig3_data.csv 第 2 阶段写『R1 规则层边（同句±120 字）』，与正文『同一段落、±300 字』及 F4 findings（同段 ±300 字）冲突。",
+   "correct": "±300 字",
+   "suggested_fix": "改 fig3_data.csv 为『同段 ±300 字』，与正文与 findings 一致",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "text outputs/paper/figures/fig3_data.csv contains '同句±120 字'",
+   "excerpt": "第一层规则（供方名称与部署动词在同一段落、跨度 ±300 字以内）产出 7,476 行、5,394 篇文档。方向可判定的记录只有 404 行，占 5.4%。去噪（排除广告、招聘、股市、会展等非供给语境 2,049 行，其中汽车 385、学院…"
+  },
+  {
+   "id": "N-160",
+   "line": 234,
+   "section": "4.4.2 精度",
+   "paper_value": "抽 100 条，判对 10 条，精确率 0.100（95% 置信区间 0.055—0.174）",
+   "status": "match",
+   "verify": [
+    "const",
+    "r1_correct",
+    "10"
+   ],
+   "claim_id": "C-F4-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const r1_correct=10",
+   "excerpt": "三套规则各抽全部或分层样本回原文判读，结果如下。第一套规则抽 100 条，判对 10 条，精确率 0.100（95% 置信区间 0.055—0.174）；错误集中于两类：第三方主体采用被误记为发布媒体采用（47/90），渠道分发被误读为技术…"
+  },
+  {
+   "id": "N-161",
+   "line": 234,
+   "section": "4.4.2 精度",
+   "paper_value": "第三方主体采用被误记为发布媒体采用（47/90）",
+   "status": "match",
+   "verify": [
+    "const",
+    "r1_third_party",
+    "47"
+   ],
+   "claim_id": "C-F4-08",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const r1_third_party=47",
+   "excerpt": "三套规则各抽全部或分层样本回原文判读，结果如下。第一套规则抽 100 条，判对 10 条，精确率 0.100（95% 置信区间 0.055—0.174）；错误集中于两类：第三方主体采用被误记为发布媒体采用（47/90），渠道分发被误读为技术…"
+  },
+  {
+   "id": "N-162",
+   "line": 234,
+   "section": "4.4.2 精度",
+   "paper_value": "渠道分发被误读为技术供给（33/90",
+   "status": "match",
+   "verify": [
+    "const",
+    "r1_channel",
+    "33"
+   ],
+   "claim_id": "C-F4-08",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const r1_channel=33",
+   "excerpt": "三套规则各抽全部或分层样本回原文判读，结果如下。第一套规则抽 100 条，判对 10 条，精确率 0.100（95% 置信区间 0.055—0.174）；错误集中于两类：第三方主体采用被误记为发布媒体采用（47/90），渠道分发被误读为技术…"
+  },
+  {
+   "id": "N-163",
+   "line": 234,
+   "section": "4.4.2 精度",
+   "paper_value": "某短视频平台的 25 条全部属于此类",
+   "status": "match",
+   "verify": [
+    "const",
+    "r1_bytedance_n",
+    "25"
+   ],
+   "claim_id": "C-F4-08",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const r1_bytedance_n=25",
+   "excerpt": "三套规则各抽全部或分层样本回原文判读，结果如下。第一套规则抽 100 条，判对 10 条，精确率 0.100（95% 置信区间 0.055—0.174）；错误集中于两类：第三方主体采用被误记为发布媒体采用（47/90），渠道分发被误读为技术…"
+  },
+  {
+   "id": "N-164",
+   "line": 234,
+   "section": "4.4.2 精度",
+   "paper_value": "第二套规则 61 对全判，判对 9 对，精确率 0.148（区间 0.075—0.271）",
+   "status": "mismatch",
+   "verify": [
+    "calc",
+    "round(r2_lo,3)",
+    "0.08"
+   ],
+   "claim_id": "C-F4-04",
+   "severity": "high",
+   "note": "R2 Wilson 95% 为 [0.0796, 0.2572]，报告写作 [0.080, 0.257]；论文 0.075—0.271 与产物不符。",
+   "correct": "0.080—0.257",
+   "suggested_fix": "改为『区间 0.080—0.257』",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(r2_lo,3)=0.08",
+   "excerpt": "三套规则各抽全部或分层样本回原文判读，结果如下。第一套规则抽 100 条，判对 10 条，精确率 0.100（95% 置信区间 0.055—0.174）；错误集中于两类：第三方主体采用被误记为发布媒体采用（47/90），渠道分发被误读为技术…"
+  },
+  {
+   "id": "N-165",
+   "line": 234,
+   "section": "4.4.2 精度",
+   "paper_value": "其中 42",
+   "status": "match",
+   "verify": [
+    "const",
+    "r2_still_wrong",
+    "42"
+   ],
+   "claim_id": "C-F4-08",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const r2_still_wrong=42",
+   "excerpt": "三套规则各抽全部或分层样本回原文判读，结果如下。第一套规则抽 100 条，判对 10 条，精确率 0.100（95% 置信区间 0.055—0.174）；错误集中于两类：第三方主体采用被误记为发布媒体采用（47/90），渠道分发被误读为技术…"
+  },
+  {
+   "id": "N-166",
+   "line": 236,
+   "section": "4.4.2 精度",
+   "paper_value": "样本只有 7 对",
+   "status": "match",
+   "verify": [
+    "const",
+    "r3_n",
+    "7"
+   ],
+   "claim_id": "C-F4-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const r3_n=7",
+   "excerpt": "第三套规则的数字不能按字面理解。样本只有 7 对，即使 7 对全对，置信区间下界也仅 0.61，达不到本文预设的 0.80 门槛；判定为 0 的那一对是署名误挂——\"四川日报全媒体记者与华为签署\"的实际签约主体是成都市，记者只是报道者。本文…"
+  },
+  {
+   "id": "N-167",
+   "line": 236,
+   "section": "4.4.2 精度",
+   "paper_value": "下界也仅 0.61",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "w_index_7of7",
+    "0.6457"
+   ],
+   "claim_id": "C-F4-05",
+   "severity": "low",
+   "note": "7/7 全对时 Wilson 95% 下界为 0.6457（≈0.65），非 0.61。",
+   "correct": "0.65",
+   "suggested_fix": "改为『下界也仅 0.65』",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const w_index_7of7=0.6457",
+   "excerpt": "第三套规则的数字不能按字面理解。样本只有 7 对，即使 7 对全对，置信区间下界也仅 0.61，达不到本文预设的 0.80 门槛；判定为 0 的那一对是署名误挂——\"四川日报全媒体记者与华为签署\"的实际签约主体是成都市，记者只是报道者。本文…"
+  },
+  {
+   "id": "N-168",
+   "line": 236,
+   "section": "4.4.2 精度",
+   "paper_value": "0.80 门槛",
+   "status": "match",
+   "verify": [
+    "const",
+    "plan_gate_wilson",
+    "0.8"
+   ],
+   "claim_id": "C-F4-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const plan_gate_wilson=0.8",
+   "excerpt": "第三套规则的数字不能按字面理解。样本只有 7 对，即使 7 对全对，置信区间下界也仅 0.61，达不到本文预设的 0.80 门槛；判定为 0 的那一对是署名误挂——\"四川日报全媒体记者与华为签署\"的实际签约主体是成都市，记者只是报道者。本文…"
+  },
+  {
+   "id": "N-169",
+   "line": 240,
+   "section": "4.4.3 六条边",
+   "paper_value": "6 条可验证边",
+   "status": "match",
+   "verify": [
+    "const",
+    "edges_rows",
+    "6"
+   ],
+   "claim_id": "C-F4-06",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const edges_rows=6",
+   "excerpt": "6 条可验证边分别是：安徽日报与传播大脑；北京日报、央视网、湖南日报与华为；海南日报、湖南日报与腾讯。涉及 5 家媒体机构、3 家供方、3 个控制集团。这个网络太小，无法计算任何集中度指标——赫芬达尔指数、有效供方数、独立路径数全部不报，`…"
+  },
+  {
+   "id": "N-170",
+   "line": 240,
+   "section": "4.4.3 六条边",
+   "paper_value": "5 家媒体机构、3 家供方、3 个控制集团",
+   "status": "match",
+   "verify": [
+    "const",
+    "edges_receivers",
+    "5"
+   ],
+   "claim_id": "C-F4-06",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const edges_receivers=5",
+   "excerpt": "6 条可验证边分别是：安徽日报与传播大脑；北京日报、央视网、湖南日报与华为；海南日报、湖南日报与腾讯。涉及 5 家媒体机构、3 家供方、3 个控制集团。这个网络太小，无法计算任何集中度指标——赫芬达尔指数、有效供方数、独立路径数全部不报，`…"
+  },
+  {
+   "id": "N-171",
+   "line": 240,
+   "section": "4.4.3 六条边",
+   "paper_value": "赫芬达尔指数、有效供方数、独立路径数全部不报",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/F4/network_summary.json",
+    "\"computed\": false"
+   ],
+   "claim_id": "C-F4-07",
+   "severity": "low",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "text outputs/F4/network_summary.json contains '\"computed\": false'",
+   "excerpt": "6 条可验证边分别是：安徽日报与传播大脑；北京日报、央视网、湖南日报与华为；海南日报、湖南日报与腾讯。涉及 5 家媒体机构、3 家供方、3 个控制集团。这个网络太小，无法计算任何集中度指标——赫芬达尔指数、有效供方数、独立路径数全部不报，`…"
+  },
+  {
+   "id": "N-172",
+   "line": 250,
+   "section": "4.5.1 面板",
+   "paper_value": "177 家机构 × 12 个季度 × 5 项功能，即 10,620 个",
+   "status": "match",
+   "verify": [
+    "calc",
+    "f5_orgs*f5_q*f5_func",
+    "10620"
+   ],
+   "claim_id": "C-F5-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "f5_orgs*f5_q*f5_func=10620",
+   "excerpt": "第五项发现的原设计是在机构—季度层面同时测量两个量：技术覆盖度 U（固定功能集中有多少功能有部署或运行证据）与实质创新数 I（本机构独立完成或有可辨独立贡献的创新事件数），再比较领先组与追赶组之间的差距变化。面板的骨架为 177 家机构 ×…"
+  },
+  {
+   "id": "N-173",
+   "line": 250,
+   "section": "4.5.1 面板",
+   "paper_value": "1,158 个观测单元",
+   "status": "match",
+   "verify": [
+    "const",
+    "f5_cells_obs",
+    "1158"
+   ],
+   "claim_id": "C-F5-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f5_cells_obs=1158",
+   "excerpt": "第五项发现的原设计是在机构—季度层面同时测量两个量：技术覆盖度 U（固定功能集中有多少功能有部署或运行证据）与实质创新数 I（本机构独立完成或有可辨独立贡献的创新事件数），再比较领先组与追赶组之间的差距变化。面板的骨架为 177 家机构 ×…"
+  },
+  {
+   "id": "N-174",
+   "line": 250,
+   "section": "4.5.1 面板",
+   "paper_value": "695 个（60.0%）在规则层至少有一项功能证据",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "f5_rule_cells",
+    "915"
+   ],
+   "claim_id": "C-F5-02",
+   "severity": "high",
+   "note": "695 是 Lead 探针口径（rule_layer_summary.rule_layer.lead_probe_cells），词表与共现窗口未落盘、无法逐字复现；本层实测 cells_with_any_deploy_evidence=915（占已观测 79.02%），两者偏差 31.7%，已标 within_20pct=false。",
+   "correct": "915（79.02%）或注明 695 为探针口径",
+   "suggested_fix": "改为『其中 915 个（79.0%）在本层规则下至少有一项功能证据；Lead 探针口径为 695 个（60.0%），两者偏差 31.7%，只作参考』",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f5_rule_cells=915",
+   "excerpt": "第五项发现的原设计是在机构—季度层面同时测量两个量：技术覆盖度 U（固定功能集中有多少功能有部署或运行证据）与实质创新数 I（本机构独立完成或有可辨独立贡献的创新事件数），再比较领先组与追赶组之间的差距变化。面板的骨架为 177 家机构 ×…"
+  },
+  {
+   "id": "N-175",
+   "line": 254,
+   "section": "4.5.2 精确率",
+   "paper_value": "抽取 100 篇分层样本（50 篇高命中数 + 50 篇随机）",
+   "status": "match",
+   "verify": [
+    "calc",
+    "f5_prec_high_n+f5_prec_rand_n",
+    "100"
+   ],
+   "claim_id": "C-F5-07",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "f5_prec_high_n+f5_prec_rand_n=100",
+   "excerpt": "规则层以\"功能词 + 部署词\"的组合在全库范围内判定某机构在某季度是否部署了某类功能。为检验这一判定，抽取 100 篇分层样本（50 篇高命中数 + 50 篇随机）逐篇判读，全部证据成立者 2 篇，精确率 2.0%（区间 0.6%—7.0%…"
+  },
+  {
+   "id": "N-176",
+   "line": 254,
+   "section": "4.5.2 精确率",
+   "paper_value": "全部证据成立者 2 篇，精确率 2.0%（区间 0.6%—7.0%）",
+   "status": "match",
+   "verify": [
+    "const",
+    "f5_prec_correct",
+    "2"
+   ],
+   "claim_id": "C-F5-07",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f5_prec_correct=2",
+   "excerpt": "规则层以\"功能词 + 部署词\"的组合在全库范围内判定某机构在某季度是否部署了某类功能。为检验这一判定，抽取 100 篇分层样本（50 篇高命中数 + 50 篇随机）逐篇判读，全部证据成立者 2 篇，精确率 2.0%（区间 0.6%—7.0%…"
+  },
+  {
+   "id": "N-177",
+   "line": 254,
+   "section": "4.5.2 精确率",
+   "paper_value": "智能采编 0.0、媒资管理 0.05、技术运维 0.0、内容供给 0.0、培训 0.05",
+   "status": "match",
+   "verify": [
+    "calc",
+    "prec_F_ASSET",
+    "0.05"
+   ],
+   "claim_id": "C-F5-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "prec_F_ASSET=0.05",
+   "excerpt": "规则层以\"功能词 + 部署词\"的组合在全库范围内判定某机构在某季度是否部署了某类功能。为检验这一判定，抽取 100 篇分层样本（50 篇高命中数 + 50 篇随机）逐篇判读，全部证据成立者 2 篇，精确率 2.0%（区间 0.6%—7.0%…"
+  },
+  {
+   "id": "N-178",
+   "line": 256,
+   "section": "4.5.2 精确率",
+   "paper_value": "精确率低于 0.5 即判定为不可用",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/F5/panel_v2_summary.json",
+    "provisional_not_estimable"
+   ],
+   "claim_id": "C-F5-08",
+   "severity": "low",
+   "note": "降级规则见计划 feasibility_thresholds；0.5 为正文复述",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "text outputs/F5/panel_v2_summary.json contains 'provisional_not_estimable'",
+   "excerpt": "这个数字决定了第五项发现的形态。按预设的降级规则，精确率低于 0.5 即判定为不可用于实质推断。本文因此把第五项发现限定为可行性研究：报告面板结构、报告功能可观测性、报告规则层的失败机制，不报告 U、I、G_U、G_I 与任何组间差距。"
+  },
+  {
+   "id": "N-179",
+   "line": 260,
+   "section": "4.5.3 可行性",
+   "paper_value": "1,158 个机构—季度观测单元、10,620 个格",
+   "status": "match",
+   "verify": [
+    "calc",
+    "f5_orgs*f5_q*f5_func",
+    "10620"
+   ],
+   "claim_id": "C-F5-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "f5_orgs*f5_q*f5_func=10620",
+   "excerpt": "面板结构本身是可靠的。1,158 个机构—季度观测单元、10,620 个格、每功能可辨机构数分别为 70、22、145、51、160，说明\"机构在某季度做了某类技术部署\"这一事件在语料中并非完全不存在，只是无法用关键词可靠地识别。这一判断与…"
+  },
+  {
+   "id": "N-180",
+   "line": 260,
+   "section": "4.5.3 可行性",
+   "paper_value": "70、22、145、51、160",
+   "status": "match",
+   "verify": [
+    "calc",
+    "ident_F_EDIT",
+    "70"
+   ],
+   "claim_id": "C-F5-06",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "ident_F_EDIT=70",
+   "excerpt": "面板结构本身是可靠的。1,158 个机构—季度观测单元、10,620 个格、每功能可辨机构数分别为 70、22、145、51、160，说明\"机构在某季度做了某类技术部署\"这一事件在语料中并非完全不存在，只是无法用关键词可靠地识别。这一判断与…"
+  },
+  {
+   "id": "N-181",
+   "line": 267,
+   "section": "4.5.3 可行性",
+   "paper_value": "技术覆盖度的组间差距在观察期内从 0.0926 变为 0.1114",
+   "status": "policy_violation",
+   "verify": [
+    "const",
+    "f5_gu_base",
+    "0.0926"
+   ],
+   "claim_id": "C-F5-08",
+   "severity": "high",
+   "note": "数值与 F5 gap_analysis 一致（0.0926→0.1114），但 gate_G2 §6 硬约束 23 明令『F5 的 U/I/G 禁入正文/摘要/图表』，fig4_data.csv 的 F5 forbidden 亦列『任何 U/I/G_U/G_I/ΔG/覆盖率数值』。",
+   "correct": "",
+   "suggested_fix": "删除本段 U/G 数值，或整段移入附录并标『not_reported/仅供复算』；正文只保留『不可估计』的定性表述",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f5_gu_base=0.0926",
+   "excerpt": "若强行按规则层计算，技术覆盖度的组间差距在观察期内从 0.0926 变为 0.1114，方向是扩大而非收窄；追赶组与领先组的覆盖率分别为 0.3713 与 0.366，差值 −0.0053。这些数字全部标注为 provisional，不进入…"
+  },
+  {
+   "id": "N-182",
+   "line": 267,
+   "section": "4.5.3 可行性",
+   "paper_value": "0.3713 与 0.366，差值 −0.0053",
+   "status": "policy_violation",
+   "verify": [
+    "const",
+    "f5_u_base",
+    "0.3713"
+   ],
+   "claim_id": "C-F5-08",
+   "severity": "high",
+   "note": "同上：U 与 ΔU 属禁写量。",
+   "correct": "",
+   "suggested_fix": "同上条合并处理",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f5_u_base=0.3713",
+   "excerpt": "若强行按规则层计算，技术覆盖度的组间差距在观察期内从 0.0926 变为 0.1114，方向是扩大而非收窄；追赶组与领先组的覆盖率分别为 0.3713 与 0.366，差值 −0.0053。这些数字全部标注为 provisional，不进入…"
+  },
+  {
+   "id": "N-183",
+   "line": 269,
+   "section": "4.5.3 可行性",
+   "paper_value": "7 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "ev_original_innovation",
+    "7"
+   ],
+   "claim_id": "C-F2-07",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const ev_original_innovation=7",
+   "excerpt": "创新事件侧的信号更弱。全账本中 original_innovation 事件 7 条，剔除仅有宣称而无逐字证据的 claim_only 记录后为 4 条，集中在极少数主体。把 4 条事件摊到 177 家机构 × 12 个季度上，绝大多数格为…"
+  },
+  {
+   "id": "N-184",
+   "line": 269,
+   "section": "4.5.3 可行性",
+   "paper_value": "4 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "oi_self_rnd",
+    "4"
+   ],
+   "claim_id": "C-F2-07",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const oi_self_rnd=4",
+   "excerpt": "创新事件侧的信号更弱。全账本中 original_innovation 事件 7 条，剔除仅有宣称而无逐字证据的 claim_only 记录后为 4 条，集中在极少数主体。把 4 条事件摊到 177 家机构 × 12 个季度上，绝大多数格为…"
+  },
+  {
+   "id": "N-185",
+   "line": 269,
+   "section": "4.5.3 可行性",
+   "paper_value": "177 家机构 × 12 个季度",
+   "status": "match",
+   "verify": [
+    "calc",
+    "f5_orgs*f5_q",
+    "2124"
+   ],
+   "claim_id": "C-F5-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "f5_orgs*f5_q=2124",
+   "excerpt": "创新事件侧的信号更弱。全账本中 original_innovation 事件 7 条，剔除仅有宣称而无逐字证据的 claim_only 记录后为 4 条，集中在极少数主体。把 4 条事件摊到 177 家机构 × 12 个季度上，绝大多数格为…"
+  },
+  {
+   "id": "N-186",
+   "line": 273,
+   "section": "4.6 横向对照",
+   "paper_value": "230 条知识项、162 条事件、30 条采用类事件、18,398 篇候选与 6 条可核验边、1,158 个机构—季度",
+   "status": "match",
+   "verify": [
+    "calc",
+    "f1_items+f3_events",
+    "260"
+   ],
+   "claim_id": "C-F1-02",
+   "severity": "low",
+   "note": "五项分母分别可核；此处为并列陈述",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "f1_items+f3_events=260",
+   "excerpt": "五项发现共用一套语料，却不能相加。它们的分析单位不同（知识项、项目队列、采用机构、机构—供方、机构—季度），分母不同（230 条知识项、162 条事件、30 条采用类事件、18,398 篇候选与 6 条可核验边、1,158 个机构—季度），…"
+  },
+  {
+   "id": "N-187",
+   "line": 287,
+   "section": "5.1 门槛",
+   "paper_value": "162 篇",
+   "status": "match",
+   "verify": [
+    "const",
+    "f1_docs",
+    "162"
+   ],
+   "claim_id": "C-F1-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f1_docs=162",
+   "excerpt": "第二道是**可迁移性的门槛**。成果要能被别人学着做，必须留下\"怎样做\"的说明：步骤、人员安排、技术要求、资源投入、失败与调整。这道门槛通过得不好。162 篇讨论被表彰项目的报道共抽出 230 条知识项，其中成果类 96 条、实施类 134…"
+  },
+  {
+   "id": "N-188",
+   "line": 287,
+   "section": "5.1 门槛",
+   "paper_value": "230 条知识项，其中成果类 96 条、实施类 134 条",
+   "status": "match",
+   "verify": [
+    "calc",
+    "f1_outcome+f1_impl",
+    "230"
+   ],
+   "claim_id": "C-F1-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "f1_outcome+f1_impl=230",
+   "excerpt": "第二道是**可迁移性的门槛**。成果要能被别人学着做，必须留下\"怎样做\"的说明：步骤、人员安排、技术要求、资源投入、失败与调整。这道门槛通过得不好。162 篇讨论被表彰项目的报道共抽出 230 条知识项，其中成果类 96 条、实施类 134…"
+  },
+  {
+   "id": "N-189",
+   "line": 287,
+   "section": "5.1 门槛",
+   "paper_value": "1.22（3 分制）",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(trans_out,2)",
+    "1.22"
+   ],
+   "claim_id": "C-F1-03",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(trans_out,2)=1.22",
+   "excerpt": "第二道是**可迁移性的门槛**。成果要能被别人学着做，必须留下\"怎样做\"的说明：步骤、人员安排、技术要求、资源投入、失败与调整。这道门槛通过得不好。162 篇讨论被表彰项目的报道共抽出 230 条知识项，其中成果类 96 条、实施类 134…"
+  },
+  {
+   "id": "N-190",
+   "line": 287,
+   "section": "5.1 门槛",
+   "paper_value": "2.28，却集中在 75 篇文档里（篇均 1.79 条）",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "impl_docs",
+    "77"
+   ],
+   "claim_id": "C-F1-05",
+   "severity": "high",
+   "note": "同 N-096：应为 77 篇 / 1.74 条。",
+   "correct": "77 / 1.74",
+   "suggested_fix": "改为『77 篇文档里（篇均 1.74 条）』",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const impl_docs=77",
+   "excerpt": "第二道是**可迁移性的门槛**。成果要能被别人学着做，必须留下\"怎样做\"的说明：步骤、人员安排、技术要求、资源投入、失败与调整。这道门槛通过得不好。162 篇讨论被表彰项目的报道共抽出 230 条知识项，其中成果类 96 条、实施类 134…"
+  },
+  {
+   "id": "N-191",
+   "line": 287,
+   "section": "5.1 门槛",
+   "paper_value": "62 篇报道（38.3%）",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(doc_no_items/162*100,1)",
+    "38.3"
+   ],
+   "claim_id": "C-F1-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(doc_no_items/162*100,1)=38.3",
+   "excerpt": "第二道是**可迁移性的门槛**。成果要能被别人学着做，必须留下\"怎样做\"的说明：步骤、人员安排、技术要求、资源投入、失败与调整。这道门槛通过得不好。162 篇讨论被表彰项目的报道共抽出 230 条知识项，其中成果类 96 条、实施类 134…"
+  },
+  {
+   "id": "N-192",
+   "line": 297,
+   "section": "5.2 统一解释",
+   "paper_value": "30 条可辨采用类事件",
+   "status": "match",
+   "verify": [
+    "const",
+    "f3_events",
+    "30"
+   ],
+   "claim_id": "C-F3-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f3_events=30",
+   "excerpt": "第三项发现记录了这一结构的一个后果。30 条可辨采用类事件里，独立实施 12 条、持续服务接入 13 条、联合研发 3 条，其中持续服务接入的接收方有 11 条是无法枚举的集体机构；而真正具备\"自己造\"性质的原创创新事件，在全部 614 篇…"
+  },
+  {
+   "id": "N-193",
+   "line": 297,
+   "section": "5.2 统一解释",
+   "paper_value": "11 条是无法枚举的集体机构",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "path_cont_collective",
+    "10"
+   ],
+   "claim_id": "C-F3-03",
+   "severity": "medium",
+   "note": "持续服务接入 13 条中 collective 10 条（named 3）；paths.json 行级可核。",
+   "correct": "10",
+   "suggested_fix": "改为 10 条",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const path_cont_collective=10",
+   "excerpt": "第三项发现记录了这一结构的一个后果。30 条可辨采用类事件里，独立实施 12 条、持续服务接入 13 条、联合研发 3 条，其中持续服务接入的接收方有 11 条是无法枚举的集体机构；而真正具备\"自己造\"性质的原创创新事件，在全部 614 篇…"
+  },
+  {
+   "id": "N-194",
+   "line": 297,
+   "section": "5.2 统一解释",
+   "paper_value": "614 篇相关文档中只有 7 条（剔除仅有宣称而无逐字证据的 3 条后为 4 条）",
+   "status": "match",
+   "verify": [
+    "const",
+    "oi_claim_only",
+    "3"
+   ],
+   "claim_id": "C-F2-07",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const oi_claim_only=3",
+   "excerpt": "第三项发现记录了这一结构的一个后果。30 条可辨采用类事件里，独立实施 12 条、持续服务接入 13 条、联合研发 3 条，其中持续服务接入的接收方有 11 条是无法枚举的集体机构；而真正具备\"自己造\"性质的原创创新事件，在全部 614 篇…"
+  },
+  {
+   "id": "N-195",
+   "line": 299,
+   "section": "5.2 统一解释",
+   "paper_value": "18,398 篇候选文档最后只留下 6 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "f4_candidates",
+    "18398"
+   ],
+   "claim_id": "C-F4-06",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f4_candidates=18398",
+   "excerpt": "第四项发现把这一结构推到关系层。如果连\"谁给谁提供了技术\"都难以核验，那么关于技术依赖、平台依附、供给集中的讨论就缺少可用的经验基础。本文测到的不是网络收缩，是网络几乎不可见：18,398 篇候选文档最后只留下 6 条可验证边。这个结果对既…"
+  },
+  {
+   "id": "N-196",
+   "line": 301,
+   "section": "5.2 统一解释",
+   "paper_value": "2.0%",
+   "status": "match",
+   "verify": [
+    "const",
+    "f5_prec",
+    "0.02"
+   ],
+   "claim_id": "C-F5-04",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f5_prec=0.02",
+   "excerpt": "第五项发现停在可行性层面。技术覆盖与实质创新的双面板在数据上可以搭起来，但规则层的判定精度只有 2.0%，无法承担\"差距扩大还是收窄\"的判断。本文因此不把\"追赶的悖论\"当作已证实的结论，只把它作为待检验的命题：技术扩散可能让使用面变宽，而能…"
+  },
+  {
+   "id": "N-197",
+   "line": 311,
+   "section": "5.4 边界",
+   "paper_value": "60 项冻结队列",
+   "status": "match",
+   "verify": [
+    "const",
+    "projects",
+    "60"
+   ],
+   "claim_id": "C-DATA-04",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const projects=60",
+   "excerpt": "本文的边界有三重。样本边界：60 项冻结队列是 2024 年的一批创新案例，其评审标准、项目类型与后续报道方式都带有特定批次特征，结论不宜直接外推到其他批次或其他行业。测量边界：全部证据来自公开报道，机构不说与机构不做无法区分，本文所有\"为…"
+  },
+  {
+   "id": "N-198",
+   "line": 470,
+   "section": "附录 数据来源",
+   "paper_value": "48 条 claim",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "claims",
+    "49"
+   ],
+   "claim_id": "",
+   "severity": "medium",
+   "note": "claim_ledger.csv 在 F1 回填后为 49 行（DATA 13/F1 6/F2 11/F3 3/F4 8/F5 8）。",
+   "correct": "49",
+   "suggested_fix": "改为 49 条",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "const claims=49",
+   "excerpt": "- 数字来源：`outputs/validate/claim_ledger.csv`（48 条 claim，18 列，逐条附 table/figure/evidence id）"
+  },
+  {
+   "id": "N-199",
+   "line": 473,
+   "section": "附录 数据来源",
+   "paper_value": "R-001—R-069",
+   "status": "match",
+   "verify": [
+    "text",
+    "04_运行日志/run_log.md",
+    "R-069"
+   ],
+   "claim_id": "",
+   "severity": "low",
+   "note": "对账时点 run_log 最大号为 R-069；本次 G3 将追加 R-070，届时需同步为 R-070。",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "text 04_运行日志/run_log.md contains 'R-069'",
+   "excerpt": "- 运行日志：`04_运行日志/run_log.md`（R-001—R-069）"
+  },
+  {
+   "id": "N-200",
+   "line": 477,
+   "section": "附录 写作纪律",
+   "paper_value": "98 家降到 56—58 家再升到 138 家",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/paper/figures/fig2_data.csv",
+    "2024-01,98"
+   ],
+   "claim_id": "C-F2-14",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "missing_claim",
+   "source_evidence": "text outputs/paper/figures/fig2_data.csv contains '2024-01,98'",
+   "excerpt": "1. **观测覆盖**：月度活跃机构从 98 家降到 56—58 家再升到 138 家，任何跨期比较都附当期覆盖与固定面板版本，趋势不作一般化解读。"
+  },
+  {
+   "id": "N-201",
+   "line": 479,
+   "section": "附录 写作纪律",
+   "paper_value": "事件类型错误率在审计中为 20%（21 条中 4 条）",
+   "status": "mismatch",
+   "verify": [
+    "const",
+    "audit_type_wrong",
+    "4"
+   ],
+   "claim_id": "",
+   "severity": "medium",
+   "note": "4/21=19.05%，与 20% 自相矛盾；审计实为 20 条抽样中 4 条 type_wrong（4/20=20%），21 条是 v1.2 需修正的行数（另一件事）。",
+   "correct": "20 条抽样中 4 条（20%）",
+   "suggested_fix": "改为『事件类型错误率 20%（20 条抽样中 4 条）；另按 v1.2 规范修正 21 行』",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "const audit_type_wrong=4",
+   "excerpt": "3. **语义抽取**：双编码一致率 1.0 的计算中 8/12 为双方均判「无事件」，正例基数小，该数值不能当作语义准确率；事件类型错误率在审计中为 20%（21 条中 4 条），已按 v1.2 规范修正 21 行，未重判全部记录。"
+  },
+  {
+   "id": "N-202",
+   "line": 479,
+   "section": "附录 写作纪律",
+   "paper_value": "已按 v1.2 规范修正 21 行",
+   "status": "match",
+   "verify": [
+    "const",
+    "v12_fixed_rows",
+    "21"
+   ],
+   "claim_id": "",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "const v12_fixed_rows=21",
+   "excerpt": "3. **语义抽取**：双编码一致率 1.0 的计算中 8/12 为双方均判「无事件」，正例基数小，该数值不能当作语义准确率；事件类型错误率在审计中为 20%（21 条中 4 条），已按 v1.2 规范修正 21 行，未重判全部记录。"
+  },
+  {
+   "id": "N-203",
+   "line": 480,
+   "section": "附录 写作纪律",
+   "paper_value": "0.100、0.148、0.857",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/F4/edge_precision_report.md",
+    "0.857"
+   ],
+   "claim_id": "C-F4-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "text outputs/F4/edge_precision_report.md contains '0.857'",
+   "excerpt": "4. **F4/F5**：供给边判定三套规则的精确率分别为 0.100、0.148、0.857，可核验边仅 6 条；能力面板规则层精确率 2.0%。二者均按降级规则撤回实质数字，只保留观测下界与可行性判断。"
+  },
+  {
+   "id": "N-204",
+   "line": 480,
+   "section": "附录 写作纪律",
+   "paper_value": "可核验边仅 6 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "edges_rows",
+    "6"
+   ],
+   "claim_id": "C-F4-06",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const edges_rows=6",
+   "excerpt": "4. **F4/F5**：供给边判定三套规则的精确率分别为 0.100、0.148、0.857，可核验边仅 6 条；能力面板规则层精确率 2.0%。二者均按降级规则撤回实质数字，只保留观测下界与可行性判断。"
+  },
+  {
+   "id": "N-205",
+   "line": 480,
+   "section": "附录 写作纪律",
+   "paper_value": "规则层精确率 2.0%",
+   "status": "match",
+   "verify": [
+    "const",
+    "f5_prec",
+    "0.02"
+   ],
+   "claim_id": "C-F5-04",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const f5_prec=0.02",
+   "excerpt": "4. **F4/F5**：供给边判定三套规则的精确率分别为 0.100、0.148、0.857，可核验边仅 6 条；能力面板规则层精确率 2.0%。二者均按降级规则撤回实质数字，只保留观测下界与可行性判断。"
+  },
+  {
+   "id": "N-206",
+   "line": 228,
+   "section": "图 3 注",
+   "paper_value": "各阶段数值见",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/paper/figures/fig3_data.csv",
+    "18398"
+   ],
+   "claim_id": "C-F4-02",
+   "severity": "low",
+   "note": "图 3 数据 CSV 存在且含 8 阶段",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "text outputs/paper/figures/fig3_data.csv contains '18398'",
+   "excerpt": "注：各阶段数值见 `figures/fig3_data.csv`；18,398 篇为「供方别名 ∧ 部署/签约动词同篇」的候选，不含精度含义；最终可核验边 6 条。"
+  },
+  {
+   "id": "N-207",
+   "line": 265,
+   "section": "图 4 注",
+   "paper_value": "四级",
+   "status": "match",
+   "verify": [
+    "text",
+    "outputs/paper/figures/fig4_data.csv",
+    "feasibility_only"
+   ],
+   "claim_id": "",
+   "severity": "low",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "text outputs/paper/figures/fig4_data.csv contains 'feasibility_only'",
+   "excerpt": "注：exploratory／descriptive／limited／feasibility_only 四级；各级可报告量与禁止报告的量为冻结计划 v3 的一部分，见 `figures/fig4_data.csv`。"
+  },
+  {
+   "id": "N-207",
+   "line": 71,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "5,792 个唯一全文哈希",
+   "status": "match",
+   "verify": [
+    "const",
+    "uniq_hash",
+    "5792"
+   ],
+   "claim_id": "C-DATA-02",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const uniq_hash=2049180",
+   "excerpt": "研究窗口为 2024 年 1 月 1 日至 2026 年 10 月 31 日，共 34 个月。基础语料是同一采集系统持续抓取的新闻文本，全集索引包含 2,220,249 条刊发记录，覆盖 199 家媒体，其中 177 家在窗口内有实际发稿。…"
+  },
+  {
+   "id": "N-208",
+   "line": 162,
+   "section": "4.2.1 事件构成",
+   "paper_value": "reported_completed 147 条",
+   "status": "match",
+   "verify": [
+    "const",
+    "status_completed",
+    "147"
+   ],
+   "claim_id": "C-F2-01",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const status_completed=147",
+   "excerpt": "从 614 篇与 60 个项目相关的文档中抽出的事件账本共 162 条。按类型分布，publicity（宣示类，含获奖、入选、挂牌、领导肯定、模式总结）98 条，占 60.5%；deployed（部署）13 条、signed（签约）13 条…"
+  },
+  {
+   "id": "N-209",
+   "line": 80,
+   "section": "3.1 数据与观察窗口",
+   "paper_value": "publication_id = 1951603",
+   "status": "match",
+   "verify": [
+    "sql",
+    "select count(*) from read_parquet('C:\\Users\\13067\\Desktop\\论文\\主流媒体系统性变革\\正式研究\\outputs/staged/documents.parquet') where publication_id=1951603",
+    "1"
+   ],
+   "claim_id": "",
+   "severity": "low",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "no_claim_id",
+   "source_evidence": "sql=1",
+   "excerpt": "项目队列取自 2024 年 9 月 2 日《广西日报》刊发的第四届中国报业深度融合发展创新案例名单（原始记录 publication_id = 1951603），共 60 项，按类别分为传播建设 17、内容供给 21、运营服务 12、数字技…"
+  },
+  {
+   "id": "N-210",
+   "line": 234,
+   "section": "4.4.2 三套规则的精度",
+   "paper_value": "68.9%",
+   "status": "match",
+   "verify": [
+    "calc",
+    "round(r2_still_wrong/r2_n*100,1)",
+    "68.9"
+   ],
+   "claim_id": "C-F4-08",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "round(r2_still_wrong/r2_n*100,1)=68.9",
+   "excerpt": "三套规则各抽全部或分层样本回原文判读，结果如下。第一套规则抽 100 条，判对 10 条，精确率 0.100（95% 置信区间 0.055—0.174）；错误集中于两类：第三方主体采用被误记为发布媒体采用（47/90），渠道分发被误读为技术…"
+  },
+  {
+   "id": "N-211",
+   "line": 234,
+   "section": "4.4.2 三套规则的精度",
+   "paper_value": "0.487—0.974",
+   "status": "match",
+   "verify": [
+    "const",
+    "r3_lo",
+    "0.487"
+   ],
+   "claim_id": "C-F4-05",
+   "severity": "",
+   "note": "",
+   "correct": "",
+   "suggested_fix": "",
+   "ledger_status": "in_ledger",
+   "source_evidence": "const r3_lo=0.4869",
+   "excerpt": "三套规则各抽全部或分层样本回原文判读，结果如下。第一套规则抽 100 条，判对 10 条，精确率 0.100（95% 置信区间 0.055—0.174）；错误集中于两类：第三方主体采用被误记为发布媒体采用（47/90），渠道分发被误读为技术…"
+  }
+ ],
+ "unmapped_tokens": [],
+ "problems": [],
+ "figure_checks": [
+  {
+   "figure": "图 1 事件构成",
+   "path": "outputs/paper/figures/fig1_data.csv",
+   "exists": true,
+   "missing": [],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "figure": "图 2 覆盖漂移",
+   "path": "outputs/paper/figures/fig2_data.csv",
+   "exists": true,
+   "missing": [],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "figure": "图 3 漏斗",
+   "path": "outputs/paper/figures/fig3_data.csv",
+   "exists": true,
+   "missing": [],
+   "ok": true,
+   "note": "fig3 第 2 阶段写『同句±120 字』，与正文 ±300 字 冲突"
+  },
+  {
+   "figure": "图 4 证据等级",
+   "path": "outputs/paper/figures/fig4_data.csv",
+   "exists": true,
+   "missing": [],
+   "ok": true,
+   "note": "；fig4 的 F1 行仍写 R_mention 探路值与『知识项二分未做』，与 §4.1 新口径冲突"
+  }
+ ],
+ "ledger_coverage": {
+  "claims_total": 49,
+  "claims_cited_in_paper": 41,
+  "claims_not_cited": [
+   "C-DATA-11",
+   "C-F1-04",
+   "C-F2-02",
+   "C-F2-08",
+   "C-F2-09",
+   "C-F2-10",
+   "C-F2-11",
+   "C-F5-03"
+  ],
+  "entries_in_ledger": 179,
+  "entries_missing_claim": 18,
+  "missing_claim_ids": [
+   "C-DATA-04b",
+   "C-DATA-13b",
+   "C-DATA-15",
+   "C-DATA-19",
+   "C-F1-02b",
+   "C-F2-14",
+   "C-F3-04",
+   "C-F3-05"
+  ],
+  "note": "missing_claim = 论文正文出现的数字在 claim_ledger.csv 中没有对应 claim（数字本身多可回产物核验），需补账；claims_not_cited = 账本有而正文未用。"
+ },
+ "figure_issues": [
+  {
+   "figure": "fig3_data.csv",
+   "kind": "与正文冲突",
+   "detail": "第 2 阶段注『R1 规则层边（同句±120 字）』，正文与 F4 口径均为『同一段落、±300 字』",
+   "fix": "把 fig3_data.csv 第 2 阶段说明改为 ±300 字"
+  },
+  {
+   "figure": "fig4_data.csv",
+   "kind": "陈旧口径",
+   "detail": "F1 行仍写『R_mention 探路值』『知识项成果/实施二分未做』，与 §4.1 已报告的 230 条（96/134）冲突",
+   "fix": "按 f1_effects.json 重生成 fig4_data.csv 的 F1 行（exploratory；报告量=知识项构成与可核验性）"
+  },
+  {
+   "figure": "fig3_data.csv",
+   "kind": "一致",
+   "detail": "8 阶段 18398/7476/404/326/148/61/7/6 与 P1/P2/P3 精度均与产物一致（含『排除噪声 2060 行』，恰好反证正文 2049 有误）"
+  },
+  {
+   "figure": "fig1_data.csv",
+   "kind": "一致",
+   "detail": "10 类事件 n 与 share 与 events.parquet 一致（publicity 98 / 0.6049）"
+  },
+  {
+   "figure": "fig2_data.csv",
+   "kind": "一致",
+   "detail": "34 月 n_media_with_doc（98→58→138）与 publisher_month.parquet 的 has_doc 计数一致"
+  }
+ ],
+ "conclusion": {
+  "mismatch": 24,
+  "untraceable": 1,
+  "policy_violation": 2,
+  "verdict": "需修"
+ }
+}

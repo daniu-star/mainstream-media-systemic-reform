@@ -1,0 +1,71 @@
+{
+  "shard": 3,
+  "agent": "extraction-c",
+  "spec_version": "extract_spec_v1",
+  "n_docs_read": 21,
+  "n_docs_with_events": 11,
+  "n_events": 21,
+  "by_event_type": {
+    "deployed": 5,
+    "learning": 1,
+    "onward_supply": 3,
+    "operating": 1,
+    "original_innovation": 1,
+    "publicity": 6,
+    "signed": 4
+  },
+  "by_status": {
+    "reported_completed": 18,
+    "reported_occurring": 3
+  },
+  "citation_hit_rate": 1.0,
+  "n_truncated_docs_read_full": 0,
+  "false_positive_candidates": [
+    "P58-346131：论坛致辞中把“传播大脑技术底座”作为机制例证提及，无具体动作、时间与主体，按泛泛提及不抽",
+    "P26-367908：政策理论文章将“理响青年”列为理论宣讲品牌之一，属计划性表述，无具体事件",
+    "P02-81518：第三十五届中国新闻奖获奖作品目录仅列作品/作者，“中国军号”作为发布端出现，无项目动作",
+    "P02-353019：第三十四届中国新闻奖获奖作品目录仅列作品/作者，无项目动作",
+    "P02-527933：同第三十四届获奖目录（重复转载），无项目动作",
+    "P02-528216：同第三十四届获奖目录（重复转载），无项目动作",
+    "P18-1579926：正文只提报纸《新华每日电讯》，未涉“每日学习”栏目，属别名误命中",
+    "P18-1596157：正文只提报纸《新华每日电讯》，未涉“每日学习”栏目，属别名误命中",
+    "P18-1920683：转载新华社都市圈规划稿，只出现报纸名，未涉“每日学习”栏目",
+    "P02-2255247：仅报道客户端组织律师解读国防教育法，单篇内容运营，无建设/采用动作，不抽"
+  ],
+  "difficulties": [
+    "pilot_projects.csv 仅4行（P12/P21/P35/P36），缺 P02/P26/P58/P18；项目名与申报单位改用同目录 p1_project_ranking.csv 补齐，未改动该文件",
+    "P18 三篇均为“新华每日电讯”报纸名误命中，正文未出现“每日学习”栏目，全部不抽",
+    "中国新闻奖获奖作品目录4篇（81518/353019/527933/528216）只列作品与作者，中国军号仅为发布端，不抽",
+    "P58 多起战略合作签约均未写单向供受，按“方向不清不猜”留空 provider/receiver，仅记签约事实",
+    "P58 传播大模型原文未用“自主研发”，但有“国内首个媒体场景大模型”主体证据，记 original_innovation 并降置信度",
+    "同一条事实在多篇报道中各抽 1 条（如《理响青年》入选案例见 298117/378967），不跨篇去重"
+  ],
+  "runtime_minutes": 9,
+  "self_check": {
+    "unique_event_ids": true,
+    "enum_ok": true,
+    "quote_match_all": true,
+    "publication_id_in_pool": true,
+    "n_events_recount": 21
+  },
+  "review": {
+    "file": "review_shard3_by_shard3.jsonl",
+    "n_docs_read": 4,
+    "n_events": 3,
+    "n_docs_with_events": 2,
+    "by_event_type": {
+      "deployed": 1,
+      "learning": 1,
+      "operating": 1
+    },
+    "by_status": {
+      "reported_completed": 2,
+      "reported_occurring": 1
+    },
+    "citation_hit_rate": 1.0,
+    "false_positive_candidates": [
+      "P02-81502：第三十五届中国新闻奖获奖作品目录，仅列作品/作者，无项目动作",
+      "P26-262192：正文仅在“重庆瞭望”对比段描述《理响青年》受众与“视频+”方式，无具体事件"
+    ]
+  }
+}

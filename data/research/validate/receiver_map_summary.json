@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-11-24T12:10:50+00:00",
+  "script": "code/resolve_receivers.py",
+  "n_receiver_names_total": 50,
+  "n_receiver_names_nonempty": 49,
+  "n_mapped": 24,
+  "n_unmapped": 26,
+  "match_rate_over_nonempty_names": 0.4898,
+  "by_method": {
+    "manual_publisher_rule": 18,
+    "unmapped_not_in_panel": 14,
+    "unmapped_not_media": 7,
+    "unmapped_not_single_outlet": 3,
+    "manual_subsidiary_rule": 3,
+    "unmapped_party_gov_body": 1,
+    "manual_operator_rule": 1,
+    "manual_group_flagship_rule": 1,
+    "manual_media_center_rule": 1,
+    "no_name_in_event": 1
+  },
+  "by_approximation": {
+    "none": 26,
+    "publisher_group_to_outlet": 19,
+    "subsidiary_of_group": 3,
+    "operating_company_of_outlet": 1,
+    "city_media_center_to_outlet": 1
+  },
+  "n_needs_review": 8,
+  "duplicate_official_names_in_media_map": [
+    {
+      "official_name": "北京日报",
+      "chosen_media_id": "m9r9_beijing-daily",
+      "dropped_media_ids": [
+        "me113214d5a36"
+      ],
+      "rule": "prefer in_library=True then larger n_docs_total"
+    }
+  ],
+  "ledger": {
+    "n_rows_in_ledger": 162,
+    "n_rows_receiver_resolved_external": 7,
+    "n_rows_receiver_self": 126,
+    "pair_class_counts": {
+      "self": 123,
+      "unresolved": 29,
+      "external": 7,
+      "same_group": 3
+    },
+    "n_rows_self": 123,
+    "n_rows_same_group": 3,
+    "n_rows_external": 7,
+    "n_rows_unresolved": 29,
+    "n_rows_no_name": 0,
+    "n_distinct_external_media": 6,
+    "n_distinct_pairs_external": 6,
+    "n_distinct_pairs_self_or_group": 16
+  },
+  "facts": {
+    "n_facts": 134,
+    "n_facts_with_external_resolved_receiver": 3,
+    "n_facts_with_unresolved_receiver": 51
+  },
+  "discipline": [
+    "unmapped 单列，绝不当 0；不对 media_map 之外的机构做代理",
+    "同一媒体 vs 同集团/同城市 分开标注 approximation，F2 可做敏感性剔除（needs_review 行）",
+    "不改抽取源 jsonl；只新增派生列"
+  ]
+}

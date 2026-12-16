@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-11-24T19:07:44",
+  "scope": "F4 机构—供方边（新闻语料规则层）",
+  "raw": {
+    "rule": "R1 动词+别名 ±300 字",
+    "rows": 7476,
+    "docs": 5394,
+    "direction_known_rows": 404,
+    "clean_rows": 326,
+    "unique_pairs": 148,
+    "sampled": 100,
+    "correct": 10,
+    "precision": 0.1,
+    "wilson_95": [
+      0.0552,
+      0.1744
+    ]
+  },
+  "r2": {
+    "rule": "R2 排除渠道别名+媒体/供方同句连接词+跨度≤60",
+    "rows": 115,
+    "pairs": 61,
+    "judged": 61,
+    "correct": 9,
+    "precision": 0.1475,
+    "wilson_95": [
+      0.0796,
+      0.2572
+    ]
+  },
+  "r3": {
+    "rule": "R3 结构主语（媒体=并列结构第一项且紧邻连接词）",
+    "rows": 15,
+    "pairs": 7,
+    "judged": 7,
+    "correct": 6,
+    "precision": 0.8571,
+    "wilson_95": [
+      0.4869,
+      0.9743
+    ]
+  },
+  "validated_edges": {
+    "rows": 6,
+    "receivers": 5,
+    "providers": 3,
+    "control_groups": 3
+  },
+  "concentration_indices": {
+    "computed": false,
+    "reason": "可验证边仅 6 条、覆盖 5 家媒体，不足以估计 HHI/集中度（见 f4_verdict.md）"
+  },
+  "notes": [
+    "不对原始 884+ 候选直接当边表",
+    "R1/R2/R3 判读均可逐条溯源到 publication_id 与引文",
+    "edges_clean 仅含人工判对边"
+  ]
+}

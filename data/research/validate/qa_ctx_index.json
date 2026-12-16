@@ -1,0 +1,202 @@
+[
+ {
+  "n": "E01",
+  "event_id": "P26-311836-E1",
+  "publication_id": 311836,
+  "event_type": "publicity",
+  "stratum": "publicity",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E01.md",
+  "ctx_len": 405
+ },
+ {
+  "n": "E02",
+  "event_id": "P35-372929-E1",
+  "publication_id": 372929,
+  "event_type": "publicity",
+  "stratum": "publicity",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E02.md",
+  "ctx_len": 1462
+ },
+ {
+  "n": "E03",
+  "event_id": "P35-493195-E1",
+  "publication_id": 493195,
+  "event_type": "publicity",
+  "stratum": "publicity",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E03.md",
+  "ctx_len": 1436
+ },
+ {
+  "n": "E04",
+  "event_id": "P35-536833-E1",
+  "publication_id": 536833,
+  "event_type": "publicity",
+  "stratum": "publicity",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E04.md",
+  "ctx_len": 1968
+ },
+ {
+  "n": "E05",
+  "event_id": "P36-1941727-E1",
+  "publication_id": 1941727,
+  "event_type": "publicity",
+  "stratum": "publicity",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E05.md",
+  "ctx_len": 541
+ },
+ {
+  "n": "E06",
+  "event_id": "P58-1981492-E1",
+  "publication_id": 1981492,
+  "event_type": "publicity",
+  "stratum": "publicity",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E06.md",
+  "ctx_len": 1586
+ },
+ {
+  "n": "E07",
+  "event_id": "P02-359631-E1",
+  "publication_id": 359631,
+  "event_type": "deployed",
+  "stratum": "deployed",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E07.md",
+  "ctx_len": 465
+ },
+ {
+  "n": "E08",
+  "event_id": "P02-377675-E1",
+  "publication_id": 377675,
+  "event_type": "deployed",
+  "stratum": "deployed",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E08.md",
+  "ctx_len": 362
+ },
+ {
+  "n": "E09",
+  "event_id": "P35-525501-E2",
+  "publication_id": 525501,
+  "event_type": "deployed",
+  "stratum": "deployed",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E09.md",
+  "ctx_len": 869
+ },
+ {
+  "n": "E10",
+  "event_id": "P58-1981492-E2",
+  "publication_id": 1981492,
+  "event_type": "deployed",
+  "stratum": "deployed",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E10.md",
+  "ctx_len": 2484
+ },
+ {
+  "n": "E11",
+  "event_id": "P58-2002136-E1",
+  "publication_id": 2002136,
+  "event_type": "deployed",
+  "stratum": "deployed",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E11.md",
+  "ctx_len": 1561
+ },
+ {
+  "n": "E12",
+  "event_id": "P02-359631-E2",
+  "publication_id": 359631,
+  "event_type": "operating",
+  "stratum": "operating",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E12.md",
+  "ctx_len": 465
+ },
+ {
+  "n": "E13",
+  "event_id": "P58-1461514-E1",
+  "publication_id": 1461514,
+  "event_type": "operating",
+  "stratum": "operating",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E13.md",
+  "ctx_len": 2384
+ },
+ {
+  "n": "E14",
+  "event_id": "P36-1941727-E2",
+  "publication_id": 1941727,
+  "event_type": "onward_supply",
+  "stratum": "onward_supply",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E14.md",
+  "ctx_len": 541
+ },
+ {
+  "n": "E15",
+  "event_id": "P58-1981566-E3",
+  "publication_id": 1981566,
+  "event_type": "onward_supply",
+  "stratum": "onward_supply",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E15.md",
+  "ctx_len": 3040
+ },
+ {
+  "n": "E16",
+  "event_id": "P58-1981492-E3",
+  "publication_id": 1981492,
+  "event_type": "signed",
+  "stratum": "signed",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E16.md",
+  "ctx_len": 2203
+ },
+ {
+  "n": "E17",
+  "event_id": "P58-2002136-E4",
+  "publication_id": 2002136,
+  "event_type": "signed",
+  "stratum": "signed",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E17.md",
+  "ctx_len": 2390
+ },
+ {
+  "n": "E18",
+  "event_id": "P26-311836-E2",
+  "publication_id": 311836,
+  "event_type": "learning",
+  "stratum": "learning",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E18.md",
+  "ctx_len": 405
+ },
+ {
+  "n": "E19",
+  "event_id": "P26-1952533-E1",
+  "publication_id": 1952533,
+  "event_type": "learning",
+  "stratum": "learning",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E19.md",
+  "ctx_len": 2351
+ },
+ {
+  "n": "E20",
+  "event_id": "P58-2002136-E3",
+  "publication_id": 2002136,
+  "event_type": "original_innovation",
+  "stratum": "original_innovation",
+  "quote_verbatim": true,
+  "ctx_file": "qa_ctx/E20.md",
+  "ctx_len": 2231
+ }
+]

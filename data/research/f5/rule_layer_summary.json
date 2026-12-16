@@ -1,0 +1,568 @@
+{
+  "schema": "f5_rule_layer_summary/v1",
+  "script_version": "1.0.0",
+  "generated_at": "2026-11-24T20:04:37+08:00",
+  "lexicon_sha256": "d5fa9b1c4e4a4032294d0f8d91f80c2e9c23d60a27525a7b1d8e3e396b8158cb",
+  "universe": {
+    "orgs_in_corpus": 177,
+    "quarters": 12,
+    "cells_total": 2124,
+    "cells_observed": 1158,
+    "observed_share": 0.5452
+  },
+  "rule_layer": {
+    "cells_with_any_deploy_evidence": 915,
+    "share_of_observed": 0.7902,
+    "lead_probe_cells": 695,
+    "lead_probe_universe": 1158,
+    "deviation_pct": 31.7,
+    "within_20pct": false,
+    "caliber_note": "本层 = 功能词与部署词同句/±40 字共现的文档，按 (机构,季度,功能) 计数后取并集；Lead 探针 695 的口径为『功能词 ∧ 部署类词』（词表与共现窗口未落盘，无法逐字复现）。本层按句内共现收紧，若偏差 >20%，差异来自共现窗口与词表宽度（培训/运维类宽词在 Lead 口径下可能计入更多文档）。"
+  },
+  "per_function": {
+    "F_EDIT": {
+      "function_name": "智能采编",
+      "orgs_with_evidence": 70,
+      "cells_with_evidence": 214,
+      "cells_mention_only": 476,
+      "cells_negative_only": 0,
+      "cells_none_observed": 468,
+      "observed_cells": 1158,
+      "not_observed_cells": 966,
+      "docs_mention": 5938,
+      "docs_deploy": 351,
+      "docs_negative": 15,
+      "docs_plan": 574
+    },
+    "F_ASSET": {
+      "function_name": "媒资管理",
+      "orgs_with_evidence": 22,
+      "cells_with_evidence": 44,
+      "cells_mention_only": 337,
+      "cells_negative_only": 0,
+      "cells_none_observed": 777,
+      "observed_cells": 1158,
+      "not_observed_cells": 966,
+      "docs_mention": 2427,
+      "docs_deploy": 54,
+      "docs_negative": 0,
+      "docs_plan": 25
+    },
+    "F_OPS": {
+      "function_name": "技术运维",
+      "orgs_with_evidence": 145,
+      "cells_with_evidence": 694,
+      "cells_mention_only": 272,
+      "cells_negative_only": 0,
+      "cells_none_observed": 192,
+      "observed_cells": 1158,
+      "not_observed_cells": 966,
+      "docs_mention": 41162,
+      "docs_deploy": 3760,
+      "docs_negative": 39,
+      "docs_plan": 1894
+    },
+    "F_CONTENT": {
+      "function_name": "内容供给",
+      "orgs_with_evidence": 51,
+      "cells_with_evidence": 122,
+      "cells_mention_only": 570,
+      "cells_negative_only": 0,
+      "cells_none_observed": 466,
+      "observed_cells": 1158,
+      "not_observed_cells": 966,
+      "docs_mention": 4977,
+      "docs_deploy": 147,
+      "docs_negative": 5,
+      "docs_plan": 70
+    },
+    "F_TRAINING": {
+      "function_name": "培训",
+      "orgs_with_evidence": 160,
+      "cells_with_evidence": 880,
+      "cells_mention_only": 193,
+      "cells_negative_only": 0,
+      "cells_none_observed": 85,
+      "observed_cells": 1158,
+      "not_observed_cells": 966,
+      "docs_mention": 210678,
+      "docs_deploy": 13048,
+      "docs_negative": 270,
+      "docs_plan": 17719
+    }
+  },
+  "per_function_quarter": [
+    {
+      "function_code": "F_EDIT",
+      "quarter": "2024Q1",
+      "orgs_observed": 102,
+      "orgs_with_evidence": 22,
+      "cells_with_evidence": 22
+    },
+    {
+      "function_code": "F_EDIT",
+      "quarter": "2024Q2",
+      "orgs_observed": 65,
+      "orgs_with_evidence": 10,
+      "cells_with_evidence": 10
+    },
+    {
+      "function_code": "F_EDIT",
+      "quarter": "2024Q3",
+      "orgs_observed": 63,
+      "orgs_with_evidence": 10,
+      "cells_with_evidence": 10
+    },
+    {
+      "function_code": "F_EDIT",
+      "quarter": "2024Q4",
+      "orgs_observed": 67,
+      "orgs_with_evidence": 9,
+      "cells_with_evidence": 9
+    },
+    {
+      "function_code": "F_EDIT",
+      "quarter": "2025Q1",
+      "orgs_observed": 74,
+      "orgs_with_evidence": 25,
+      "cells_with_evidence": 25
+    },
+    {
+      "function_code": "F_EDIT",
+      "quarter": "2025Q2",
+      "orgs_observed": 79,
+      "orgs_with_evidence": 13,
+      "cells_with_evidence": 13
+    },
+    {
+      "function_code": "F_EDIT",
+      "quarter": "2025Q3",
+      "orgs_observed": 95,
+      "orgs_with_evidence": 6,
+      "cells_with_evidence": 6
+    },
+    {
+      "function_code": "F_EDIT",
+      "quarter": "2025Q4",
+      "orgs_observed": 105,
+      "orgs_with_evidence": 15,
+      "cells_with_evidence": 15
+    },
+    {
+      "function_code": "F_EDIT",
+      "quarter": "2026Q1",
+      "orgs_observed": 112,
+      "orgs_with_evidence": 20,
+      "cells_with_evidence": 20
+    },
+    {
+      "function_code": "F_EDIT",
+      "quarter": "2026Q2",
+      "orgs_observed": 119,
+      "orgs_with_evidence": 25,
+      "cells_with_evidence": 25
+    },
+    {
+      "function_code": "F_EDIT",
+      "quarter": "2026Q3",
+      "orgs_observed": 139,
+      "orgs_with_evidence": 41,
+      "cells_with_evidence": 41
+    },
+    {
+      "function_code": "F_EDIT",
+      "quarter": "2026Q4",
+      "orgs_observed": 138,
+      "orgs_with_evidence": 18,
+      "cells_with_evidence": 18
+    },
+    {
+      "function_code": "F_ASSET",
+      "quarter": "2024Q1",
+      "orgs_observed": 102,
+      "orgs_with_evidence": 4,
+      "cells_with_evidence": 4
+    },
+    {
+      "function_code": "F_ASSET",
+      "quarter": "2024Q2",
+      "orgs_observed": 65,
+      "orgs_with_evidence": 4,
+      "cells_with_evidence": 4
+    },
+    {
+      "function_code": "F_ASSET",
+      "quarter": "2024Q3",
+      "orgs_observed": 63,
+      "orgs_with_evidence": 3,
+      "cells_with_evidence": 3
+    },
+    {
+      "function_code": "F_ASSET",
+      "quarter": "2024Q4",
+      "orgs_observed": 67,
+      "orgs_with_evidence": 4,
+      "cells_with_evidence": 4
+    },
+    {
+      "function_code": "F_ASSET",
+      "quarter": "2025Q1",
+      "orgs_observed": 74,
+      "orgs_with_evidence": 1,
+      "cells_with_evidence": 1
+    },
+    {
+      "function_code": "F_ASSET",
+      "quarter": "2025Q2",
+      "orgs_observed": 79,
+      "orgs_with_evidence": 1,
+      "cells_with_evidence": 1
+    },
+    {
+      "function_code": "F_ASSET",
+      "quarter": "2025Q3",
+      "orgs_observed": 95,
+      "orgs_with_evidence": 3,
+      "cells_with_evidence": 3
+    },
+    {
+      "function_code": "F_ASSET",
+      "quarter": "2025Q4",
+      "orgs_observed": 105,
+      "orgs_with_evidence": 4,
+      "cells_with_evidence": 4
+    },
+    {
+      "function_code": "F_ASSET",
+      "quarter": "2026Q1",
+      "orgs_observed": 112,
+      "orgs_with_evidence": 4,
+      "cells_with_evidence": 4
+    },
+    {
+      "function_code": "F_ASSET",
+      "quarter": "2026Q2",
+      "orgs_observed": 119,
+      "orgs_with_evidence": 3,
+      "cells_with_evidence": 3
+    },
+    {
+      "function_code": "F_ASSET",
+      "quarter": "2026Q3",
+      "orgs_observed": 139,
+      "orgs_with_evidence": 12,
+      "cells_with_evidence": 12
+    },
+    {
+      "function_code": "F_ASSET",
+      "quarter": "2026Q4",
+      "orgs_observed": 138,
+      "orgs_with_evidence": 1,
+      "cells_with_evidence": 1
+    },
+    {
+      "function_code": "F_OPS",
+      "quarter": "2024Q1",
+      "orgs_observed": 102,
+      "orgs_with_evidence": 67,
+      "cells_with_evidence": 67
+    },
+    {
+      "function_code": "F_OPS",
+      "quarter": "2024Q2",
+      "orgs_observed": 65,
+      "orgs_with_evidence": 36,
+      "cells_with_evidence": 36
+    },
+    {
+      "function_code": "F_OPS",
+      "quarter": "2024Q3",
+      "orgs_observed": 63,
+      "orgs_with_evidence": 35,
+      "cells_with_evidence": 35
+    },
+    {
+      "function_code": "F_OPS",
+      "quarter": "2024Q4",
+      "orgs_observed": 67,
+      "orgs_with_evidence": 39,
+      "cells_with_evidence": 39
+    },
+    {
+      "function_code": "F_OPS",
+      "quarter": "2025Q1",
+      "orgs_observed": 74,
+      "orgs_with_evidence": 45,
+      "cells_with_evidence": 45
+    },
+    {
+      "function_code": "F_OPS",
+      "quarter": "2025Q2",
+      "orgs_observed": 79,
+      "orgs_with_evidence": 50,
+      "cells_with_evidence": 50
+    },
+    {
+      "function_code": "F_OPS",
+      "quarter": "2025Q3",
+      "orgs_observed": 95,
+      "orgs_with_evidence": 54,
+      "cells_with_evidence": 54
+    },
+    {
+      "function_code": "F_OPS",
+      "quarter": "2025Q4",
+      "orgs_observed": 105,
+      "orgs_with_evidence": 62,
+      "cells_with_evidence": 62
+    },
+    {
+      "function_code": "F_OPS",
+      "quarter": "2026Q1",
+      "orgs_observed": 112,
+      "orgs_with_evidence": 61,
+      "cells_with_evidence": 61
+    },
+    {
+      "function_code": "F_OPS",
+      "quarter": "2026Q2",
+      "orgs_observed": 119,
+      "orgs_with_evidence": 77,
+      "cells_with_evidence": 77
+    },
+    {
+      "function_code": "F_OPS",
+      "quarter": "2026Q3",
+      "orgs_observed": 139,
+      "orgs_with_evidence": 94,
+      "cells_with_evidence": 94
+    },
+    {
+      "function_code": "F_OPS",
+      "quarter": "2026Q4",
+      "orgs_observed": 138,
+      "orgs_with_evidence": 74,
+      "cells_with_evidence": 74
+    },
+    {
+      "function_code": "F_CONTENT",
+      "quarter": "2024Q1",
+      "orgs_observed": 102,
+      "orgs_with_evidence": 7,
+      "cells_with_evidence": 7
+    },
+    {
+      "function_code": "F_CONTENT",
+      "quarter": "2024Q2",
+      "orgs_observed": 65,
+      "orgs_with_evidence": 22,
+      "cells_with_evidence": 22
+    },
+    {
+      "function_code": "F_CONTENT",
+      "quarter": "2024Q3",
+      "orgs_observed": 63,
+      "orgs_with_evidence": 7,
+      "cells_with_evidence": 7
+    },
+    {
+      "function_code": "F_CONTENT",
+      "quarter": "2024Q4",
+      "orgs_observed": 67,
+      "orgs_with_evidence": 5,
+      "cells_with_evidence": 5
+    },
+    {
+      "function_code": "F_CONTENT",
+      "quarter": "2025Q1",
+      "orgs_observed": 74,
+      "orgs_with_evidence": 15,
+      "cells_with_evidence": 15
+    },
+    {
+      "function_code": "F_CONTENT",
+      "quarter": "2025Q2",
+      "orgs_observed": 79,
+      "orgs_with_evidence": 6,
+      "cells_with_evidence": 6
+    },
+    {
+      "function_code": "F_CONTENT",
+      "quarter": "2025Q3",
+      "orgs_observed": 95,
+      "orgs_with_evidence": 4,
+      "cells_with_evidence": 4
+    },
+    {
+      "function_code": "F_CONTENT",
+      "quarter": "2025Q4",
+      "orgs_observed": 105,
+      "orgs_with_evidence": 9,
+      "cells_with_evidence": 9
+    },
+    {
+      "function_code": "F_CONTENT",
+      "quarter": "2026Q1",
+      "orgs_observed": 112,
+      "orgs_with_evidence": 12,
+      "cells_with_evidence": 12
+    },
+    {
+      "function_code": "F_CONTENT",
+      "quarter": "2026Q2",
+      "orgs_observed": 119,
+      "orgs_with_evidence": 17,
+      "cells_with_evidence": 17
+    },
+    {
+      "function_code": "F_CONTENT",
+      "quarter": "2026Q3",
+      "orgs_observed": 139,
+      "orgs_with_evidence": 14,
+      "cells_with_evidence": 14
+    },
+    {
+      "function_code": "F_CONTENT",
+      "quarter": "2026Q4",
+      "orgs_observed": 138,
+      "orgs_with_evidence": 4,
+      "cells_with_evidence": 4
+    },
+    {
+      "function_code": "F_TRAINING",
+      "quarter": "2024Q1",
+      "orgs_observed": 102,
+      "orgs_with_evidence": 91,
+      "cells_with_evidence": 91
+    },
+    {
+      "function_code": "F_TRAINING",
+      "quarter": "2024Q2",
+      "orgs_observed": 65,
+      "orgs_with_evidence": 47,
+      "cells_with_evidence": 47
+    },
+    {
+      "function_code": "F_TRAINING",
+      "quarter": "2024Q3",
+      "orgs_observed": 63,
+      "orgs_with_evidence": 50,
+      "cells_with_evidence": 50
+    },
+    {
+      "function_code": "F_TRAINING",
+      "quarter": "2024Q4",
+      "orgs_observed": 67,
+      "orgs_with_evidence": 52,
+      "cells_with_evidence": 52
+    },
+    {
+      "function_code": "F_TRAINING",
+      "quarter": "2025Q1",
+      "orgs_observed": 74,
+      "orgs_with_evidence": 60,
+      "cells_with_evidence": 60
+    },
+    {
+      "function_code": "F_TRAINING",
+      "quarter": "2025Q2",
+      "orgs_observed": 79,
+      "orgs_with_evidence": 64,
+      "cells_with_evidence": 64
+    },
+    {
+      "function_code": "F_TRAINING",
+      "quarter": "2025Q3",
+      "orgs_observed": 95,
+      "orgs_with_evidence": 70,
+      "cells_with_evidence": 70
+    },
+    {
+      "function_code": "F_TRAINING",
+      "quarter": "2025Q4",
+      "orgs_observed": 105,
+      "orgs_with_evidence": 78,
+      "cells_with_evidence": 78
+    },
+    {
+      "function_code": "F_TRAINING",
+      "quarter": "2026Q1",
+      "orgs_observed": 112,
+      "orgs_with_evidence": 80,
+      "cells_with_evidence": 80
+    },
+    {
+      "function_code": "F_TRAINING",
+      "quarter": "2026Q2",
+      "orgs_observed": 119,
+      "orgs_with_evidence": 94,
+      "cells_with_evidence": 94
+    },
+    {
+      "function_code": "F_TRAINING",
+      "quarter": "2026Q3",
+      "orgs_observed": 139,
+      "orgs_with_evidence": 103,
+      "cells_with_evidence": 103
+    },
+    {
+      "function_code": "F_TRAINING",
+      "quarter": "2026Q4",
+      "orgs_observed": 138,
+      "orgs_with_evidence": 91,
+      "cells_with_evidence": 91
+    }
+  ],
+  "scan": {
+    "runtime_scan_s": 0.0,
+    "agg_rows_with_mention": 1094,
+    "cache": "reuse"
+  },
+  "lead_probe_function_scale": {
+    "智能采编": 16722,
+    "媒资": 1458,
+    "技术运维": 16428,
+    "内容供给": 4344,
+    "培训": 207959,
+    "note": "Lead 探针全库功能词规模；本层同名词表的文档量为 docs_mention（见 per_function），差异为词表宽度不同，非漏数。"
+  },
+  "policy": {
+    "unknown_not_zero": "未观测机构-季度计数为 null，面板 has_evidence 为 null，不填 0",
+    "mention_not_deploy": "提及 ≠ 部署；只有 deploy_doc 计入 has_deploy_evidence",
+    "rule_precision": "规则层精确率由 50 篇人工判读校准，见 rule_precision_report.md（本轮 200 行样本见 reading pack）"
+  },
+  "reading_pack": {
+    "path": "正式研究\\outputs\\F5\\f5_reading_pack.parquet",
+    "n_rows": 226,
+    "pick_meta": {
+      "n_requested": 300,
+      "n_picked": 226
+    },
+    "packs": [
+      {
+        "pack_id": "F5P01",
+        "n": 38
+      },
+      {
+        "pack_id": "F5P02",
+        "n": 38
+      },
+      {
+        "pack_id": "F5P03",
+        "n": 38
+      },
+      {
+        "pack_id": "F5P04",
+        "n": 38
+      },
+      {
+        "pack_id": "F5P05",
+        "n": 37
+      },
+      {
+        "pack_id": "F5P06",
+        "n": 37
+      }
+    ]
+  }
+}

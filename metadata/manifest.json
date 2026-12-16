@@ -1,0 +1,3530 @@
+{
+ "generated_at": "2026-12-16T16:48:48+0800",
+ "repo_files": 382,
+ "repo_bytes": 273561709,
+ "repo_mib": 260.9,
+ "files": [
+  {
+   "path": ".gitattributes",
+   "bytes": 119,
+   "sha256": "43dfb9b4fdad54d7a424bd72b9fae6f5ffc1f7f0421cabbfaa9f0690f4ab51ae",
+   "description": ""
+  },
+  {
+   "path": ".gitignore",
+   "bytes": 193,
+   "sha256": "92ce6f0edcb36db4698bd86fe3c714d01102a5c95ae6d25197789bee70f3e215",
+   "description": ""
+  },
+  {
+   "path": "CHANGELOG.md",
+   "bytes": 1525,
+   "sha256": "bcf3002742e0388663982449d28ad67dca70ac07a6c75b5368b82287994aca75",
+   "description": "版本记录"
+  },
+  {
+   "path": "CITATION.cff",
+   "bytes": 1188,
+   "sha256": "852da376cfde8fd62961324d504fef105f7be72eda60850d7ed686e1decde0a6",
+   "description": "引用信息"
+  },
+  {
+   "path": "DATA_LICENSE.md",
+   "bytes": 2361,
+   "sha256": "0e9ab01ad9301dc07a6ff720dc58d9a5de6daae82cb7a81bfcbbb42b3cebadaf",
+   "description": "数据许可与权利声明"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1067,
+   "sha256": "b6d22fdad6d9c057b6f4d61654ecbf58a5fbb26f358dc566b98d2417bab9d0ca",
+   "description": "代码许可（MIT）"
+  },
+  {
+   "path": "README.md",
+   "bytes": 12832,
+   "sha256": "f8273a8493fb648c4cbd7fba86610e9be5335439ca89040f849346357e082cd5",
+   "description": "数据仓库总说明"
+  },
+  {
+   "path": "code/README.md",
+   "bytes": 1522,
+   "sha256": "51d4283d70576206efb9c7eb8e4ffb314400a1fcda3ff06dbdee1af78753f171",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/build_ledger.py",
+   "bytes": 22020,
+   "sha256": "fc8fb4a896a90f60296a10b39a67fd8498ab334a8b6897e5e1195d3904161c23",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/build_p2_shards.py",
+   "bytes": 5773,
+   "sha256": "4dd29e78e4fe78ea0c58a5421618c0ab26f45e9d0c2bee34a81f55227905fe32",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/build_paper_full.py",
+   "bytes": 8500,
+   "sha256": "64c7b6fc5c783faf56b3a64cd28d505f3bf7693dacfc79411d7f2c4a1f8ab30d",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/build_paper_v2.py",
+   "bytes": 8673,
+   "sha256": "83cd951c137ee4cff504b766b84b3ccc07db3ca3dc723f15a6db4d30c7ec060f",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/build_paper_v3.py",
+   "bytes": 6999,
+   "sha256": "3ac9bc2c3ddd8bc4b40d54d66e631f81a85f9714499b7672f9920faa73546496",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/build_pilot_pool.py",
+   "bytes": 7466,
+   "sha256": "2dec78497c911edb9ae0df8eb918610798c2a717a6f0d0afdff69ca24c529d48",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/build_pilot_shards.py",
+   "bytes": 2672,
+   "sha256": "bde27ab87557da5fff5c934c025308bb97c5bbb5283cc119b1a2c84fae99215d",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/check_citations.py",
+   "bytes": 3628,
+   "sha256": "fdb2ab9a2e740defc88323e5e5786b95733fda6db6fb7e96615e15b80ff1d52e",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/docx/build_clean_docx.py",
+   "bytes": 1405,
+   "sha256": "89e271c6af53d710334e3b6a4d0b04c18e531184b834f006ac4625688a12b586",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/docx/build_revision_docx.py",
+   "bytes": 12139,
+   "sha256": "e0dd841f627a5fcbf3ac972a900045f8230c7f59a8ee8043e05391b59933890a",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/docx/build_sample_table_docx.py",
+   "bytes": 3087,
+   "sha256": "2b4ca44590f77c3dda0dd0d7278c727fca1ca016300145d1a76c99b0d10af180",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/docx/md_common.py",
+   "bytes": 21611,
+   "sha256": "8a51ea6881f6f38ad8297efea630e3b40c61d72491db3d6cad7b0a84fa4ee149",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/docx/verify_docx.py",
+   "bytes": 22243,
+   "sha256": "127539a44e4ffbfaf6193c95de97ba4768a3cef833e03fbc476b41a4bd9bd6c0",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f1/build_pairs.py",
+   "bytes": 14581,
+   "sha256": "ec35d5332a0925a64cb03f9645a25df57b580245a5bee7eb96062689ed19848d",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f2/track_events.py",
+   "bytes": 16694,
+   "sha256": "02bfdbcbf2785d29fc305081d163c532f7a87f9d915a5775ac4043163a419bff",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f2/track_events_v2.py",
+   "bytes": 26193,
+   "sha256": "10683941b7712c3c8edaa2ee1543fbaa5fb1932773489ee22be6201a7f59f6e0",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f3/paths.py",
+   "bytes": 13723,
+   "sha256": "9a37d66a7d5060062b5cb1edc7db19f8d4822d4706528a9c5ef5aacbff54aee6",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f4/_append_r052.py",
+   "bytes": 2798,
+   "sha256": "d27f8e88603f86bd188257d5add34d6ade07915dd1d64022abc4f93869abd306",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f4/build_provider_edges.py",
+   "bytes": 15562,
+   "sha256": "3742dc029a6906e1cacf8e1229243d432504f76c967f7664dd444c59c07dbc65",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f4/f4_verdict_build.py",
+   "bytes": 16280,
+   "sha256": "571e4f369ff675a31faa77efb028663a0f413440be6d82dca29995b9e26aaafa",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f4/network.py",
+   "bytes": 12273,
+   "sha256": "2bd30fd4be23cd9997500d6c4105f1832e6964f2b87ea3e4d04898c4a634b115",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f4/provider_lexicon.py",
+   "bytes": 9052,
+   "sha256": "0a030eb5ac23e39714d63f319492c29be4ffd6e1736ffeba38a15e589262413e",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f4/r2_strict.py",
+   "bytes": 11171,
+   "sha256": "63b2e9247956b35c45a144ecac4bfe33f10e5d28e60eb146562a18f5e698c782",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f4/r3_subject.py",
+   "bytes": 12105,
+   "sha256": "1c8929ee07a5e16cc02c743b86540c5d4754c63c38be8a7efc823013e9570849",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f4/sample_edges.py",
+   "bytes": 6139,
+   "sha256": "9ea0d405b97ac68075f3b544affa6b8655d961a113a1f3696dd3b4f7ec6491af",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f5/_probe_rule.py",
+   "bytes": 4035,
+   "sha256": "65e7b99494c860c4e2981525bbbf8d2ecc00c334bec03e3c1fe97ad9be286cce",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f5/_probe_rule2.py",
+   "bytes": 3210,
+   "sha256": "62ffbd13e773c9e427b046985864dbbb1c1784c3ac146d29756571977fd7562d",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f5/_probe_rule3.py",
+   "bytes": 3322,
+   "sha256": "678479ba32fa9ab221a30b858889075e1959aec24e724271114eb14256747ede",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f5/build_rule_layer.py",
+   "bytes": 29521,
+   "sha256": "f33fed6344958d05d1e59d4bbf7a4930640124bf93d66f7c085209a863e2bfac",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f5/judge_precision.py",
+   "bytes": 9946,
+   "sha256": "9c4d14d51635d628da6235526eb3ccdffe53c4f953ecd529eafc7a2095a072f3",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f5/make_precision_sample.py",
+   "bytes": 5727,
+   "sha256": "e7b860d164ac2b4e3b1a1b5d3ea983e6fdd4379af861c2e2b79bbe3e938a2d40",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f5/make_random_sample.py",
+   "bytes": 3300,
+   "sha256": "e1c8f9a86e732de1257fce07cdd721773ddaa83566a113a810fff3d11f112df5",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f5/panel.py",
+   "bytes": 17947,
+   "sha256": "3aea88a1c5fea4eb38bae8557dafd9d9bd535b3a54b70e5d23bfb1fc314141e5",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/f5/panel_build.py",
+   "bytes": 13378,
+   "sha256": "6ef9bf858c1b3da37806215a899d3fdb401ebdbe974c4c27dc26e28947dab25a",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/figures/check_fig_spec.py",
+   "bytes": 11953,
+   "sha256": "769575a964a4e957f2200b4e9d82fb5e55a36a015a78eb57cba08414f5900594",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/figures/make_figs.py",
+   "bytes": 20315,
+   "sha256": "c754a3ba50699a454c3581b08d44f338c165f5430dd1eb72ad120e8ef21ae982",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/ingest.py",
+   "bytes": 22004,
+   "sha256": "32246e7b4871358983aad08743aa23453cfe51722f6a89f4283c0c8271a8458e",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/judge_semantic.py",
+   "bytes": 8600,
+   "sha256": "c9e6e23376eec53a8baf4f5e6669fe2e6fbc2f8bcf5cf245875a413560e5d222",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/ledger_schema.py",
+   "bytes": 23707,
+   "sha256": "a1fb9c533f59d50dc22ebd860c0f2884e099b5cd2b3642b3339c74de271d72b9",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/llm_rewrite_sections.py",
+   "bytes": 2689,
+   "sha256": "b4627c1ae1e4b1be0ac224f1219482c8a6b7ab9efad2badfaa283bf223d02713",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/llm_write.py",
+   "bytes": 4350,
+   "sha256": "cbea2f43a9959763991269f7f1510dd52c68430bf7272b0618d1dd2a1b8b4893",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/longitudinal/__init__.py",
+   "bytes": 80,
+   "sha256": "ebb40d175aefbcb378d02d31a43cdff28b79c9195f104a031cc4700f766b763c",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/longitudinal/calendar.py",
+   "bytes": 10652,
+   "sha256": "5f26cc754689e383f304cf693e6b99e4e4ef79e0d8d804fb541c6c2ed1293962",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/longitudinal/cohort_windows.py",
+   "bytes": 9176,
+   "sha256": "4779b03d3ae1ec59fa4f3df3cfc31ae22feacd56ac6d4695364d18d73196901c",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/longitudinal/coverage.py",
+   "bytes": 12879,
+   "sha256": "064b6c7ab80628443fc6143084a61e5a700501a597d26d7163e8bd0d8e465cfe",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/longitudinal/event_time.py",
+   "bytes": 7510,
+   "sha256": "9f9b9c3da418adbcb1b3dfe2c6b77f8ee4394c268d34ac0807eeacf677badac0",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/longitudinal/manifest.py",
+   "bytes": 4395,
+   "sha256": "2bbf90f28f281e9c0cd5420c6020a9819b979eccc9566f9d345ddaa35b3ccfd9",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/longitudinal/network_periods.py",
+   "bytes": 7232,
+   "sha256": "e7e82d1160bb605a74feca33dcb76da492584bd07accc352f76f429f580cdf69",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/longitudinal/org_panel.py",
+   "bytes": 29002,
+   "sha256": "8d72d70e151aa7eda43ce8e04428dfd5ae0506d4c5662b737fdc6dedc0294d43",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/manifest.py",
+   "bytes": 12790,
+   "sha256": "2b5e805f9358ecdc6d1dd322555f621887ec759ae77b6f51ab99be1a9139e376",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/registry.py",
+   "bytes": 47484,
+   "sha256": "7b5665dcc293a346e8e7290d20641891fdf872942462d3af87c883e39df0ae3e",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/resolve_receivers.py",
+   "bytes": 29643,
+   "sha256": "9d2c56b9d947dfd023b6ef4f229bc5e84625f7fbf8d11e3f85208b0f771f2845",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/retrieve.py",
+   "bytes": 73171,
+   "sha256": "607911ebd57bffcec81a08be85004372e224bdacf5d393158201e67b6f9a2eb6",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/run.py",
+   "bytes": 6412,
+   "sha256": "68462abf34b38a19533ef02894798bac92e2194f47f89af4441712613be89d68",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/style_check_v2.py",
+   "bytes": 5750,
+   "sha256": "f0cd5676381e89994dc0e9ff65dd17fce25918f78c0cde56ef98c843c35d1295",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/validate_events.py",
+   "bytes": 9577,
+   "sha256": "12612bc3df073e2d4925c97b94ccc3b8358bcd0f231feecd67aaa8cc27f9118d",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/research/validate_facts.py",
+   "bytes": 28823,
+   "sha256": "5c3cb81d3ec023932fe4c310e1cefc2feac9de337120555a00679f864d07c486",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/tests/conftest.py",
+   "bytes": 332,
+   "sha256": "b74f2e9cc7c0183bd0f97a1b40d4f8731f23267639f5825d6fc5970630283b6c",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/tests/test_ingest_contract.py",
+   "bytes": 7812,
+   "sha256": "d4eb71e567ef3ef70acb44cd75dd049929da3e74b9cfd9a35556e2d6549bb70a",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/tests/test_ledger_contract.py",
+   "bytes": 18375,
+   "sha256": "d8b99a8bbef7e97e5e3525b43bcccedbe95fe4a5624e92bddf83b0a84fdf8868",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/tests/test_longitudinal_calendar.py",
+   "bytes": 6703,
+   "sha256": "685f29e72b853be9390e346eb921d6705a42bfad840715c96234f645a4d92676",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/tests/test_longitudinal_coverage.py",
+   "bytes": 6325,
+   "sha256": "74c4d3df487c9251da4581c4a243722ff2d50bb9d388183710d8435de0493784",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/tests/test_longitudinal_event_time.py",
+   "bytes": 5845,
+   "sha256": "ec96b3af12ac9714048740e0eb1ac6219c8fddf15dc3b4d59298f6596d7ea769",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/tests/test_longitudinal_org_panel.py",
+   "bytes": 8856,
+   "sha256": "e3e1c2e8f4be651c48618c599645662b01e040e1cf4d9a7cc9d9db3fec50fce1",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/tests/test_longitudinal_windows.py",
+   "bytes": 6867,
+   "sha256": "f0fbcf8ddb498712bac860209e55de8ab72c645eadd87f1c75b2efe4e1639505",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/tests/test_registry_peer_contract.py",
+   "bytes": 6014,
+   "sha256": "a96a79252c1ecee9099c9d0ba119e29245d0149b0a0510ddc3754148b08cd6d7",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/tests/test_retrieval_contract.py",
+   "bytes": 4733,
+   "sha256": "5ce2a69ada6bb19940b7f27d8c8b335a2fdcef1a074fdb9fbdb3ceda6a3aad93",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "code/tests/test_v2_caliber_contract.py",
+   "bytes": 8317,
+   "sha256": "94697dcb571fd874aaf2cae20d26d5aef346dd6384e7b57d5170030d95a45d3f",
+   "description": "研究代码（见 code/README.md）"
+  },
+  {
+   "path": "data/README.md",
+   "bytes": 1523,
+   "sha256": "adfa99fe89b115f2866e302ff2bc7b406d085f5205d407d2fb8197f478f4e5fa",
+   "description": ""
+  },
+  {
+   "path": "data/filtered/去重组/duplicate_groups.csv",
+   "bytes": 13442608,
+   "sha256": "82f6d0915affd6d953f22c0ba818629e6b530ed7cc1eebcd635091693504d8d0",
+   "rows": 92752,
+   "cols": 7,
+   "description": "精确同文组（5,792 组）"
+  },
+  {
+   "path": "data/filtered/筛选数据.csv",
+   "bytes": 97118916,
+   "sha256": "fe3f143a0ed7013b77686565f950ee005ddf3d16b8027fc900d31b4d4a57f613",
+   "rows": 6716,
+   "cols": 25,
+   "description": "主题筛选正文 6,716 条 × 25 列（含 body_text）"
+  },
+  {
+   "path": "data/filtered/筛选数据.parquet",
+   "bytes": 21050945,
+   "sha256": "b104fa7985eb5db5bb4def2ae11e28071457ba86166ab096f781c95795015e90",
+   "rows": 6716,
+   "cols": 26,
+   "columns": [
+    "publication_id",
+    "tier",
+    "score",
+    "thin",
+    "lexicon_version",
+    "terms",
+    "families",
+    "matched_fields",
+    "dup_sha",
+    "media_id",
+    "official_name",
+    "media_type",
+    "level",
+    "region",
+    "province",
+    "publish_date",
+    "title",
+    "author",
+    "source_label",
+    "canonical_url",
+    "content_sha256_full",
+    "content_kind",
+    "text_kind",
+    "date_source",
+    "body_text",
+    "body_len"
+   ],
+   "description": "同上 parquet 版（6,716 × 25）"
+  },
+  {
+   "path": "data/filtered/筛选数据_精简.csv",
+   "bytes": 4484516,
+   "sha256": "98b8d4bb340753c587418545ba67bcee5449d1fd49387095c87a9bf0f2324042",
+   "rows": 16538,
+   "cols": 22,
+   "description": "筛选正文精简版（去掉长正文）"
+  },
+  {
+   "path": "data/fulltext/README.md",
+   "bytes": 3565,
+   "sha256": "f62a4419f50c1273872763a6a36f06bd1fc7dc783c30a1d7128f6297d38bb841",
+   "description": "全库 222 万篇正文（Release 资产）说明与还原方法"
+  },
+  {
+   "path": "data/paper/build_report.json",
+   "bytes": 283,
+   "sha256": "5da9f9d9548099998823a574ce44fd6c77494d65ef5c5bfcb04491c4384fc921",
+   "description": ""
+  },
+  {
+   "path": "data/paper/less_ai_tone_detect.json",
+   "bytes": 7500,
+   "sha256": "5dcc74c776f4e2c65dd37151557b03e3c4fbfc4d1fd2d63467293e745c5ec6b0",
+   "description": ""
+  },
+  {
+   "path": "data/paper/style_check.json",
+   "bytes": 2339,
+   "sha256": "aa2ff27b46392fdb86e10f6c3694ddc84e9b80276a3b69516683d485698fc184",
+   "description": ""
+  },
+  {
+   "path": "data/paper/分稿/00_摘要.md",
+   "bytes": 1682,
+   "sha256": "fe9aea1b478b8938d6678eabb64fbb8d9f9812c48b7df692812dd8f2eaad4727",
+   "description": "论文分稿（Markdown）"
+  },
+  {
+   "path": "data/paper/分稿/01_引言.md",
+   "bytes": 2026,
+   "sha256": "f4aa5e9bb627283675dc9d1ca0fd1939907b63148eb0029702969988c33ae272",
+   "description": "论文分稿（Markdown）"
+  },
+  {
+   "path": "data/paper/分稿/02_文献综述.md",
+   "bytes": 10306,
+   "sha256": "fbefc36df2bd8218fa0155741a359d2f858ef0f56f8c53bec919b4bca83d8b82",
+   "description": "论文分稿（Markdown）"
+  },
+  {
+   "path": "data/paper/分稿/03_研究设计.md",
+   "bytes": 6638,
+   "sha256": "6eedd0673720f734bae63b4914adff6f9c2ed1a6c3781cb1535579e5b7268f08",
+   "description": "论文分稿（Markdown）"
+  },
+  {
+   "path": "data/paper/分稿/04_研究发现.md",
+   "bytes": 19505,
+   "sha256": "26ce03c1dd958b0e95be19db61ec91b44d59a4035b94e37a6cc738f03e9c9d68",
+   "description": "论文分稿（Markdown）"
+  },
+  {
+   "path": "data/paper/分稿/05_结论.md",
+   "bytes": 5108,
+   "sha256": "035d9f41a8822d36c838648061782dea3524be822910d73a8d706067c13c6e0d",
+   "description": "论文分稿（Markdown）"
+  },
+  {
+   "path": "data/paper/图表/README.md",
+   "bytes": 7866,
+   "sha256": "9a8886c91b25d84b7709c174078ed08b486ac41f56f0181756f598c600568c1f",
+   "description": "论文图表（pdf/png/csv）"
+  },
+  {
+   "path": "data/paper/图表/fig1_data.csv",
+   "bytes": 417,
+   "sha256": "a94c0d58d99559e17ad5e641a0893dce34b5ecd5d701e7ee2edf93c91719288f",
+   "rows": 10,
+   "cols": 5,
+   "description": "论文图表（pdf/png/csv）"
+  },
+  {
+   "path": "data/paper/图表/fig1_event_composition.pdf",
+   "bytes": 50843,
+   "sha256": "fb6b1bf15d09a45c4203b8262ceccda8f7fe5f37fe5045d117d0aa6e8fb6c1d1",
+   "description": "论文图表（pdf/png/csv）"
+  },
+  {
+   "path": "data/paper/图表/fig1_event_composition.png",
+   "bytes": 143577,
+   "sha256": "bcb088305355f82bd768141c581aeb6c689c0e77323c7175b849f8640de7d186",
+   "description": "论文图表（pdf/png/csv）"
+  },
+  {
+   "path": "data/paper/图表/fig2_coverage_drift.pdf",
+   "bytes": 31351,
+   "sha256": "81447ab251c0430f62754f31809f578746c58948e6965978c72424ba9b1317c1",
+   "description": "论文图表（pdf/png/csv）"
+  },
+  {
+   "path": "data/paper/图表/fig2_coverage_drift.png",
+   "bytes": 135583,
+   "sha256": "77eab7ba65aaab8a8227e215b4f7ccdc2ebf31d1ed4915a74382e91743c72f91",
+   "description": "论文图表（pdf/png/csv）"
+  },
+  {
+   "path": "data/paper/图表/fig2_data.csv",
+   "bytes": 688,
+   "sha256": "447a2ff015f8ee726265396f53147f9d1830d767a541e5badf22666719103c81",
+   "rows": 34,
+   "cols": 4,
+   "description": "论文图表（pdf/png/csv）"
+  },
+  {
+   "path": "data/paper/图表/fig3_data.csv",
+   "bytes": 841,
+   "sha256": "dbcc0472a2baf9af13770e1ef550b8783d989810503bb5f8e932e5dcca0eab73",
+   "rows": 11,
+   "cols": 5,
+   "description": "论文图表（pdf/png/csv）"
+  },
+  {
+   "path": "data/paper/图表/fig3_f4_funnel.pdf",
+   "bytes": 46277,
+   "sha256": "c1cb69ac05cf4ccd1d8903f280dd8dde462d48fc1f44b4da960b82c2b6ce3e50",
+   "description": "论文图表（pdf/png/csv）"
+  },
+  {
+   "path": "data/paper/图表/fig3_f4_funnel.png",
+   "bytes": 177208,
+   "sha256": "5eb7b28d7f9a37b82f3984bb6ffe274bf2f500f223c1b764ddeb98d5db608f34",
+   "description": "论文图表（pdf/png/csv）"
+  },
+  {
+   "path": "data/paper/图表/fig4_data.csv",
+   "bytes": 1341,
+   "sha256": "d516989014b6bbdb9efcbb11a6b60f315aeb9122fc4ec1699a0fec5e8a71853b",
+   "rows": 5,
+   "cols": 6,
+   "description": "论文图表（pdf/png/csv）"
+  },
+  {
+   "path": "data/paper/图表/fig4_evidence_tiers.pdf",
+   "bytes": 83717,
+   "sha256": "57335b6db4208b3c38616aace37249b1390a1f577b62850d0ad2bb084dbee91a",
+   "description": "论文图表（pdf/png/csv）"
+  },
+  {
+   "path": "data/paper/图表/fig4_evidence_tiers.png",
+   "bytes": 388324,
+   "sha256": "2fca002517166ecd839caa7795264d442c0cb4642ad994e6311e9b35750b846a",
+   "description": "论文图表（pdf/png/csv）"
+  },
+  {
+   "path": "data/paper/图表设计方案.md",
+   "bytes": 50169,
+   "sha256": "734599177306d7bc0d4987225e9699a56a8c013e649e4b5b2468d668b879a7ed",
+   "description": "五组图设计规格（SSCI Q1 对标）"
+  },
+  {
+   "path": "data/paper/研究样本表.csv",
+   "bytes": 1783,
+   "sha256": "9be750b3a07a949d48960f54e61c41450248d02f9d3ffb0efc5763d14da9b1d9",
+   "rows": 13,
+   "cols": 5,
+   "description": "研究样本变量结构与各层规模（表 1）"
+  },
+  {
+   "path": "data/paper/论文全文_v3.docx",
+   "bytes": 72309,
+   "sha256": "6a24fee6bc15f38a9baf00f4c9804dbcd18a84cde5cbae08b899fae644f62e88",
+   "description": "论文全文（v3，Word）"
+  },
+  {
+   "path": "data/paper/论文全文_v3.md",
+   "bytes": 62739,
+   "sha256": "d7b476b5ceaa49bbdc68d8066ed999861deff9705b7617a30c7bf360118fca99",
+   "description": "论文全文（v3，Markdown）"
+  },
+  {
+   "path": "data/raw/README_原始交付包_v6.md",
+   "bytes": 6052,
+   "sha256": "edcf40e83b36db64ef87164a3fc1d0b4890bb9b32e0aafeb6e11f4dc601ca524",
+   "description": "v6 交付包原始 README"
+  },
+  {
+   "path": "data/raw/_as_delivered/全库统计_按媒体_原表头.csv",
+   "bytes": 21904,
+   "sha256": "0eaf5aa0c97b2f272af6d3f0c034867c11bcaeb82d6db75cdf024b8d0adc8769",
+   "rows": 199,
+   "cols": 11,
+   "description": "按原始交付包表头保留的统计文件（用于对照）"
+  },
+  {
+   "path": "data/raw/lexicon/systemic-reform.yaml",
+   "bytes": 8534,
+   "sha256": "3d53accea5d49bdacce0861904293dae6f9d377e8864b8147aa225a338f146de",
+   "description": "主题词库（系统性变革，yaml）"
+  },
+  {
+   "path": "data/raw/manifest_原始交付包_20261123_0345.json",
+   "bytes": 1975,
+   "sha256": "1b061f9f5632c689e7bc077214f7d35870336fd01584cc08bd1962ea944a1e30",
+   "description": ""
+  },
+  {
+   "path": "data/raw/manifest_原始交付包_v6.json",
+   "bytes": 19287,
+   "sha256": "cfafc4b1cd209077fdc76a2fdce1aa6950bc1e350e93cb3c74b3d5a03dc68449",
+   "description": "v6 交付包原始 manifest"
+  },
+  {
+   "path": "data/raw/media_199.csv",
+   "bytes": 25775,
+   "sha256": "44b12a2033625b97aea821430ed038bd686adc76b51e4d65fe80d20df09faf66",
+   "rows": 199,
+   "cols": 11,
+   "description": "199 家媒体池元数据（media_id、名称、形态、层级、区域、省份、纳入理由）"
+  },
+  {
+   "path": "data/raw/pipeline/emit_topic_rules.py",
+   "bytes": 9865,
+   "sha256": "31fe47d57ddcba59bcc68ac028dd4f8ee9eef2847c9b53964b115fdab463bbb2",
+   "description": "主题筛选/交付导出脚本"
+  },
+  {
+   "path": "data/raw/pipeline/export_handoff.py",
+   "bytes": 30124,
+   "sha256": "94ef6f65ddf7bcea39aa361d176c71d6f542995847f977528c6a0e9f8143e1b1",
+   "description": "主题筛选/交付导出脚本"
+  },
+  {
+   "path": "data/raw/pipeline/label_topic.py",
+   "bytes": 6882,
+   "sha256": "5a596fb1c08d4347e90fb753a811d6c128f4e8523fe8ddafab8a23c830f54e99",
+   "description": "主题筛选/交付导出脚本"
+  },
+  {
+   "path": "data/raw/pipeline/topic.py",
+   "bytes": 16930,
+   "sha256": "85bcbffa58b8e6311b060eb01e748ef5324e9717ff8f6cb1c023f9f1e6642393",
+   "description": "主题筛选/交付导出脚本"
+  },
+  {
+   "path": "data/raw/samples/样本_A.csv",
+   "bytes": 10660,
+   "sha256": "cdfca6b9ad68ede163636a1e6f69d79d5ec1cc4b222f4e473eb8b7c4f35c077b",
+   "rows": 50,
+   "cols": 8,
+   "description": "主题分层抽样样本（A/B/C/W 各 50 篇）"
+  },
+  {
+   "path": "data/raw/samples/样本_B.csv",
+   "bytes": 10260,
+   "sha256": "273a3cd8432348715a5fc3d294a99f08d958ed1d897ab2de6432cda7fb793acb",
+   "rows": 50,
+   "cols": 8,
+   "description": "主题分层抽样样本（A/B/C/W 各 50 篇）"
+  },
+  {
+   "path": "data/raw/samples/样本_C.csv",
+   "bytes": 10894,
+   "sha256": "606cb0daf3d6ff3b731813a258e6fbba03ceac7ad33e9c73f65506a63dc13726",
+   "rows": 50,
+   "cols": 8,
+   "description": "主题分层抽样样本（A/B/C/W 各 50 篇）"
+  },
+  {
+   "path": "data/raw/samples/样本_W.csv",
+   "bytes": 9621,
+   "sha256": "d88c39bda594f7c1ba3508d0a84237220598887c341d70687f5ac9c274b29d37",
+   "rows": 50,
+   "cols": 8,
+   "description": "主题分层抽样样本（A/B/C/W 各 50 篇）"
+  },
+  {
+   "path": "data/raw/主题规则_v6.json",
+   "bytes": 10868,
+   "sha256": "729911f302ec9a179cc91dabaf3bc04445b34bdc3fb38cd9aac472564108ed28",
+   "description": "主题筛选规则（词表与匹配配置，v6）"
+  },
+  {
+   "path": "data/raw/主题规则_v6.md",
+   "bytes": 4673,
+   "sha256": "a8dc13cc44181db315f41184748b34e0a275b1fff260ca9d3b9c2d90c03f5177",
+   "description": "主题筛选规则说明（v6）"
+  },
+  {
+   "path": "data/raw/全库总量统计.md",
+   "bytes": 2807,
+   "sha256": "5040af976c92817c0ab673a85a53d862534134e054098798c0d6944a3338b90c",
+   "description": "原始交付包所附全库总量统计（含按轨道/层级/大区/月度）"
+  },
+  {
+   "path": "data/raw/全库索引.csv.xz",
+   "bytes": 42259404,
+   "sha256": "8361f564e0b01f427f8f75dd568ff581146bd4fb8e0629251934c80d68a56c58",
+   "description": "全库索引（2,220,249 条，6 列，不含正文；xz 压缩）"
+  },
+  {
+   "path": "data/raw/全库索引.parquet",
+   "bytes": 78276555,
+   "sha256": "55fb76b647fe07bc294aef6b9610853c40565f944e78159f5a23008b60df86a1",
+   "rows": 2220249,
+   "cols": 7,
+   "columns": [
+    "publication_id",
+    "pub_date",
+    "media_id",
+    "title",
+    "path",
+    "content_kind",
+    "ym"
+   ],
+   "description": "全库索引（2,220,249 条，7 列，由交付 CSV 转 parquet）"
+  },
+  {
+   "path": "data/raw/全库统计_按媒体.csv",
+   "bytes": 21904,
+   "sha256": "9e3e6172a95affbba366e8a2936a189b0f14c98ba1017e2636b16bff00a768b7",
+   "rows": 199,
+   "cols": 11,
+   "description": "199 家媒体逐家篇数、有稿天数、首末日期、站点（表头列序已修正）"
+  },
+  {
+   "path": "data/raw/全库统计_按年月.csv",
+   "bytes": 659,
+   "sha256": "3f8c112d88e693d663ba4e1fb173798232375f3c60aa739285db079ec09b9366",
+   "rows": 34,
+   "cols": 3,
+   "description": "34 个月逐月篇数与有稿媒体数"
+  },
+  {
+   "path": "data/raw/抓取任务状态.csv",
+   "bytes": 2356,
+   "sha256": "4fcc4718a30cf9de86912f321910f77c7e8d3a65a522359475ea45c1597e56bf",
+   "rows": 40,
+   "cols": 3,
+   "description": "采集任务状态 × 最后错误 的聚合计数"
+  },
+  {
+   "path": "data/raw/统计_筛选结果.md",
+   "bytes": 5568,
+   "sha256": "5d29aa349afb1f569d9e42b58c682ddabf85eb4055903c07b8a8d1d680911abd",
+   "description": "主题筛选结果统计（v6）"
+  },
+  {
+   "path": "data/research/audit/_alias_precision_stats.json",
+   "bytes": 2386,
+   "sha256": "027317d78bbb51d335a0c1c41502f99f53dd76ed2a0433137bcb0960b126fb26",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/_alias_rule_eval.json",
+   "bytes": 3699,
+   "sha256": "32a9774dc75e5d55f78656311627592f6e7ef1e35c4eaa0c9e96773fa2df5507",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/_alias_rules.py",
+   "bytes": 6317,
+   "sha256": "1875c87f85f565ef315376cfd1c309be9757cc945dbba8d3f2af4658a18c1cbb",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/_build_alias_precision.py",
+   "bytes": 9936,
+   "sha256": "593ad49cccf9bcee039892f87da10de186079ec9af214ec29d7f07cc5e0e14a0",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/_evidence.json",
+   "bytes": 199796,
+   "sha256": "95f563652d9d6f4fa09daeaa6c3d12410ff2d4e61febdd134806844b86c96717",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/alias_conflicts.md",
+   "bytes": 35395,
+   "sha256": "5f0d3fa445dc79aa06e458582b81b3e664ac91764aa167d23b2ba00ae1ad98d0",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/alias_precision_judged.csv",
+   "bytes": 78326,
+   "sha256": "ea394afb454bb454570a26e36f79ba66b3ed741540671748f1d921f05c693b54",
+   "rows": 50,
+   "cols": 20,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/alias_precision_report.md",
+   "bytes": 11825,
+   "sha256": "42aba877e0a82432e2f9516e9578c48736d0bc70da9fdafeb91cd450a1532630",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/alias_precision_sample.csv",
+   "bytes": 71856,
+   "sha256": "5e45e82c62d5147b882249045ca87ebc9943c93730f82aa92ea6ea56648d9103",
+   "rows": 50,
+   "cols": 16,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/capability_check.md",
+   "bytes": 4288,
+   "sha256": "8da1718bfdbdcf3c854c9e8dbc7da71986e8b3670bf707cad0e9ff82e0856759",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/capability_check_v2.md",
+   "bytes": 7362,
+   "sha256": "06170ae77f174f5e7bc933f882f0fcd88e27a0ea6ff47785c3fde8706cae33e3",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/capability_stats.json",
+   "bytes": 4339,
+   "sha256": "045145463ef415bedd345150579aeeff5fb6d91ac8bfd93badd87c754ba8755a",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/capability_stats_v2.json",
+   "bytes": 5621,
+   "sha256": "1ae01febaa82b6a8fea0170362979b764848f75e6ebaec6c5ede17a4defbec21",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/ingest_report.json",
+   "bytes": 8127,
+   "sha256": "4f1fc587fd643653958768dad9630fb76b4385992dc98ce5341d08548e650a76",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/manifest_staged.json",
+   "bytes": 20742,
+   "sha256": "b6dab2620679dfb0eb46f907f4573469a5aa3befc9cd18465f1a5213c2524194",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/peer_cases.md",
+   "bytes": 17342,
+   "sha256": "2b41eafe02d7520804a6fa19c5362edc9969ea847349b34abd4fc58f244b74b6",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/recall_judgment.csv",
+   "bytes": 19387,
+   "sha256": "7bcc6d1401ffcd0cb75af3c70b36e4a9143fb57761b6e2b0f3245a00523809e1",
+   "rows": 100,
+   "cols": 11,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/recall_sample.csv",
+   "bytes": 2383400,
+   "sha256": "a795ffe730c05f5700636b5c90041ee8d5f6e9593e7bf9cae50c0108c1cf3d44",
+   "rows": 100,
+   "cols": 8,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/registry_report.json",
+   "bytes": 2957,
+   "sha256": "299a508f5d7ddf2773bc89143d26f46676e6bd07eec697a66778e282ac551bca",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/retrieval_lexicon.json",
+   "bytes": 2759,
+   "sha256": "86861481a31f440d0d3a3711dc8eedd98b93104d91ecbb9c5abcaff301266ed2",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/audit/retrieval_stats.json",
+   "bytes": 2225,
+   "sha256": "cd326a80cab014efec954babf2d045e8ebd0196a91736ee65073c5465b29e5ec",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/config/analysis_plan.yaml",
+   "bytes": 130234,
+   "sha256": "7d0b29269ac1712a81c72f8b15e110140f0798ca5b2becfa4622a92fad757b34",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/config/analysis_plan_v0.yaml",
+   "bytes": 5276,
+   "sha256": "5d4c0a1bbe5dea2db3af33929895a20e255a5bf635217f31840e28274db4c8b5",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/config/frozen/analysis_plan_v2.sha256",
+   "bytes": 105,
+   "sha256": "c263f8febeae96c1aed44a7e176da1ac2472d2544f331bb26584073b6de77322",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/config/frozen/analysis_plan_v3.sha256",
+   "bytes": 105,
+   "sha256": "83351d7e9235e62a45b242e8bc03e1cbe3555322f6a26f0509f5d8de32759157",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/config/frozen/freeze_checklist.md",
+   "bytes": 18462,
+   "sha256": "ce0ff542696ac241a784d7ba4a31076ab071b5d641de778dab81a6109c2a943a",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/EXTRACTION_SPEC_v1.1.md",
+   "bytes": 9736,
+   "sha256": "9b65178ce3f07f57bb9c17d14c6b188d554f738387ddb4a9d80e6d0a90938abb",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/EXTRACTION_SPEC_v1.2.md",
+   "bytes": 6606,
+   "sha256": "cca8d3b6847f50dda243aacfcce0a28f65be93271e733a07dc0e5d73ea08ddbf",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/EXTRACTION_SPEC_v1.md",
+   "bytes": 6985,
+   "sha256": "0d44c02d2e3852cc4a5a2eea49da53d7944672707e196fcb421b206c7d0cc2a6",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/doc_level_shard1.jsonl",
+   "bytes": 30468,
+   "sha256": "957e07f580aa50171f352cb3ba029ea5b54a3a3102276f2fcc446080ffc575eb",
+   "rows": 101,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/doc_level_shard2.jsonl",
+   "bytes": 30908,
+   "sha256": "0222bd35f23934383374a35fa75c3c67276602381a33a0e5ba8e6af9c3f75f3d",
+   "rows": 102,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/doc_level_shard3.jsonl",
+   "bytes": 30908,
+   "sha256": "3bd57e453fae767343b5006b87b0a5b15e6df8e04f35633f1c497333eeedc4c3",
+   "rows": 103,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/doc_level_shard4.jsonl",
+   "bytes": 31265,
+   "sha256": "8f95e756d07ca057961efb09bb66c1158dc051146c85575c57f0ba4b18f5f335",
+   "rows": 103,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/doc_level_shard5.jsonl",
+   "bytes": 31085,
+   "sha256": "7e3da34aaa5868e7f848bb0ea7a03c04ccf95539cf8197cf1e2578abc326cee3",
+   "rows": 102,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/doc_level_shard6.jsonl",
+   "bytes": 31425,
+   "sha256": "2f6a68be959991c04a188e546187a46572ad9bcb9f0d003cba992ab115656bff",
+   "rows": 103,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/events_shard1.jsonl",
+   "bytes": 32110,
+   "sha256": "47c6bff271b9ca72809868f692527118fce3d492df19e85258f2becb164f208a",
+   "rows": 37,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/events_shard2.jsonl",
+   "bytes": 27192,
+   "sha256": "2e8420f8b5921f39e12da065f089cb3bc2751084263cf66a5aec19f0fd8ff93c",
+   "rows": 31,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/events_shard3.jsonl",
+   "bytes": 22358,
+   "sha256": "23aae2ce34413f52469b689bb69b453165c33770375d0941158e24f23c8aae98",
+   "rows": 25,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/events_shard4.jsonl",
+   "bytes": 13132,
+   "sha256": "fb7bea5a6eec914536b68d92e93efac3e0b18cc8b2d07cd9ed006fb46b0a98db",
+   "rows": 15,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/events_shard5.jsonl",
+   "bytes": 19962,
+   "sha256": "f3e26a7524dea3eb49996143710fa3c086f5ffbfc9cf9c0c03fe8c6b7e273eeb",
+   "rows": 23,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/events_shard6.jsonl",
+   "bytes": 26885,
+   "sha256": "abdeb6ef45222b11ba4445e37b3fc6635032ffa3bdb298a3f4c3d7946cd417d1",
+   "rows": 31,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/fix_report_shard1.md",
+   "bytes": 8329,
+   "sha256": "ef4d324e44f33dd015c0c4cc4430b2c89e86960572eb33bec0fc77d00c407b8a",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/fix_report_shard2.md",
+   "bytes": 6813,
+   "sha256": "bb525e14b0179984e3f4ebab4cbc57c53f7c9149769da479fe666b715df23d64",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/fix_report_shard3.md",
+   "bytes": 5082,
+   "sha256": "f9baf8b7e5d44f85b561e8b1f5088a8bc3c7dd2e4792c41340720b571871c783",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/fix_report_shard4.md",
+   "bytes": 4035,
+   "sha256": "4d6ed33235663f48c02d2209ac2e7b78b4afe47f91723ae5957c6b64567569f7",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/fix_report_shard5.md",
+   "bytes": 3979,
+   "sha256": "228caace14737522543e23d994aca5bcc50c24e65149851a6012f45f79e8d1d1",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/fix_report_shard6.md",
+   "bytes": 4695,
+   "sha256": "62eec3ff98597bb49d45c38e45c48a0e3cccdcf1139b75002032e03906e794f3",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/p1_project_ranking.csv",
+   "bytes": 5929,
+   "sha256": "332ac216f067b6a23a8cc3f28fb884028f0cd504e6420e90388873dae70179f0",
+   "rows": 60,
+   "cols": 7,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/p1_project_tiers.json",
+   "bytes": 5905,
+   "sha256": "d3ec88fee3f157a8632f942376402a3b7059ceed85b437e93acdcd100fb197fb",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/p2_pool.parquet",
+   "bytes": 1338072,
+   "sha256": "8f13dd59d5d338da7de467f9e25a6ca01e43c2e40b04857463dfa5243d61df8e",
+   "rows": 614,
+   "cols": 21,
+   "columns": [
+    "publication_id",
+    "shard",
+    "media_id",
+    "official_name",
+    "title",
+    "publish_date",
+    "body_len",
+    "body_excerpt",
+    "truncated",
+    "projects",
+    "n_projects",
+    "applicant_units",
+    "in_r2",
+    "match_types",
+    "alias_types",
+    "cooccur",
+    "has_adoption_language",
+    "dup_group_id",
+    "cluster_size",
+    "content_kind",
+    "text_kind"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/p2_pool_meta.json",
+   "bytes": 1230,
+   "sha256": "85238329227b5480bd0cb6844acdf496310e11a97035fc795e12edea56da6636",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/p2_shard1.parquet",
+   "bytes": 262492,
+   "sha256": "fe377bff0f382c35d1a8fe432220fc0c97c9fc97c338cae7748a7ad4f08bfb3d",
+   "rows": 101,
+   "cols": 20,
+   "columns": [
+    "publication_id",
+    "media_id",
+    "official_name",
+    "title",
+    "publish_date",
+    "body_len",
+    "body_excerpt",
+    "truncated",
+    "projects",
+    "n_projects",
+    "applicant_units",
+    "in_r2",
+    "match_types",
+    "alias_types",
+    "cooccur",
+    "has_adoption_language",
+    "dup_group_id",
+    "cluster_size",
+    "content_kind",
+    "text_kind"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/p2_shard2.parquet",
+   "bytes": 285044,
+   "sha256": "488285d143aad8ff2eccb513e754ef3edbe4b2485f5595dd9e94793af34fe7c5",
+   "rows": 102,
+   "cols": 20,
+   "columns": [
+    "publication_id",
+    "media_id",
+    "official_name",
+    "title",
+    "publish_date",
+    "body_len",
+    "body_excerpt",
+    "truncated",
+    "projects",
+    "n_projects",
+    "applicant_units",
+    "in_r2",
+    "match_types",
+    "alias_types",
+    "cooccur",
+    "has_adoption_language",
+    "dup_group_id",
+    "cluster_size",
+    "content_kind",
+    "text_kind"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/p2_shard3.parquet",
+   "bytes": 300568,
+   "sha256": "d07db51082efd6e6cae3a473310e9e47ee527fe00407a3bb38d718497953cc06",
+   "rows": 103,
+   "cols": 20,
+   "columns": [
+    "publication_id",
+    "media_id",
+    "official_name",
+    "title",
+    "publish_date",
+    "body_len",
+    "body_excerpt",
+    "truncated",
+    "projects",
+    "n_projects",
+    "applicant_units",
+    "in_r2",
+    "match_types",
+    "alias_types",
+    "cooccur",
+    "has_adoption_language",
+    "dup_group_id",
+    "cluster_size",
+    "content_kind",
+    "text_kind"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/p2_shard4.parquet",
+   "bytes": 299252,
+   "sha256": "c9453f1cca9160d30d7c7c4c609efa8c4eb795cc80cc76488785ecc40c68ac9f",
+   "rows": 103,
+   "cols": 20,
+   "columns": [
+    "publication_id",
+    "media_id",
+    "official_name",
+    "title",
+    "publish_date",
+    "body_len",
+    "body_excerpt",
+    "truncated",
+    "projects",
+    "n_projects",
+    "applicant_units",
+    "in_r2",
+    "match_types",
+    "alias_types",
+    "cooccur",
+    "has_adoption_language",
+    "dup_group_id",
+    "cluster_size",
+    "content_kind",
+    "text_kind"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/p2_shard5.parquet",
+   "bytes": 254614,
+   "sha256": "8124108577def743c9f8b136851a0694ad43cccc054be1d21f94a48d627f97f4",
+   "rows": 102,
+   "cols": 20,
+   "columns": [
+    "publication_id",
+    "media_id",
+    "official_name",
+    "title",
+    "publish_date",
+    "body_len",
+    "body_excerpt",
+    "truncated",
+    "projects",
+    "n_projects",
+    "applicant_units",
+    "in_r2",
+    "match_types",
+    "alias_types",
+    "cooccur",
+    "has_adoption_language",
+    "dup_group_id",
+    "cluster_size",
+    "content_kind",
+    "text_kind"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/p2_shard6.parquet",
+   "bytes": 288352,
+   "sha256": "74d942ed22cead8d2ba8f5a3998f09ed22841b51da847e1fae393ae6cb8409c2",
+   "rows": 103,
+   "cols": 20,
+   "columns": [
+    "publication_id",
+    "media_id",
+    "official_name",
+    "title",
+    "publish_date",
+    "body_len",
+    "body_excerpt",
+    "truncated",
+    "projects",
+    "n_projects",
+    "applicant_units",
+    "in_r2",
+    "match_types",
+    "alias_types",
+    "cooccur",
+    "has_adoption_language",
+    "dup_group_id",
+    "cluster_size",
+    "content_kind",
+    "text_kind"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/pilot_pool.parquet",
+   "bytes": 813539,
+   "sha256": "d6c2b85589c14c47ebab0d57f18beb55e51adb611a97d644ac12e580befdfd71",
+   "rows": 63,
+   "cols": 12,
+   "columns": [
+    "publication_id",
+    "media_id",
+    "publish_date",
+    "title",
+    "body_text",
+    "body_len",
+    "projects",
+    "n_projects",
+    "match_terms",
+    "best_match",
+    "body_excerpt",
+    "truncated"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/pilot_pool_stats.json",
+   "bytes": 1815,
+   "sha256": "d08376bd789c4a363b2fe97f620adac0a253f0df244a8a53772c975003b90867",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/pilot_projects.csv",
+   "bytes": 666,
+   "sha256": "7755e67cf3a9683e48a9e1ac4dc9e5cd9cb5701f82e93fee60feded352f5a6c1",
+   "rows": 6,
+   "cols": 5,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/pilot_shards.parquet",
+   "bytes": 814027,
+   "sha256": "1467e665d3d6a5a1efd56b6dd0d251c414443a46e7bfbe43a1b355eaf87f73d7",
+   "rows": 63,
+   "cols": 14,
+   "columns": [
+    "publication_id",
+    "shard",
+    "media_id",
+    "publish_date",
+    "title",
+    "body_text",
+    "body_excerpt",
+    "truncated",
+    "body_len",
+    "projects",
+    "n_projects",
+    "match_terms",
+    "best_match",
+    "review_shard"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/pilot_v1/events_shard1_pilot_v1.jsonl",
+   "bytes": 7926,
+   "sha256": "233d6b361653bb676228eba1b56ef74391713fa90298fa2efd258f7dd0f9f504",
+   "rows": 12,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/pilot_v1/events_shard3_pilot_v1.jsonl",
+   "bytes": 13812,
+   "sha256": "bfef32bf79d065b3626057c4306b5becf1662ac03d9f2346a6f61c93f76a6da1",
+   "rows": 21,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/pilot_v1/review_shard1_by_shard1_pilot_v1.jsonl",
+   "bytes": 642,
+   "sha256": "342440b9905b56e67bfe252f46d00d4d30255b901af67af57169d41a1daf4f14",
+   "rows": 1,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/pilot_v1/summary_shard1_pilot_v1.json",
+   "bytes": 3738,
+   "sha256": "f992662b4a09c15aeb027a823dbd8b30eb2c4597f381ab16e25d7baa462493cf",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/pilot_v1/summary_shard3_pilot_v1.json",
+   "bytes": 3373,
+   "sha256": "c995c09e918cd274f860990937cc5aa7532972dfbba1b40b7c300b8c4741ab69",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/review_shard1_by_shard1.jsonl",
+   "bytes": 642,
+   "sha256": "342440b9905b56e67bfe252f46d00d4d30255b901af67af57169d41a1daf4f14",
+   "rows": 1,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/review_shard2_by_shard2.jsonl",
+   "bytes": 612,
+   "sha256": "4eead847a10e168eb01541b8dfd1ed4c8cb83700ae8a404093ec033316203957",
+   "rows": 1,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/review_shard3_by_shard3.jsonl",
+   "bytes": 1928,
+   "sha256": "a29bee0b3b8119f5e0025da383ca9ded8719d3fe3e0ef90ccc653871a04c2e7e",
+   "rows": 3,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/summary_shard1.json",
+   "bytes": 11381,
+   "sha256": "288c806b1483a7107ec27338ae14b568ad8772aae534123c055004f2dca71a38",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/summary_shard2.json",
+   "bytes": 8896,
+   "sha256": "ecd711221ecfb739aaff56c8ee0376b350693e3a45c6e7df271035638a05a14d",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/summary_shard3.json",
+   "bytes": 13385,
+   "sha256": "c5e1386351e0cd1e2538fa06bf1d2907d601429f48b8b4e5f917cc26a516ee3d",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/summary_shard4.json",
+   "bytes": 12570,
+   "sha256": "f7499e30718542a10ceda71f0ae248d07161246cc3609764c57b05993e020085",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/summary_shard5.json",
+   "bytes": 12624,
+   "sha256": "94b053a2b00aa16b25219f60cf6f827ea7ef4356bb4492416c19e2b472ebb4f6",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/extract/summary_shard6.json",
+   "bytes": 12877,
+   "sha256": "13dbbbcc2eef570b5801c14cb2c4e3e31fe91386dbce31ec5019c6a051a17a08",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/KNOWLEDGE_ITEM_SPEC_v1.md",
+   "bytes": 6358,
+   "sha256": "f461e5fd69bc006f6e45ad97bd16531bcdca7d57d1b932e1c492acd211d62099",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/build_items_agg.py",
+   "bytes": 27134,
+   "sha256": "4dd060124636178efb6e978855a71697ccd600f8e362f1910a5bacd6f140f2c8",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/doc_summary_shard1.jsonl",
+   "bytes": 9751,
+   "sha256": "b6f68abc772f51f33f31e96e3512b67959f4e2c7e2ab9f865d4d5d60d611e93d",
+   "rows": 54,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/doc_summary_shard2.jsonl",
+   "bytes": 7838,
+   "sha256": "732d6bb6675896fb19856621cfb9512374ee8aa221108d0fbbd3b993dd2a2b71",
+   "rows": 54,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/doc_summary_shard3.jsonl",
+   "bytes": 10871,
+   "sha256": "aa72b2448ad0823056a40defce1f19b3ed8aedaf2dd9c11bdf2cd8d0e0d1c17e",
+   "rows": 54,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/effects.md",
+   "bytes": 3815,
+   "sha256": "367c12e20ace8dd8a46991e70fc09922bf9201103fbad4ba19dc2ea514aa9efe",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/f1_by_project.csv",
+   "bytes": 2045,
+   "sha256": "b2399efe91451901bfeae55cd59065ef5eefb53051344bb8676587091cb7d8ed",
+   "rows": 26,
+   "cols": 18,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/f1_effects.json",
+   "bytes": 5875,
+   "sha256": "10f0f198bdf11cbaf8b1bf4359944644e4360b75f42a5b25cb196353b34a84af",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/f1_items_agg.parquet",
+   "bytes": 38464,
+   "sha256": "e82c298c5bfde679829aec9e55bb63a108c3262753c4eb1634457b41a6357543",
+   "rows": 230,
+   "cols": 18,
+   "columns": [
+    "item_id",
+    "publication_id",
+    "project_id",
+    "item_class",
+    "item_subtype",
+    "statement",
+    "evidence_quote",
+    "quote_char_start",
+    "quote_char_end",
+    "specificity",
+    "transferability",
+    "notes",
+    "doc_relevance",
+    "publish_date",
+    "doc_chars_read",
+    "doc_chars_full",
+    "doc_truncated",
+    "has_howto_doc"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/f1_pool_meta.json",
+   "bytes": 771,
+   "sha256": "44d23014c8f6c13ba40d6e4d8c51c180f95b456e67c19505625a20e07d9bd2ad",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/f1_shard1.parquet",
+   "bytes": 147595,
+   "sha256": "207ee1c821c7ed9a4035d3ddad3d039b2c9fd995fecab2567b65647d69c7a0d0",
+   "rows": 54,
+   "cols": 9,
+   "columns": [
+    "publication_id",
+    "project_id",
+    "doc_relevance",
+    "media_id",
+    "publish_date",
+    "title",
+    "n_chars",
+    "body_excerpt",
+    "truncated"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/f1_shard2.parquet",
+   "bytes": 160091,
+   "sha256": "a2d29728e5093c459ec830d6326ee48b751a53115a5944e8a4d3cf222869ce8c",
+   "rows": 54,
+   "cols": 9,
+   "columns": [
+    "publication_id",
+    "project_id",
+    "doc_relevance",
+    "media_id",
+    "publish_date",
+    "title",
+    "n_chars",
+    "body_excerpt",
+    "truncated"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/f1_shard3.parquet",
+   "bytes": 158859,
+   "sha256": "ded8b0a0fc060364462d7e1ddbce64d2e9106c21d4b83c9e2772f733af184f44",
+   "rows": 54,
+   "cols": 9,
+   "columns": [
+    "publication_id",
+    "project_id",
+    "doc_relevance",
+    "media_id",
+    "publish_date",
+    "title",
+    "n_chars",
+    "body_excerpt",
+    "truncated"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/findings.md",
+   "bytes": 2756,
+   "sha256": "372598a5bb742bd87fc8366c5888150a69fc666559fe33af7c38231b04c96c79",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/kitems_shard1.jsonl",
+   "bytes": 47949,
+   "sha256": "c6df8651e780824192f72587414f2b6d08707f82ff15ae2fb9d34d5e5b583e45",
+   "rows": 91,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/kitems_shard2.jsonl",
+   "bytes": 27679,
+   "sha256": "0aa33c356274009321d480fb54ba749c74317a5934af3bac15416f4222db379a",
+   "rows": 59,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/kitems_shard3.jsonl",
+   "bytes": 45317,
+   "sha256": "589b2e6c24c85cc64fc35373076ad670a547bd1fa3fb6cfc0e721629413e5268",
+   "rows": 80,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/minimal.json",
+   "bytes": 9129,
+   "sha256": "51b46d119d76742f3d12c01ac92d983a08e0dc8ba945a29749ec3085b038eaed",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/summary_f1_shard1.json",
+   "bytes": 1719,
+   "sha256": "8b7a41a976c54c8b9688418b5274eab0c948698ddf94dfbfac986bc64e0c3efa",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/summary_f1_shard2.json",
+   "bytes": 1762,
+   "sha256": "2c82029b4da8c20f04eb9d5ff823a1fa1257e630b5e3c5632c9c2f737ab2ef88",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f1/summary_f1_shard3.json",
+   "bytes": 1914,
+   "sha256": "2e01f16b55d2557d0a42859b2699342a97a447a9d0651c461a57e167381b6bfc",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f2/events_by_month.csv",
+   "bytes": 758,
+   "sha256": "0c0c3b4dcd09102db236eca85e823bd7c2b22770ef7b02cb58083ca800977f50",
+   "rows": 26,
+   "cols": 9,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f2/events_v2_summary.json",
+   "bytes": 19378,
+   "sha256": "c362394a27ee3b38d1111a2aa9e51e2de465bd53eafa58e752178ccb6b72468c",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f2/findings.md",
+   "bytes": 4608,
+   "sha256": "5fa06b24d5dce07322ced2f7b476a7f168843b287f5ebcdb279bd358e0d36584",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f2/minimal.json",
+   "bytes": 34681,
+   "sha256": "479ff1c8b0bed45dd093bd4b508a28efd1cbe252d6ccaa5113ceb03bb40435e0",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f2/receiver_mapping_report.md",
+   "bytes": 11551,
+   "sha256": "c9ba8be9fee5ef0c3c9ea4b3b2d4fed8cbcfb040199da9063e6d7b7130edce82",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f3/build_paths.py",
+   "bytes": 25723,
+   "sha256": "ff43d67f161ff579376e31ec44d02b1802c270f0f38b8e0b52e2d7139c53a995",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f3/case_pairs.md",
+   "bytes": 3551,
+   "sha256": "038466a0d948abd85137ed0a40fa54783d7e1aa7dcb148382034ab85c3dbc367",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f3/findings.md",
+   "bytes": 3431,
+   "sha256": "b4dda87825edd7459e93adda57494601aaa3a28c6cde27472afcd308e22e1b96",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f3/minimal.json",
+   "bytes": 22708,
+   "sha256": "4b1d46c784e80de9d8a7f62fd11baa7b1c645809540b35893b59368e49b74aa5",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f3/paths.json",
+   "bytes": 36431,
+   "sha256": "56b4e3dabc5f25d2e210ccad1037c071b005b7cbda821610f34374a8ef47499f",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/_append_r050.py",
+   "bytes": 3206,
+   "sha256": "0234fb35cbf7e3cc616f578f47c9d12f35890d22f7e0635ed8238a41691c55fd",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/_edge_sample_context.txt",
+   "bytes": 128429,
+   "sha256": "68d130bd7c49580623ba25c61f3ee0e0e5f954f1f39de9166023e2741160b47b",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/_edge_sample_stats.json",
+   "bytes": 475,
+   "sha256": "ea7f10d935ec41f43fee911751b7a3046e5959d4a7859c7de57e8a3e64d8bfbb",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/_judge_raw.py",
+   "bytes": 12299,
+   "sha256": "d00153d5224b8ea58f81b1cfe57c3c02f9f6a4a03e734c78da85d86eead0b36a",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/_r2_context.py",
+   "bytes": 2289,
+   "sha256": "9f634a3d6b1cf6260e9090758416015ef4e5e897c69b743abea27fe117ebdd8d",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/_r2_context.txt",
+   "bytes": 89307,
+   "sha256": "080cd3d9d02872b63f2f26b0f2983f50722980928bcdab1d50b9b57eee95065f",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/_r2_pairs.csv",
+   "bytes": 4793,
+   "sha256": "ce5d54c5a3deacd600910622fd0b905444590ec7f08924ad981a7539390f7219",
+   "rows": 61,
+   "cols": 8,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/_r2_pairs_index.json",
+   "bytes": 10589,
+   "sha256": "ec330606717d8e9614e0c13955327a3bcbdc3abf57822a5a2aa6c46e0c730d9a",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/_r3_context.txt",
+   "bytes": 11070,
+   "sha256": "093e9ca8598bd26a185bbb36c6227d3741504a7052334fdaa9b663e4680641dd",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/_r3_pairs.csv",
+   "bytes": 2982,
+   "sha256": "e8aa7f53c38eacb989ce7d9209898d528c79edc197cdf8202a271c9b9be769c6",
+   "rows": 7,
+   "cols": 19,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/_r3_pairs_index.json",
+   "bytes": 1253,
+   "sha256": "f72df0ee81a916b61afe47f09128af39e9bec9c9a02b59c4987bc4aac7111f41",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/control_group_map.csv",
+   "bytes": 995,
+   "sha256": "e8d426ec8bd2f1e843e332fb7479751c488a72708206660300b48c14a491bc11",
+   "rows": 10,
+   "cols": 4,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/edge_precision_judge.csv",
+   "bytes": 48288,
+   "sha256": "ee102ff5f43aa7996fc1a5646aee5c14e30f5a0a491136989f8dd69fede65e5f",
+   "rows": 100,
+   "cols": 17,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/edge_precision_r2_judge.csv",
+   "bytes": 7808,
+   "sha256": "5701affa7e8c9e21419ac81f8c417ac6ffb4c0fcfcb9c0b148d64a54fe136b6f",
+   "rows": 61,
+   "cols": 9,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/edge_precision_r3_judge.csv",
+   "bytes": 1099,
+   "sha256": "2a511eff37690d02bac387ec62e44a58d3c9d4430deec03af8a2e815cff4018a",
+   "rows": 7,
+   "cols": 9,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/edge_precision_report.md",
+   "bytes": 2269,
+   "sha256": "3936eff56290756979f2b20efc448d1e6509dc2fdf5d9ce1a453e561cbe9ba0c",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/edge_precision_sample.csv",
+   "bytes": 34262,
+   "sha256": "0d3ab93594f55da4366f2d0c8f814ef0fe702784e91f1c3fb75c7b5b3ed8a43a",
+   "rows": 100,
+   "cols": 17,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/edge_precision_stats.json",
+   "bytes": 2742,
+   "sha256": "c621a17e934d7471286f5c877b575f39199a87a02a3ff010ea7aeb373365d390",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/edges_clean.parquet",
+   "bytes": 16271,
+   "sha256": "d89531b3316b3fd9de46e486fe8b701584c2c9adde8f3896e863d41181a47dff",
+   "rows": 6,
+   "cols": 23,
+   "columns": [
+    "edge_id",
+    "provider_key",
+    "provider_name",
+    "provider_alias",
+    "receiver_media_id",
+    "receiver_org_name",
+    "receiver_granularity",
+    "event_type",
+    "verb",
+    "direction",
+    "publish_date",
+    "publication_id",
+    "publisher_org_name",
+    "evidence_quote",
+    "quote_char_start",
+    "quote_char_end",
+    "confidence",
+    "noise_flag",
+    "dup_group_id",
+    "validated_by",
+    "validation_rule",
+    "control_group_id",
+    "intra_group"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/f4_observability.md",
+   "bytes": 6239,
+   "sha256": "0b8170ffeb4fcb3ece6ea3a313f83816d12ba2eaba9cf43fa0cc9387e71b3a18",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/f4_verdict.md",
+   "bytes": 3966,
+   "sha256": "a3a748f32c77b823e38e45600cf11a9fb880cb5bdb4cb04aac5a56ccbb5db9ab",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/findings.md",
+   "bytes": 3702,
+   "sha256": "22677007bcfae6ce38f73266e1ed9d2c2dbef127ce61668b145bbe792e92f837",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/minimal.json",
+   "bytes": 14536,
+   "sha256": "88869a01798eb974e549ed458d2c5a15a620da43844bdfe505b2216f2612cb20",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/network_summary.json",
+   "bytes": 1385,
+   "sha256": "f9c461abd65db760e04da94605d37203c9980bf99d7d1d3ec7737d8c72aa4d82",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/provider_edges_r2.parquet",
+   "bytes": 38737,
+   "sha256": "16a99c2d442043347f5706bf889ad1b14558e0addc110d2873b933ed4a07e878",
+   "rows": 115,
+   "cols": 20,
+   "columns": [
+    "edge_id",
+    "provider_key",
+    "provider_name",
+    "provider_alias",
+    "receiver_media_id",
+    "receiver_org_name",
+    "receiver_granularity",
+    "event_type",
+    "verb",
+    "direction",
+    "publish_date",
+    "publication_id",
+    "publisher_org_name",
+    "evidence_quote",
+    "quote_char_start",
+    "quote_char_end",
+    "connector_span",
+    "confidence",
+    "noise_flag",
+    "dup_group_id"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/provider_edges_r2_stats.json",
+   "bytes": 722,
+   "sha256": "dbdcd785adb8a696546cb3a4095ae3508ace0afa5b2ae197afd785f41b98ba06",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/provider_edges_r3.parquet",
+   "bytes": 15502,
+   "sha256": "12927cc6a59e77c92e6442bb97ba25423e2e8c701af80dc1927342378b53fdf0",
+   "rows": 15,
+   "cols": 19,
+   "columns": [
+    "edge_id",
+    "provider_key",
+    "provider_name",
+    "provider_alias",
+    "receiver_media_id",
+    "receiver_org_name",
+    "receiver_granularity",
+    "event_type",
+    "verb",
+    "direction",
+    "publish_date",
+    "publication_id",
+    "publisher_org_name",
+    "evidence_quote",
+    "quote_char_start",
+    "quote_char_end",
+    "confidence",
+    "noise_flag",
+    "dup_group_id"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/provider_edges_r3_stats.json",
+   "bytes": 645,
+   "sha256": "1b1b2aede3c95318562d792fe3176aa34cb5aa5a3e0f650cc2f01a3f1dd8e076",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/provider_edges_rules.parquet",
+   "bytes": 1223985,
+   "sha256": "f83381fc41127d7364a6afdbd75d3d5753309c0fde81691cc6ce00c0e37ab009",
+   "rows": 7476,
+   "cols": 38,
+   "columns": [
+    "edge_id",
+    "provider_key",
+    "provider_name",
+    "provider_alias",
+    "receiver_media_id",
+    "receiver_org_name",
+    "receiver_granularity",
+    "receiver_resolution",
+    "event_type",
+    "verb",
+    "direction",
+    "publish_date",
+    "month_id",
+    "quarter_id",
+    "publication_id",
+    "publisher_media_id",
+    "publisher_org_name",
+    "publisher_level",
+    "publisher_province",
+    "evidence_quote",
+    "quote_char_start",
+    "quote_char_end",
+    "alias_char_start",
+    "verb_char_start",
+    "pair_distance",
+    "receiver_distance",
+    "confidence",
+    "noise_flag",
+    "excluded_reason",
+    "doc_title",
+    "body_len",
+    "dup_group_id",
+    "dup_rank",
+    "is_dup_first",
+    "calendar_version",
+    "generated_at",
+    "n_rows",
+    "lexicon_sha256"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/provider_edges_stats.json",
+   "bytes": 1867,
+   "sha256": "ce761a752144cf422e6ffcd1cd4bc3c34a774a4b26f0126c827b2844ac3a8538",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f4/provider_lexicon.json",
+   "bytes": 7957,
+   "sha256": "fe26c9799eaf6f708be380c2e76ba457ce41daf46f3fbe76bf782ebbb91a4238",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/_agg_cache.parquet",
+   "bytes": 28101,
+   "sha256": "cc8fddf9d7231d5f1d9781192da7c8ad40817fdc81c2723cd5c28290b304c47b",
+   "rows": 1094,
+   "cols": 23,
+   "columns": [
+    "media_id",
+    "y",
+    "q",
+    "n_F_EDIT_docs",
+    "n_F_EDIT_deploy",
+    "n_F_EDIT_neg",
+    "n_F_EDIT_plan",
+    "n_F_ASSET_docs",
+    "n_F_ASSET_deploy",
+    "n_F_ASSET_neg",
+    "n_F_ASSET_plan",
+    "n_F_OPS_docs",
+    "n_F_OPS_deploy",
+    "n_F_OPS_neg",
+    "n_F_OPS_plan",
+    "n_F_CONTENT_docs",
+    "n_F_CONTENT_deploy",
+    "n_F_CONTENT_neg",
+    "n_F_CONTENT_plan",
+    "n_F_TRAINING_docs",
+    "n_F_TRAINING_deploy",
+    "n_F_TRAINING_neg",
+    "n_F_TRAINING_plan"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/f5_reading_index.json",
+   "bytes": 7032,
+   "sha256": "f7d0853e1c6d6ff47c00048fdb633f100feadeaee9f0de67565b1dd5e07469c4",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/f5_reading_pack.parquet",
+   "bytes": 686981,
+   "sha256": "cfad45cac3672abf70f5b9d530c4a795189230991d3e1febef1cd0cd743079ba",
+   "rows": 226,
+   "cols": 18,
+   "columns": [
+    "publication_id",
+    "media_id",
+    "org_name",
+    "quarter",
+    "function_code",
+    "function_name",
+    "stratum",
+    "sample_role",
+    "n_docs_cell",
+    "n_deploy_cell",
+    "n_negative_cell",
+    "n_plan_cell",
+    "title",
+    "publish_date",
+    "body_len",
+    "body_excerpt",
+    "truncated",
+    "pack_no"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/findings.md",
+   "bytes": 5619,
+   "sha256": "e4798b02ca4e3de93314928d7cdc27f50a7ecd72aaa8669df32c5388bfecf5f2",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/function_lexicon.json",
+   "bytes": 4331,
+   "sha256": "ab0b41d295c08ee139cbf9d3eea1158fa2cb0c26734868685754af8b6a08db39",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/minimal.json",
+   "bytes": 35174,
+   "sha256": "37414b1b9c8b464c2852da49516c89faf2366ba50e9852a31a486abd4a91cd62",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/org_function_period_v2.parquet",
+   "bytes": 27266,
+   "sha256": "30fecc48a1c9e1a75d810ab2be4bf7e7536a41191c1dd73295aa7588dbb2c29b",
+   "rows": 10620,
+   "cols": 23,
+   "columns": [
+    "org_id",
+    "org_name",
+    "level",
+    "media_type",
+    "quarter",
+    "function_code",
+    "function_name",
+    "applicable",
+    "org_observed_quarter",
+    "has_evidence",
+    "evidence_n_raw",
+    "evidence_n_corrected",
+    "precision_weight",
+    "n_functions_applicable",
+    "n_functions_observed",
+    "n_functions_evidence",
+    "U_raw",
+    "U_corrected",
+    "U_status",
+    "evidence_source",
+    "panel_status",
+    "I_events",
+    "I_status"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/org_quarter_function_rules.parquet",
+   "bytes": 109394,
+   "sha256": "ab1398463f3a43e401e36d1511f59a165556b667bb545b8a4dd0ef08116fe536",
+   "rows": 10620,
+   "cols": 20,
+   "columns": [
+    "org_id",
+    "org_name",
+    "media_id",
+    "quarter",
+    "y",
+    "q",
+    "function_code",
+    "function_name",
+    "n_docs",
+    "n_deploy_docs",
+    "n_negative_docs",
+    "n_plan_docs",
+    "rule_flag",
+    "org_observed_quarter",
+    "n_cell_docs",
+    "event_ids",
+    "sample_publication_ids",
+    "media_type",
+    "level",
+    "province"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/panel_v2_summary.json",
+   "bytes": 5391,
+   "sha256": "90a0535d5b07a201a3bf4b1fad542a9a4856cfc0c3c780350a6c71a63a95ae6f",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/rule_layer_summary.json",
+   "bytes": 14855,
+   "sha256": "3f31c8d3368e57d5524deace4e4e9287211e806b04b50782caa75c6dd6acb5f7",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/rule_precision_judge.csv",
+   "bytes": 25814,
+   "sha256": "a212e09b7da61273ddb6bb812acc095d5d9ba2bca729faa3218d6df637a0c7a9",
+   "rows": 100,
+   "cols": 13,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/rule_precision_report.md",
+   "bytes": 2825,
+   "sha256": "2920e9933d482ae1a0a395ced0f849fdaf747d96f6f177f2f9ce947176973bfb",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/rule_precision_sample50.csv",
+   "bytes": 83934,
+   "sha256": "3cd5e29f423e1721ccfe0383d6b3f3f7be1f8235851d76f0a931a1dba6b54be2",
+   "rows": 50,
+   "cols": 15,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/f5/rule_precision_sample50_random.csv",
+   "bytes": 76208,
+   "sha256": "913ced4c82633188e7f9faaff644662866a8ede6fee665101ffe69b470fc6e21",
+   "rows": 50,
+   "cols": 15,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/aliases.parquet",
+   "bytes": 12461,
+   "sha256": "20c44c9494ed2e11e64109d8b57d58d7b49250a311511f9b8a3ae5d637ccc05d",
+   "rows": 179,
+   "cols": 13,
+   "columns": [
+    "project_id",
+    "seq",
+    "alias",
+    "alias_type",
+    "risk_curated",
+    "source",
+    "note",
+    "title_hits",
+    "title_hits_other",
+    "body_hits_filtered",
+    "risk_data",
+    "risk_final",
+    "alias_shared_by_projects"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/doc_level.parquet",
+   "bytes": 39026,
+   "sha256": "6732a1cf6aabf4cd8eff281b05c607573ab9664cff39212c59b296db9f2b801f",
+   "rows": 614,
+   "cols": 15,
+   "columns": [
+    "publication_id",
+    "projects_mentioned",
+    "doc_relevance",
+    "relevance_reason",
+    "is_duplicate_reprint",
+    "dup_group_id",
+    "has_adoption_language",
+    "n_events",
+    "shard",
+    "source_file",
+    "source_row",
+    "n_events_actual",
+    "n_events_counted",
+    "n_events_match",
+    "excluded_reason"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/events.parquet",
+   "bytes": 68998,
+   "sha256": "1a1af6243d2629a8be4697a90b4930a1b4fa90b21202cef2469edcb8ed500877",
+   "rows": 162,
+   "cols": 54,
+   "columns": [
+    "event_id",
+    "publication_id",
+    "project_id",
+    "event_type",
+    "event_subtype",
+    "status",
+    "subject_role",
+    "receiver_org_name",
+    "receiver_media_id",
+    "receiver_granularity",
+    "provider_org_name",
+    "direction",
+    "adoption_mode",
+    "evidence_tier",
+    "event_date",
+    "date_source",
+    "date_range",
+    "evidence_quote",
+    "quote_char_start",
+    "quote_char_end",
+    "fact_key",
+    "dup_group_id",
+    "confidence",
+    "notes",
+    "fact_group_key",
+    "shard",
+    "schema_version",
+    "source_file",
+    "source_row",
+    "excluded_reason",
+    "exclude_detail",
+    "match_basis",
+    "match_detail",
+    "n_missing_core",
+    "enum_violations",
+    "unknown_fields",
+    "event_month",
+    "publish_date",
+    "pub_shard",
+    "reception_class",
+    "is_adoption_type",
+    "is_innovation_type",
+    "in_ledger",
+    "dup_group_id_source",
+    "receiver_media_id_resolved",
+    "receiver_match_method",
+    "receiver_match_score",
+    "receiver_match_approximation",
+    "receiver_match_needs_review",
+    "receiver_match_reason",
+    "receiver_is_party_gov_body",
+    "receiver_is_self_pair",
+    "receiver_self_basis",
+    "receiver_pair_class"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/fact_ledger.parquet",
+   "bytes": 35829,
+   "sha256": "e38017f0846ea1f5118f7640600466c943e66a4373fbad9676d169919a4411fe",
+   "rows": 134,
+   "cols": 30,
+   "columns": [
+    "fact_group_key",
+    "fact_key",
+    "fact_keys",
+    "project_id",
+    "n_evidence",
+    "evidence_ids",
+    "publication_ids",
+    "event_types",
+    "event_type_primary",
+    "statuses",
+    "subject_roles",
+    "receiver_granularities",
+    "receiver_names",
+    "providers",
+    "directions",
+    "evidence_tiers",
+    "first_event_date",
+    "last_event_date",
+    "first_publish_date",
+    "dup_group_ids",
+    "dup_group_id",
+    "n_docs",
+    "n_named_external_adoption_evidence",
+    "has_adoption",
+    "max_confidence",
+    "needs_review",
+    "receiver_media_ids",
+    "receiver_media_ids_self",
+    "n_receiver_resolved_external",
+    "n_receiver_unresolved"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/near_dup_clusters.parquet",
+   "bytes": 51847,
+   "sha256": "ecdf10e290b68e6b28e40bdd8daf7bb501dd0d4d4c5f6c79debfe35defff7673",
+   "rows": 6716,
+   "cols": 5,
+   "columns": [
+    "publication_id",
+    "dup_cluster",
+    "cluster_size",
+    "anchor_jaccard",
+    "n_5gram"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/panel/calendar.parquet",
+   "bytes": 13883,
+   "sha256": "30d0a06d9d89eb8fc7dc21d5fcc854ff66eda4b1739f9f519bafe8306ed321f1",
+   "rows": 49,
+   "cols": 21,
+   "columns": [
+    "period_kind",
+    "period_id",
+    "period_level",
+    "period_index",
+    "parent_id",
+    "year",
+    "quarter",
+    "start_date",
+    "nominal_end",
+    "end_date",
+    "n_months",
+    "nominal_days",
+    "observed_days",
+    "status",
+    "truncated_by_window_end",
+    "in_main_analysis",
+    "days_vs_group_min",
+    "note",
+    "calendar_version",
+    "generated_at",
+    "n_rows"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/panel/coverage_curve.parquet",
+   "bytes": 15013,
+   "sha256": "3bd680626102a4001b43cd580dc016ba2ee5f17c155fff7fc77c72c6a055ac68",
+   "rows": 34,
+   "cols": 21,
+   "columns": [
+    "month_id",
+    "n_docs",
+    "n_media_with_doc",
+    "n_media_in_library",
+    "n_filtered",
+    "n_filtered_abc",
+    "n_filtered_w",
+    "n_media_with_filtered",
+    "n_media_with_filtered_abc",
+    "media_pool_size",
+    "share_media_with_doc",
+    "share_filtered_of_full",
+    "year",
+    "quarter_id",
+    "quarter_status",
+    "is_coverage_trough",
+    "window_start",
+    "window_end",
+    "calendar_version",
+    "generated_at",
+    "n_rows"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/panel/eligible_org_panel.parquet",
+   "bytes": 28590,
+   "sha256": "8faef47aab492bc1c79a6239539b6f536d1ba8cb19e4533ee8a5d5c94f2cd7cd",
+   "rows": 2124,
+   "cols": 23,
+   "columns": [
+    "media_id",
+    "official_name",
+    "media_type",
+    "level",
+    "region",
+    "province",
+    "quarter_id",
+    "quarter_status",
+    "in_main_analysis",
+    "panel_role",
+    "is_eligible_2024h1",
+    "is_eligible_2024full",
+    "n_docs",
+    "has_doc",
+    "org_observed_quarter",
+    "n_docs_2024h1",
+    "n_docs_2024full",
+    "baseline_output_quartile",
+    "base_period",
+    "coverage_rule",
+    "calendar_version",
+    "generated_at",
+    "n_rows"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/panel/event_time.parquet",
+   "bytes": 12018,
+   "sha256": "de76e62994cd3829379fd5920d49570e89e1e16440d2201347516ea2fdf474fc",
+   "rows": 40,
+   "cols": 18,
+   "columns": [
+    "period_kind",
+    "clock_type",
+    "clock_label",
+    "period_id",
+    "bin_id",
+    "bin_index",
+    "day_start",
+    "day_end",
+    "month_start",
+    "month_end",
+    "label",
+    "is_main_bin",
+    "is_mutually_exclusive",
+    "note",
+    "window_end",
+    "calendar_version",
+    "generated_at",
+    "n_rows"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/panel/media_map.parquet",
+   "bytes": 27504,
+   "sha256": "eef69400491da19cb41c8e47882358f50d62ee63ce7f27d331210bb3dc6538fd",
+   "rows": 199,
+   "cols": 27,
+   "columns": [
+    "media_id",
+    "official_name",
+    "media_type",
+    "level",
+    "level_status",
+    "region",
+    "province",
+    "city",
+    "supervisor",
+    "press_no",
+    "inclusion_reason",
+    "in_media_pool",
+    "in_library",
+    "coverage_flag",
+    "n_docs_total",
+    "n_docs_2024h1",
+    "n_docs_2024full",
+    "n_months_with_doc",
+    "first_doc_date",
+    "last_doc_date",
+    "n_projects_applicant",
+    "projects_as_applicant",
+    "is_eligible_2024h1",
+    "is_eligible_2024full",
+    "calendar_version",
+    "generated_at",
+    "n_rows"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/panel/network_period.parquet",
+   "bytes": 12783,
+   "sha256": "ac25761760e7ad1ceb9033e3d70ac5c8d3e90401bf1216f48dbfa230d2399da8",
+   "rows": 19,
+   "cols": 20,
+   "columns": [
+    "period_kind",
+    "period_id",
+    "period_family",
+    "snapshot_index",
+    "start_date",
+    "nominal_end",
+    "end_date",
+    "n_months",
+    "observed_months",
+    "nominal_days",
+    "observed_days",
+    "status",
+    "truncated",
+    "is_equal_length",
+    "is_snapshot",
+    "note",
+    "n_period_family",
+    "calendar_version",
+    "generated_at",
+    "n_rows"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/panel/org_function_period.parquet",
+   "bytes": 19379,
+   "sha256": "c341c30728b8dcca913d10ba28ef4905fcb211f029e05867acb6404415c47118",
+   "rows": 3480,
+   "cols": 24,
+   "columns": [
+    "reform_subject_id",
+    "subject_name",
+    "function_id",
+    "function_name",
+    "quarter_id",
+    "quarter_status",
+    "in_main_analysis",
+    "applicable",
+    "not_applicable",
+    "unknown_applicability",
+    "has_evidence",
+    "evidence_count",
+    "deployment_status",
+    "U_component",
+    "evidence_rule",
+    "evidence_layer_status",
+    "media_id",
+    "n_docs_quarter",
+    "org_observed_quarter",
+    "function_set_source",
+    "function_denominator_default",
+    "calendar_version",
+    "generated_at",
+    "n_rows"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/panel/panel_manifest.json",
+   "bytes": 5975,
+   "sha256": "ccfaed490044dd461948fdde8811c2d5c3feb161f9fa44d0a6a087e3f642af90",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/panel/project_clock.parquet",
+   "bytes": 69088,
+   "sha256": "599b62641312e9e5edd1292f86c949cd14f4e268b886c3e88b530eb7f4ac3312",
+   "rows": 60,
+   "cols": 97,
+   "columns": [
+    "project_id",
+    "project_name",
+    "recognized_date",
+    "deployed_date",
+    "recognized_in_window",
+    "deployed_in_window",
+    "observed_days_from_recognize",
+    "observed_days_from_deploy",
+    "project_recognized_m6_start",
+    "project_recognized_m6_end",
+    "project_recognized_m6_nominal_end",
+    "project_recognized_m6_months_observed",
+    "project_recognized_m6_days_observed",
+    "project_recognized_m6_truncated",
+    "project_recognized_m6_estimable",
+    "project_recognized_m12_start",
+    "project_recognized_m12_end",
+    "project_recognized_m12_nominal_end",
+    "project_recognized_m12_months_observed",
+    "project_recognized_m12_days_observed",
+    "project_recognized_m12_truncated",
+    "project_recognized_m12_estimable",
+    "project_recognized_m18_start",
+    "project_recognized_m18_end",
+    "project_recognized_m18_nominal_end",
+    "project_recognized_m18_months_observed",
+    "project_recognized_m18_days_observed",
+    "project_recognized_m18_truncated",
+    "project_recognized_m18_estimable",
+    "project_recognized_m24_start",
+    "project_recognized_m24_end",
+    "project_recognized_m24_nominal_end",
+    "project_recognized_m24_months_observed",
+    "project_recognized_m24_days_observed",
+    "project_recognized_m24_truncated",
+    "project_recognized_m24_estimable",
+    "project_recognized_d0_30_nominal_end",
+    "project_recognized_d0_30_end",
+    "project_recognized_d0_30_truncated",
+    "project_recognized_d31_90_nominal_end",
+    "project_recognized_d31_90_end",
+    "project_recognized_d31_90_truncated",
+    "project_recognized_d91_180_nominal_end",
+    "project_recognized_d91_180_end",
+    "project_recognized_d91_180_truncated",
+    "project_recognized_d181_365_nominal_end",
+    "project_recognized_d181_365_end",
+    "project_recognized_d181_365_truncated",
+    "project_deployed_m6_start",
+    "project_deployed_m6_end",
+    "project_deployed_m6_nominal_end",
+    "project_deployed_m6_months_observed",
+    "project_deployed_m6_days_observed",
+    "project_deployed_m6_truncated",
+    "project_deployed_m6_estimable",
+    "project_deployed_m12_start",
+    "project_deployed_m12_end",
+    "project_deployed_m12_nominal_end",
+    "project_deployed_m12_months_observed",
+    "project_deployed_m12_days_observed",
+    "project_deployed_m12_truncated",
+    "project_deployed_m12_estimable",
+    "project_deployed_m18_start",
+    "project_deployed_m18_end",
+    "project_deployed_m18_nominal_end",
+    "project_deployed_m18_months_observed",
+    "project_deployed_m18_days_observed",
+    "project_deployed_m18_truncated",
+    "project_deployed_m18_estimable",
+    "project_deployed_m24_start",
+    "project_deployed_m24_end",
+    "project_deployed_m24_nominal_end",
+    "project_deployed_m24_months_observed",
+    "project_deployed_m24_days_observed",
+    "project_deployed_m24_truncated",
+    "project_deployed_m24_estimable",
+    "project_deployed_d0_30_nominal_end",
+    "project_deployed_d0_30_end",
+    "project_deployed_d0_30_truncated",
+    "project_deployed_d31_90_nominal_end",
+    "project_deployed_d31_90_end",
+    "project_deployed_d31_90_truncated",
+    "project_deployed_d91_180_nominal_end",
+    "project_deployed_d91_180_end",
+    "project_deployed_d91_180_truncated",
+    "project_deployed_d181_365_nominal_end",
+    "project_deployed_d181_365_end",
+    "project_deployed_d181_365_truncated",
+    "anchor_date_source",
+    "calendar_version",
+    "generated_at",
+    "n_rows",
+    "deploy_date_status",
+    "anchor_publication_id",
+    "category_short",
+    "applicant",
+    "observability"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/panel/publisher_month.parquet",
+   "bytes": 63995,
+   "sha256": "6b4f9394c8d485663820613c887886ae67c28e01dbff3b604966bb9dbfbcc538",
+   "rows": 6766,
+   "cols": 31,
+   "columns": [
+    "media_id",
+    "official_name",
+    "media_type",
+    "level",
+    "region",
+    "province",
+    "in_media_pool",
+    "in_library",
+    "month_id",
+    "month_index",
+    "year",
+    "quarter_id",
+    "quarter_status",
+    "month_start",
+    "month_end",
+    "n_docs",
+    "has_doc",
+    "n_filtered",
+    "n_filtered_abc",
+    "n_filtered_w",
+    "coverage_flag",
+    "first_doc_date",
+    "last_doc_date",
+    "first_doc_date_media",
+    "last_doc_date_media",
+    "base_period_2024h1",
+    "window_start",
+    "window_end",
+    "calendar_version",
+    "generated_at",
+    "n_rows"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/panel/reform_subject_map.parquet",
+   "bytes": 19867,
+   "sha256": "e5dfd0828a9731af21f06fa984f7a670f5859fcea7d8fd1c2d90ef09c7b7a061",
+   "rows": 93,
+   "cols": 24,
+   "columns": [
+    "reform_subject_id",
+    "subject_name",
+    "is_applicant",
+    "is_recommender",
+    "is_f5_subject",
+    "n_projects_applicant",
+    "n_projects_recommender",
+    "project_ids_applicant",
+    "project_ids_recommender",
+    "categories",
+    "link_status",
+    "linked_media_ids",
+    "linked_media_id_matched",
+    "linked_media_name",
+    "linked_media_in_library",
+    "linked_media_docs_total",
+    "linked_media_eligible_2024h1",
+    "subject_observed",
+    "link_methods",
+    "link_scores",
+    "n_aliases",
+    "calendar_version",
+    "generated_at",
+    "n_rows"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/peer_cases.parquet",
+   "bytes": 18235,
+   "sha256": "292b39a732e351a21667455cc01e7f65939d61b654d3903f0c1f28a324c674cb",
+   "rows": 98,
+   "cols": 20,
+   "columns": [
+    "list_id",
+    "list_name",
+    "list_level",
+    "list_type",
+    "organizer",
+    "list_date",
+    "recognition_source",
+    "source_title",
+    "source_date",
+    "reported_total",
+    "record_type",
+    "item_name",
+    "unit",
+    "category_in_list",
+    "recognition",
+    "note",
+    "peer_id",
+    "is_anchor_applicant",
+    "generated_at",
+    "script_version"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/projects.parquet",
+   "bytes": 19044,
+   "sha256": "456612431d1f4cce0fcc67eba92028555d826240800065be209093c0a7f1164d",
+   "rows": 60,
+   "cols": 21,
+   "columns": [
+    "project_id",
+    "seq",
+    "category",
+    "category_short",
+    "project_name",
+    "applicant",
+    "recommender",
+    "note",
+    "recognition",
+    "recognition_source",
+    "applicant_media_id",
+    "applicant_media_name",
+    "map_method",
+    "map_score",
+    "alias_count",
+    "pre_candidate_docs",
+    "observability",
+    "parsed_at",
+    "script_version",
+    "candidate_docs",
+    "observability_note"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/receiver_org_map.parquet",
+   "bytes": 15266,
+   "sha256": "e8261d25b4eba3628932dda4a2178da99881e85cfe364215b652096ca8b968d3",
+   "rows": 50,
+   "cols": 17,
+   "columns": [
+    "receiver_org_name_raw",
+    "matched_official_name",
+    "media_id",
+    "score",
+    "method",
+    "needs_review",
+    "approximation",
+    "reason",
+    "fuzz_best_candidate",
+    "n_events_in_ledger",
+    "n_events_excluded",
+    "province",
+    "city",
+    "level",
+    "coverage_flag",
+    "in_library",
+    "is_eligible_2024h1"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/staged/retrieval_log_v2.parquet",
+   "bytes": 359376,
+   "sha256": "cd90dd4632271081f30089fefa40ba4ca6a1a8153451c81e7b992b30bb4a4dc8",
+   "rows": 4059,
+   "cols": 30,
+   "columns": [
+    "candidate_id",
+    "publication_id",
+    "project_id",
+    "seq",
+    "match_type",
+    "matched_term",
+    "alias_type",
+    "field",
+    "snippet",
+    "char_start",
+    "char_end",
+    "recall_batch",
+    "batch_id",
+    "cooccur_ok",
+    "media_id",
+    "official_name",
+    "publish_date",
+    "title",
+    "thematic_group",
+    "has_plan_marker",
+    "has_sign_marker",
+    "has_neg_marker",
+    "dup_cluster",
+    "cluster_size",
+    "anchor_jaccard",
+    "created_at",
+    "alias_risk",
+    "is_anchor_self",
+    "in_main_caliber",
+    "caliber_batch_id"
+   ],
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/_make_v4.py",
+   "bytes": 22209,
+   "sha256": "05d7c3442e8a84e0ba7cef42cf50da14f62a02492285ece1a577d489ca93df73",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/_paper_num_lines.txt",
+   "bytes": 45110,
+   "sha256": "12ededb62e4502d49e9dc68e8785b19f9adbb6fc60c0f2e7cffe01e6709c356d",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/append_runlog_g3.py",
+   "bytes": 4108,
+   "sha256": "a40ded8e41889bd9b741fbdccb0776caaa07e9cc8607a6f4cd921382b165c8a8",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/append_runlog_r051.py",
+   "bytes": 6855,
+   "sha256": "f7c34a1352b80d800081f77abc459e7e118f1ba5dd4b897c6376f21c75c753c9",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/append_runlog_r061.py",
+   "bytes": 4485,
+   "sha256": "d5db5b9177876876b3d6fbb9a6355ee7fdd2af23be9b9aa5586cb204dc20d430",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/append_runlog_r068.py",
+   "bytes": 4697,
+   "sha256": "2e034f4da8c61234914c63ba977979729c5d90270f757e9c09edee89eb8cc7db",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/append_runlog_r075.py",
+   "bytes": 2990,
+   "sha256": "a76387ecd8bc5363a6481ac55eabef7e2f3d9c49c3b70e4799132d5a260d7375",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/append_runlog_task37.py",
+   "bytes": 2973,
+   "sha256": "4a0b569e5385ab51842b42952bf033083b48f6e4c885e77a5b7724775105712d",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/append_runlog_task37b.py",
+   "bytes": 2113,
+   "sha256": "ba2f06868826d879586d56bd6576ed8b42263bc801d6c7a68cee6cfbf6b0a680",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/build_claim_ledger.py",
+   "bytes": 64559,
+   "sha256": "a8e2923e033690d8c304e7ad778b11e2947960237cecb6d86ad459e48af543a2",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/build_g3_reconcile.py",
+   "bytes": 61121,
+   "sha256": "ca516a6af2832111f01535cc2ee6d9a8b52a64b12c8a0ca1cbb6ec463a43702b",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/build_g3_reconcile_v2.py",
+   "bytes": 64693,
+   "sha256": "13b5192ebca4e980262bf77c0d04735b6a4c7187de004f83539beb66afa415a3",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/build_g3_reconcile_v3.py",
+   "bytes": 65880,
+   "sha256": "d2f5eca2a9f0690a51bdd7f680ffd314474a11c1210c678d61a85c5f8dee09db",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/build_g3_reconcile_v4.py",
+   "bytes": 88840,
+   "sha256": "f9b84bd99089df270c5590331661a7a6ed944e2620010c0b06462d1ad4b71f31",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/c2_fix_plan.md",
+   "bytes": 13473,
+   "sha256": "793e2e78ba17c70b5492bfce2dc0bbc1c7fa6805e338b26ba7214be539fa64d9",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/check_claim_ledger.py",
+   "bytes": 24119,
+   "sha256": "783e26b13a1e0931d9f793401c6cba4ae6db0bbcf47a76da60137e014d094fd5",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/claim_ledger.csv",
+   "bytes": 28581,
+   "sha256": "00966b8dab1f47c75639bf01fabc430141b2473ad33a48c63a9a8e471c0e74f3",
+   "rows": 63,
+   "cols": 18,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/claim_ledger_check.md",
+   "bytes": 14048,
+   "sha256": "dd79b220c8f5332587e7948d51ac49ac571297ddb60a1f4e39ae41cb3cabeb09",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/contract_report.json",
+   "bytes": 10773,
+   "sha256": "e2d766ce39d642d994942f094cd1dbaf754f4c4be8e5e1ac5f05e50ac9bad3bd",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/contract_report.md",
+   "bytes": 3938,
+   "sha256": "4d450ae1e6ac23eeec52801b8e932085b627451243427053dd77f2c274dd9071",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/five_minimal_analyses.md",
+   "bytes": 10129,
+   "sha256": "e620ac0a20dd5a410fedaffcc3955ca34256dc10694720508c7881fac87d5de8",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/fix_runlog_r082.py",
+   "bytes": 928,
+   "sha256": "af0c57d7cc76c33e0d0c9effdc10ce4e74da1078e961d448104ad8ef5e85364a",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/fix_runlog_r083.py",
+   "bytes": 1176,
+   "sha256": "53bf629f8fe4f52e29c7245945cfb5bd620e9cb0fcee6a11e2ea8c3edb8193b2",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/g2_ledger_report.md",
+   "bytes": 11039,
+   "sha256": "b128bbf69f23698468a001046cceebe1f436511426c75ee17b92c55bec0e719b",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/g3_reconcile.json",
+   "bytes": 165543,
+   "sha256": "1a6b4b79dff0740987e467fec88adca89c1ff47ae50311077e1b81000701e616",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/g3_reconcile.md",
+   "bytes": 15586,
+   "sha256": "f5966748dd9ebd44a3ebc0e9f3c92fb6650f74a744c08e1226b99eaae7290f66",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/g3_reconcile_v2.json",
+   "bytes": 177426,
+   "sha256": "e7cecf13a681f65df4418905f4e7ab1a3ff68668d815029aca4c9c5fbf1d36dc",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/g3_reconcile_v3.json",
+   "bytes": 177306,
+   "sha256": "d711875e2c90cb591cc61a6650f8eea2002ab6a9063ca4dfb239f6bea096b515",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/g3_reconcile_v3.md",
+   "bytes": 9703,
+   "sha256": "18ddfd12fc4050fbd3128034c3b457ed84b2aa8ffc4617cfe4dc60fb74ba6f6a",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/g3_reconcile_v4.json",
+   "bytes": 248463,
+   "sha256": "15253e45955d2b10b622cc7e408074f4527f8db3b5b1eeae74402524aecd471c",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/g3_reconcile_v4.md",
+   "bytes": 12396,
+   "sha256": "daa42eb5f40e17da354c099a8fc00064e8792d9f271ca590891db4a726ec01b1",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/ledger_build_report.json",
+   "bytes": 7657,
+   "sha256": "9b072c6c8ba2b7a5536bbb0c9f337bd70d7479e7272ea88860abb4cd3ba3ec03",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/pilot_agreement.json",
+   "bytes": 4660,
+   "sha256": "3b8458676ee7cbc6e72447271fd014f8450e9787727c3a0467aeb51a43d16153",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/pilot_agreement.md",
+   "bytes": 1446,
+   "sha256": "c2fa315db4ab9c7a7d69bcfb531707ab2aab4096d30570f4b1e634dc16d17bd7",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/pilot_eval.md",
+   "bytes": 6051,
+   "sha256": "3bc0f9fe7f15b2faeec1a31a9ad4eeb5c7a1cbdb8404b8512baee750cf451851",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_append_runlog.py",
+   "bytes": 6165,
+   "sha256": "936fe1579252d240845138a888bc3539b1951efbfbac6c38d3fe86bd284d24bc",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_build_context.py",
+   "bytes": 3786,
+   "sha256": "afae896d10caa124c9ff41bf7c4aaf5acebef1fbd940ceb29d138d688af8109b",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E01.md",
+   "bytes": 1895,
+   "sha256": "dc66bec90a1cc254a6c21cac80df70321ba4db8e2c6ac1b7152b5549857e911d",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E02.md",
+   "bytes": 4914,
+   "sha256": "be395d1f32ec49ea027a7298dd10f1699852f6ecf218a4803e9c8cee5b8afaa0",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E03.md",
+   "bytes": 4809,
+   "sha256": "451149ddebcc8171ad1320f1052eab5274c34d215529aefd88b6e4d2199955da",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E04.md",
+   "bytes": 6389,
+   "sha256": "39fc7b9503e26b93db95daadb6d066d285db47e05e4009a5bd83f741cf8186ec",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E05.md",
+   "bytes": 2264,
+   "sha256": "2534073edbeb73ab52ada8df1b25b7e0a7273c63280dcabab12a31c020d50936",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E06.md",
+   "bytes": 5476,
+   "sha256": "b7975077efbeb947856d77fbddac3079cfe038ea74dbb9cf6094761c07b6dd32",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E07.md",
+   "bytes": 2021,
+   "sha256": "dd1fc0e2996344151bca79f175a654191d8ed31c3f34321b65bdf70cc9b2a90e",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E08.md",
+   "bytes": 1727,
+   "sha256": "e8effcac062586d6a9bfb009afb86aa309e8887fee9c6f1b92a7b372be5cbaff",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E09.md",
+   "bytes": 3236,
+   "sha256": "a09cbc50f998d2ab9444007745f8ebd5b2cb349587ea016eb6e40d6a1932d75b",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E10.md",
+   "bytes": 8149,
+   "sha256": "0f0e36fdda62ed438d71931086b8f68515e6f40cd84c6bd12163f31112a7cb0a",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E11.md",
+   "bytes": 5280,
+   "sha256": "f5fa01112e9355e60ddad918d57bacc63e22ef81dec800491ed0d961dbe999e2",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E12.md",
+   "bytes": 2021,
+   "sha256": "1928dda22592e3127aa7f431c7428b2812595db5028192ef428f676e2051c8da",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E13.md",
+   "bytes": 7709,
+   "sha256": "24f93083895529486e0e3808d8cad4480f145ea845b8f21d7fe1a9272e7ac7f0",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E14.md",
+   "bytes": 2315,
+   "sha256": "0892c04c46335b619d2654dafb069525f6909e5d6a500b0b65cbccd938efaad7",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E15.md",
+   "bytes": 9842,
+   "sha256": "faeccadcfed76e93df557625f9c36fa7c471d0eef82a2ba0386b284e90fd76cc",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E16.md",
+   "bytes": 7445,
+   "sha256": "c09c357437b348305e96f754137254eadbf2f0a647c2cabb8841809671ded8da",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E17.md",
+   "bytes": 7743,
+   "sha256": "b8d162d860bd9a24c7cb76bf87aec258721b83b396045cd04a455be9f01809e7",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E18.md",
+   "bytes": 1892,
+   "sha256": "66be69e566ea3670923d165ac84a2d621d279ea083bf65c8237180c7e176a6a4",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E19.md",
+   "bytes": 7616,
+   "sha256": "d8bfc5b702095241fbb6d08a3cf9579779a2c7009c29f938c711524e9580254d",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx/E20.md",
+   "bytes": 7271,
+   "sha256": "5b6195c417fd2c86a8a2080f03934e0f99ac8d3c38cbc37814b7ae7f9c1faf8c",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_ctx_index.json",
+   "bytes": 4427,
+   "sha256": "fc8a98586c782ab49dc93aef7137cf24dc2ce4368deec1eb32106b10cf00b78b",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_make_deliverables.py",
+   "bytes": 7529,
+   "sha256": "acd71c66558085c0240ef8012077d3d2ad1f9a40b6dc6a384d3005f173b1e532",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_report.md",
+   "bytes": 30446,
+   "sha256": "d212445a4a99e5f767827ad5d66cdd32ac708486186a6a47ed3d27c6c7abbfe9",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_sample.csv",
+   "bytes": 6671,
+   "sha256": "5116b646ab19460cf53d8ee84cacce828aa98116ec13d0d9f6cf4785608442e0",
+   "rows": 20,
+   "cols": 7,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_sample_select.json",
+   "bytes": 15675,
+   "sha256": "088ab9bdbcd3e959ebce03eac112043f9b35dbb9895566ae08ef996c6882c5c7",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_sample_select.py",
+   "bytes": 5092,
+   "sha256": "31568ff3d40b23bed951a2244a0b8ea8ec919410ebfaa467ae4cd005cfd49e50",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_stats.json",
+   "bytes": 5014,
+   "sha256": "45c95f7a0db18d15d888c546ad576e4b12ad0c66adaca82904f7f78dd8368780",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_verdicts_final.json",
+   "bytes": 10248,
+   "sha256": "6956455f24bea6a12ad3e0e67485f12b90b7ec0a4692b2e484eb74adfe45d0ae",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/qa_verdicts_independent.json",
+   "bytes": 9358,
+   "sha256": "bcaa450a41fbc4b4efc7ee9c2a0632f3ffc89626b511fd45a4c7041cba5ac37a",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/receiver_map_summary.json",
+   "bytes": 2033,
+   "sha256": "af9ca272e4e5cbefa32fc52cbf9415f1f0a3febb279b1412d1a35fbf4c9fa9b3",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/recite_failures.csv",
+   "bytes": 167,
+   "sha256": "448d40e0d4293a9408a5f6c2955747ed17ddfbf1fbd7e329cb7f071d1a2421ec",
+   "rows": 0,
+   "cols": 13,
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/render_g3_reconcile.py",
+   "bytes": 13431,
+   "sha256": "196e5a5b4e598b5be1268f0f9c11a049e4c2e79214e44364ec959885cd250321",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/render_g3_reconcile_v3.py",
+   "bytes": 8881,
+   "sha256": "944154cc14e9435bb74e394754d17fcbd31b5c6f3737015d583487d7d624f0ef",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "data/research/validate/render_g3_reconcile_v4.py",
+   "bytes": 12323,
+   "sha256": "5a44da39ca093b6736cd89d8119f21e4aba3d96c01b5e4e88ea0461c03fdf0eb",
+   "description": "研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）"
+  },
+  {
+   "path": "docs/CODEBOOK.md",
+   "bytes": 13184,
+   "sha256": "b449c1862da566c2d12e8fdb69bf8200c27af634ee4421c4a750dca88ed612c9",
+   "description": "编码手册：变量、事件类型、知识项、指标与证据等级"
+  },
+  {
+   "path": "docs/DATA_AVAILABILITY.md",
+   "bytes": 4863,
+   "sha256": "45870cefe893338b2a527f35611c7311b08a170956b91767bd8004db3406ebaf",
+   "description": "数据可得性声明：仓库内容、Release 内容、范围与约束"
+  },
+  {
+   "path": "docs/DATA_DICTIONARY.md",
+   "bytes": 19906,
+   "sha256": "22274db91dd2b971081c08cf8c917afd5caea0db32a922ba3da8403b08e71949",
+   "description": "数据字典：文件、字段、类型与取值"
+  },
+  {
+   "path": "docs/ETHICS_AND_RIGHTS.md",
+   "bytes": 4110,
+   "sha256": "52bb84f2ed53cf37822ab350662aab5e6c189d48a9fe0fb9e422ce35a0b6b5a5",
+   "description": "研究伦理、版权与数据权利说明"
+  },
+  {
+   "path": "docs/KNOWN_LIMITATIONS.md",
+   "bytes": 8371,
+   "sha256": "db38628fadcbeba94d9d973cd28ebe49630f7c584e69d073a3efef19e6f1c893",
+   "description": "已知缺陷、口径差异与使用限制"
+  },
+  {
+   "path": "docs/REPRODUCIBILITY.md",
+   "bytes": 6683,
+   "sha256": "c3ebf5b5fdc1ebde2916a89aa575a40331e1f32efeef051b8a9a2c213037500f",
+   "description": "复现说明：从原始数据到论文数字的流程与命令"
+  },
+  {
+   "path": "docs/VERIFICATION_REPORT.md",
+   "bytes": 8366,
+   "sha256": "d991ccdfa8423e7f1d0ffe730f1deb9511e0982d8a62d79645fb7efc54d046ad",
+   "description": "完整性核验报告（行数、主键、哈希、跨表一致性）"
+  },
+  {
+   "path": "tools/restore_fulltext.py",
+   "bytes": 5529,
+   "sha256": "7848624af23c44425d9e6857eb8ee7c97c3b7d3dd7a620632854c57efe488793",
+   "description": "将 Release 分卷还原为 articles_full.parquet 并校验 SHA-256"
+  },
+  {
+   "path": "tools/verify_repo.py",
+   "bytes": 2541,
+   "sha256": "dea0f79006c052e2a2e05406a888e828bb736819487f0f4b3a8ffba69f7eb7c1",
+   "description": "按 manifest 校验仓库文件 SHA-256 与行数"
+  }
+ ],
+ "release_artifacts": [
+  {
+   "name": "articles_full.parquet",
+   "bytes": 2543965417,
+   "sha256": "5e60c3a04ef03b9ed4956262556203bb7d67b8b26e880d0b518ecd2489d5ddea"
+  },
+  {
+   "name": "raw_index.jsonl.gz",
+   "bytes": 95524976,
+   "sha256": "7de0b61de0612d7001d4b0753b97d143ab3e6108593fc409c01e2edc5e9af29f"
+  },
+  {
+   "name": "media_crawl_research_2026-11-22.dump",
+   "bytes": 3102724893,
+   "sha256": "1655a2ee08f89e28c32ffd1ac8d4a4e998cafdeab792859298e55df0c6dc6982"
+  },
+  {
+   "name": "media_crawl_2026-11-22.dump",
+   "bytes": 3524423864,
+   "sha256": "63f73e16469e04b7e0340b746a2f1cc260f3696b747a802f37d10139b8c9bddf"
+  }
+ ]
+}

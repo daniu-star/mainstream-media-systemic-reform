@@ -1,0 +1,36 @@
+{
+  "candidate_docs": 18398,
+  "r3_rows": 15,
+  "r3_pairs": 7,
+  "by_provider_pairs": {
+    "huawei": 4,
+    "tencent": 2,
+    "chuanbo": 1
+  },
+  "by_resolution_rows": {
+    "named_media_subject": 15
+  },
+  "named_media_subject_pairs": 7,
+  "rules": {
+    "media_suffix_max": 14,
+    "self_near_max": 6,
+    "verb_near": 60,
+    "connectors": [
+      "与",
+      "和",
+      "联合",
+      "携手",
+      "共同",
+      "&",
+      "×"
+    ],
+    "channel_aliases_excluded": [
+      "今日头条",
+      "微信",
+      "抖音",
+      "抖音电商",
+      "腾讯视频",
+      "视频号"
+    ]
+  }
+}

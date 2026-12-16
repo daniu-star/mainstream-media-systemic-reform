@@ -1,0 +1,2 @@
+# Keep files byte-identical to source (CSV/JSON may be CRLF or LF; hashes in metadata/ depend on exact bytes).
+* -text

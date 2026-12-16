@@ -1,0 +1,197 @@
+{
+  "schema": "f5_panel_v2_summary/v1",
+  "script_version": "1.0.0",
+  "generated_at": "2026-11-24T20:09:23+08:00",
+  "status": "provisional",
+  "inputs": {
+    "rules": "outputs\\F5\\org_quarter_function_rules.parquet",
+    "judge": "outputs\\F5\\rule_precision_judge.csv",
+    "media_map": "outputs\\staged\\panel\\media_map.parquet"
+  },
+  "outputs": {
+    "panel": "outputs\\F5\\org_function_period_v2.parquet",
+    "summary": "outputs\\F5\\panel_v2_summary.json"
+  },
+  "panel_shape": {
+    "orgs": 177,
+    "quarters": 12,
+    "functions": 5,
+    "rows": 10620,
+    "rows_observed": 5790,
+    "fill_rate_observed": 0.5452
+  },
+  "precision": {
+    "calibration": "calibrated_from_100_judge",
+    "by_function": {
+      "F_EDIT": 0.0,
+      "F_ASSET": 0.05,
+      "F_OPS": 0.0,
+      "F_CONTENT": 0.0,
+      "F_TRAINING": 0.05
+    },
+    "ci95_wilson": {
+      "F_EDIT": [
+        0.0,
+        0.1611
+      ],
+      "F_ASSET": [
+        0.0089,
+        0.2361
+      ],
+      "F_OPS": [
+        0.0,
+        0.1611
+      ],
+      "F_CONTENT": [
+        0.0,
+        0.1611
+      ],
+      "F_TRAINING": [
+        0.0089,
+        0.2361
+      ]
+    },
+    "correction": "evidence_n_corrected = evidence_n_raw × precision_weight；U_corrected 同法"
+  },
+  "identifiability": {
+    "by_function": {
+      "F_EDIT": {
+        "function_name": "智能采编",
+        "orgs_identifiable": 70,
+        "cells_with_evidence": 214,
+        "precision": 0.0,
+        "precision_ci95_wilson": [
+          0.0,
+          0.1611
+        ]
+      },
+      "F_ASSET": {
+        "function_name": "媒资管理",
+        "orgs_identifiable": 22,
+        "cells_with_evidence": 44,
+        "precision": 0.05,
+        "precision_ci95_wilson": [
+          0.0089,
+          0.2361
+        ]
+      },
+      "F_OPS": {
+        "function_name": "技术运维",
+        "orgs_identifiable": 145,
+        "cells_with_evidence": 694,
+        "precision": 0.0,
+        "precision_ci95_wilson": [
+          0.0,
+          0.1611
+        ]
+      },
+      "F_CONTENT": {
+        "function_name": "内容供给",
+        "orgs_identifiable": 51,
+        "cells_with_evidence": 122,
+        "precision": 0.0,
+        "precision_ci95_wilson": [
+          0.0,
+          0.1611
+        ]
+      },
+      "F_TRAINING": {
+        "function_name": "培训",
+        "orgs_identifiable": 160,
+        "cells_with_evidence": 880,
+        "precision": 0.05,
+        "precision_ci95_wilson": [
+          0.0089,
+          0.2361
+        ]
+      }
+    },
+    "threshold": 30,
+    "n_functions_below_threshold": 1,
+    "orgs_with_any_evidence": 161
+  },
+  "dec4_core_set": {
+    "tentative": [
+      "F_OPS",
+      "F_CONTENT",
+      "F_TRAINING"
+    ],
+    "names": [
+      "技术运维",
+      "内容供给",
+      "培训"
+    ],
+    "note": "DEC-4 暂定核心集；若其可辨机构数达标则可升级为主分析集"
+  },
+  "U": {
+    "definition": "已观测功能中 has_evidence 的比例（固定 5 功能适用集）",
+    "org_quarter_rows": 2124,
+    "available": true,
+    "status": "provisional"
+  },
+  "I": {
+    "definition": "等长窗口内本主体独立完成的实质创新事件数（original_innovation）",
+    "available": false,
+    "status": "provisional_not_estimable",
+    "reason": "依赖事件抽取层 outputs/extract，本轮未就绪；不臆造数值"
+  },
+  "gap_analysis": {
+    "status": "provisional",
+    "base_window": "2024H1",
+    "follow_window": "2025H1",
+    "n_orgs_base": 177,
+    "n_orgs_follow": 177,
+    "U_base_mean": 0.3713,
+    "U_follow_mean": 0.366,
+    "delta_U": -0.0053,
+    "G_U_base_lead_minus_follow": 0.0926,
+    "G_U_follow_lead_minus_follow": 0.1114,
+    "I_base_mean": null,
+    "I_follow_mean": null,
+    "G_I_base": null,
+    "G_I_follow": null,
+    "note": "I 依赖事件抽取层（outputs/extract），本轮未就绪 → null；U 仅对已观测机构-季度计算"
+  },
+  "coverage": {
+    "available": true,
+    "rows": 34,
+    "columns": [
+      "month_id",
+      "n_docs",
+      "n_media_with_doc",
+      "n_media_in_library",
+      "n_filtered",
+      "n_filtered_abc",
+      "n_filtered_w",
+      "n_media_with_filtered",
+      "n_media_with_filtered_abc",
+      "media_pool_size",
+      "share_media_with_doc",
+      "share_filtered_of_full",
+      "year",
+      "quarter_id",
+      "quarter_status",
+      "is_coverage_trough",
+      "window_start",
+      "window_end",
+      "calendar_version",
+      "generated_at",
+      "n_rows"
+    ],
+    "note": "U 为观测内比例，不对外推；覆盖漂移归一化留待 G2 后与面板联算"
+  },
+  "gate": {
+    "verdict": "limited",
+    "level": "feasibility_only",
+    "reason": "最低功能精确率 0.0 < 0.5",
+    "rules": {
+      "precision_floor": 0.5,
+      "min_identifiable_orgs": 30
+    }
+  },
+  "notes": [
+    "U/I/G_U/G_I/delta 全部 provisional；未观测机构-季度为 null，不填 0。",
+    "提及 ≠ 部署：has_evidence 仅由规则层 n_deploy_docs>0 触发，且已排除否定/计划部署句。",
+    "精确率来自 100 篇人工判读（高 n 50 + 随机单元 50，每功能 20 篇），Wilson 95% CI；校正系数仅为点估计，G2 后可扩判。"
+  ]
+}

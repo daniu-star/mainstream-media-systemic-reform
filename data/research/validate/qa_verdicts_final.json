@@ -1,0 +1,202 @@
+[
+  {
+    "n": "E01",
+    "event_id": "P26-311836-E1",
+    "stratum": "publicity",
+    "declared_type": "publicity",
+    "verdict": "accept",
+    "correct_type": "",
+    "reason": "大会报道确在介绍申报方《理响青年》入选，属成果展示；9-02 日期见正文首句",
+    "evidence_excerpt": "其中，重庆日报报业集团“重庆日报理论视频栏目《理响青年》”“‘蔷薇’全时传播审读监测服务体系”“厢遇全媒体服务平台”3个案例入选"
+  },
+  {
+    "n": "E02",
+    "event_id": "P35-372929-E1",
+    "stratum": "publicity",
+    "declared_type": "publicity",
+    "verdict": "accept",
+    "correct_type": "",
+    "reason": "获评网络正能量主题活动，报道在介绍项目成果；3-30 见于正文",
+    "evidence_excerpt": "3月30日，中央网信办公布了2023中国正能量网络精品征集展播活动入选作品，广州日报《现代化 中国“画”》传播活动获评“网络正能量主题活动”。"
+  },
+  {
+    "n": "E03",
+    "event_id": "P35-493195-E1",
+    "stratum": "publicity",
+    "declared_type": "publicity",
+    "verdict": "accept",
+    "correct_type": "",
+    "reason": "入选并亮相案例展，9-02 由“昨日”+发布日 9-03 可定，inferred 合规",
+    "evidence_excerpt": "广州日报《现代化 中国“画”》全媒体传播工程入选“内容供给创新类”案例，并亮相在南宁举办的2024年中国报业创新发展案例展。"
+  },
+  {
+    "n": "E04",
+    "event_id": "P35-536833-E1",
+    "stratum": "publicity",
+    "declared_type": "publicity",
+    "verdict": "accept",
+    "correct_type": "",
+    "reason": "年度综述列举获奖，属成果展示；无日期故 event_date=null 合规，F1 的 T0 应用 publish_date",
+    "evidence_excerpt": "2023年推出《现代化 中国“画”》全媒体传播活动，该作品获得第34届中国新闻奖三等奖，入选“2023中国正能量网络精品”，获评“第四届中国报业深度融合发展创新案例”。"
+  },
+  {
+    "n": "E05",
+    "event_id": "P36-1941727-E1",
+    "stratum": "publicity",
+    "declared_type": "publicity",
+    "verdict": "accept",
+    "correct_type": "",
+    "reason": "7-01 公布名单、申报方 2 案例入选，日期与主体均与原文一致",
+    "evidence_excerpt": "7月1日，国家新闻出版署公布第四届中国报业深度融合发展创新案例名单，全国60个优秀案例上榜。广西日报传媒集团…2个案例…入选"
+  },
+  {
+    "n": "E06",
+    "event_id": "P58-1981492-E1",
+    "stratum": "publicity",
+    "declared_type": "publicity",
+    "verdict": "accept",
+    "correct_type": "",
+    "reason": "两周年发布会报道，1-18 见正文；主体为项目公司自身，属自述成果展示",
+    "evidence_excerpt": "1月18日，以“科技驱动，文化新章”为主题的浙江省文化数字化协同实验室共创机制暨传播大脑两周年发布会在杭州举行"
+  },
+  {
+    "n": "E07",
+    "event_id": "P02-359631-E1",
+    "stratum": "deployed",
+    "declared_type": "deployed",
+    "verdict": "accept",
+    "correct_type": "",
+    "reason": "“正式上线”有明确上线动词与 3-01 日期；但 receiver=申报方自身，属自部署，F2 须按 self 排除",
+    "evidence_excerpt": "今天上午，解放军新闻传播中心中国军号正式上线活动在京举行"
+  },
+  {
+    "n": "E08",
+    "event_id": "P02-377675-E1",
+    "stratum": "deployed",
+    "declared_type": "deployed",
+    "verdict": "accept",
+    "correct_type": "",
+    "reason": "跨篇同一事实，§3.6 明许多篇各自抽；F2 按项目×机构取首次去重即可",
+    "evidence_excerpt": "解放军新闻传播中心自主可控、聚合呈现的移动旗舰传播平台——中国军号1日正式上线"
+  },
+  {
+    "n": "E09",
+    "event_id": "P35-525501-E2",
+    "stratum": "deployed",
+    "declared_type": "deployed",
+    "verdict": "accept",
+    "correct_type": "",
+    "reason": "上线动词与2023-03日期均有原文依据；但receiver=申报方自身(self)、provider=百度为技术供应商，F2须按self排除；同一事实在4篇文档各抽1条(372929-E2/493195-E2/525501-E2/466529-E2)，需fact_key去重",
+    "evidence_excerpt": "于2023年全国两会期间在“广州日报新花城”客户端上线“大湾区 我来画”全民AI作画活动"
+  },
+  {
+    "n": "E10",
+    "event_id": "P58-1981492-E2",
+    "stratum": "deployed",
+    "declared_type": "deployed",
+    "verdict": "type_wrong",
+    "correct_type": "original_innovation",
+    "reason": "“发布三款产品”非上线/部署/接入（§2 deployed 定义）；主体为供给方自身，不满足 F2 deployed 的“主体=接收机构”",
+    "evidence_excerpt": "传播大脑发布了媒体一站式智能办公平台“万媒”、传播大模型、数智人众创平台三款产品"
+  },
+  {
+    "n": "E11",
+    "event_id": "P58-2002136-E1",
+    "stratum": "deployed",
+    "declared_type": "deployed",
+    "verdict": "false_positive",
+    "correct_type": "",
+    "reason": "“揭牌成立”是机构设立，非上线/部署/运行；现行 11 类无对应类型，按§2 deployed 定义与§3.7 不应抽出",
+    "evidence_excerpt": "2023年1月18日，传播大脑科技（浙江）股份有限公司正式在杭州揭牌成立"
+  },
+  {
+    "n": "E12",
+    "event_id": "P02-359631-E2",
+    "stratum": "operating",
+    "declared_type": "operating",
+    "verdict": "date_wrong",
+    "correct_type": "",
+    "reason": "“截至2024年2月”是累计指标截止月，不是事件发生日；据此得 2024-02 运行，反早于 3-01 正式上线，F2 首次事件时序被倒置",
+    "evidence_excerpt": "截至2024年2月，中国军号平台入驻的来自各战区、军兵种和武警部队、省市县级融媒体、各院校的内容生产者达到300余家；用户自发下载量已超过310万"
+  },
+  {
+    "n": "E13",
+    "event_id": "P58-1461514-E1",
+    "stratum": "operating",
+    "declared_type": "operating",
+    "verdict": "subject_wrong",
+    "correct_type": "",
+    "reason": "receiver 填产品名“潮新闻”而非机构（应映射浙报集团）；原文是“依托技术底座、月月迭代”的持续关系，且 event_date=null 无法进入 F2 事件史",
+    "evidence_excerpt": "依托传播大脑的技术底座和动力引擎优势，在其技术护卫和支撑之下，实现了版本“周周有更新、月月在迭代”"
+  },
+  {
+    "n": "E14",
+    "event_id": "P36-1941727-E2",
+    "stratum": "onward_supply",
+    "declared_type": "onward_supply",
+    "verdict": "false_positive",
+    "correct_type": "",
+    "reason": "“各级媒体和海外媒体”是集体泛指，无具名接收机构、无“提供/输出/授权”动作与时间，属§3.5 泛泛提及",
+    "evidence_excerpt": "创新构建的“云上新闻中心”和南宁国际会展中心实体展馆，实现国内各级媒体和海外媒体的传播资源共享"
+  },
+  {
+    "n": "E15",
+    "event_id": "P58-1981566-E3",
+    "stratum": "onward_supply",
+    "declared_type": "onward_supply",
+    "verdict": "accept",
+    "correct_type": "",
+    "reason": "“承建省外项目”是明确的对外供给事实；receiver 只到省域粒度，配对需后续映射到机构",
+    "evidence_excerpt": "目前，传播大脑的业务版图拓展至江西、广西、福建、西藏、重庆、贵州等多个省份，承建了全国总工会项目、江西省域媒体一张网项目、重庆媒体大脑项目、福建智能媒体资源库升级平台项目"
+  },
+  {
+    "n": "E16",
+    "event_id": "P58-1981492-E3",
+    "stratum": "signed",
+    "declared_type": "signed",
+    "verdict": "accept",
+    "correct_type": "",
+    "reason": "具名五家签约、日期 1-18 与原文一致；但 5 个接收方塞进 1 行，F2 需拆分",
+    "evidence_excerpt": "传播大脑与江西日报社、西藏日报社、宁波日报报业集团、盐阜大众报报业集团、阜阳市融媒体中心达成战略合作"
+  },
+  {
+    "n": "E17",
+    "event_id": "P58-2002136-E4",
+    "stratum": "signed",
+    "declared_type": "signed",
+    "verdict": "subject_wrong",
+    "correct_type": "",
+    "reason": "原文已具名“阿里、华为、百度”，方向可定却 provider/receiver 双 null，违反§3.3“方向不清才留空”",
+    "evidence_excerpt": "传播大脑还与阿里、华为、百度等头部“大厂”签订战略合作协议，搭建技术生态联盟"
+  },
+  {
+    "n": "E18",
+    "event_id": "P26-311836-E2",
+    "stratum": "learning",
+    "declared_type": "learning",
+    "verdict": "type_wrong",
+    "correct_type": "publicity",
+    "reason": "主体是申报方自己在分论坛以本项目为题作经验交流，不是接收机构学习/考察/培训，不合 learning 定义",
+    "evidence_excerpt": "重庆日报报业集团相关负责人在分论坛上，分别以“《理响青年》：理论宣传的视频化创新”…为题进行了交流发言"
+  },
+  {
+    "n": "E19",
+    "event_id": "P26-1952533-E1",
+    "stratum": "learning",
+    "declared_type": "learning",
+    "verdict": "type_wrong",
+    "correct_type": "publicity",
+    "reason": "同上：申报方总编辑“分享经验”，adoption_mode=training 亦无原文依据",
+    "evidence_excerpt": "重庆日报报业集团党委副书记、总编辑刘长发以重庆日报理论视频栏目《理响青年》为例，分享了理论宣传的视频化创新的经验"
+  },
+  {
+    "n": "E20",
+    "event_id": "P58-2002136-E3",
+    "stratum": "original_innovation",
+    "declared_type": "original_innovation",
+    "verdict": "type_wrong",
+    "correct_type": "deployed",
+    "reason": "原文只有“发布/国内首个”宣称，无“自主研发/自主设计/独立开发”逐字证据，按§3.4 strict 不得记 original_innovation",
+    "evidence_excerpt": "2023年9月，传播大脑正式发布国内首个专注于媒体场景的大模型——“传播大模型”，并于2024年2月通过上线备案"
+  }
+]

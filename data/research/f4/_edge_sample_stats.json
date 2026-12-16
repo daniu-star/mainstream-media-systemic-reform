@@ -1,0 +1,26 @@
+{
+  "n_clean_rows": 326,
+  "n_distinct_pairs": 148,
+  "n_sampled": 100,
+  "sampled_by_provider": {
+    "bytedance": 25,
+    "huawei": 24,
+    "tencent": 18,
+    "alibaba": 13,
+    "iflytek": 9,
+    "baidu": 7,
+    "chuanbo": 3,
+    "h3c": 1
+  },
+  "pool_by_provider": {
+    "bytedance": 39,
+    "huawei": 37,
+    "tencent": 26,
+    "alibaba": 19,
+    "iflytek": 13,
+    "baidu": 10,
+    "chuanbo": 3,
+    "h3c": 1
+  },
+  "sampled_pairs_unique": 100
+}

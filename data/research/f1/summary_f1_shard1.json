@@ -1,0 +1,42 @@
+{
+ "shard": 1,
+ "n_docs_read": 54,
+ "n_items": 91,
+ "by_class": {
+  "outcome": 39,
+  "implementation": 52
+ },
+ "by_subtype": {
+  "award": 13,
+  "other_impl": 12,
+  "step": 21,
+  "metric": 18,
+  "recognition": 3,
+  "tech_requirement": 10,
+  "org_role": 7,
+  "evaluation": 2,
+  "failure_adjust": 1,
+  "other_outcome": 3,
+  "resource": 1
+ },
+ "n_docs_with_howto": 20,
+ "citation_hit_rate": 1.0,
+ "difficulties": [
+  "P21 河北广电《正午学习时间》7 篇正文仅栏目名与责编/视觉/统筹信息，按同名栏目不编",
+  "P16/P38/P19/P28 等栏目的单期内容页只讲当期主题，一律 0 项，避免把内容当项目知识",
+  "3 篇第34届中国新闻奖目录为同文转载且 truncated，回 documents.parquet 取全文按目录条目定位",
+  "P58 深度报道信息密集，按成果/实施拆到 8—10 项，同类陈述合并、避免重复计",
+  "签约/合作类（如与阿里华为百度战略合作）按规范不作为实施知识，仅保留技术架构与运营机制",
+  "领导调研到访（P43 省委书记调研）不作知识项，仅当有明确肯定表述才记 recognition",
+  "新闻奖目录中同一作品多处出现时只取作品标题=项目名的条目，避免把他人作品计入",
+  "版面含 CSS/JS 杂质的视频页只按标题与日期等有效正文判，无法确证的一律不编"
+ ],
+ "runtime_minutes": 15,
+ "self_check": [
+  "body_text[start:end]==evidence_quote 逐条成立（91/91）",
+  "item_id 唯一（91 条）",
+  "doc_summary 恰好 54 行且 n_outcome/n_implementation 与 kitems 一致",
+  "item_class/item_subtype/specificity/transferability 均在枚举内",
+  "statement<=60 字、evidence_quote<=120 字、notes<=80 字"
+ ]
+}

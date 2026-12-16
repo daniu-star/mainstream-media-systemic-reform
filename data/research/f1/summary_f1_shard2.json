@@ -1,0 +1,36 @@
+{
+  "shard": 2,
+  "n_docs_read": 54,
+  "n_items": 59,
+  "by_class": {
+    "outcome": 27,
+    "implementation": 32
+  },
+  "by_subtype": {
+    "implementation/org_role": 4,
+    "implementation/other_impl": 11,
+    "implementation/step": 10,
+    "implementation/tech_requirement": 7,
+    "outcome/award": 11,
+    "outcome/metric": 11,
+    "outcome/other_outcome": 3,
+    "outcome/recognition": 2
+  },
+  "n_docs_with_howto": 26,
+  "citation_hit_rate": 1.0,
+  "difficulties": [
+    "同名不同主体是主要噪声来源：河北广电“正午学习时间”（5篇）、人民日报“外媒看中国”专栏、哈尔滨新闻网“信物见精神·有声手账”等均非本项目，一律不编。",
+    "P21/P35 两篇为第34届中国新闻奖获奖作品目录（28387字、truncated），仅目录条目点名作品标题，按“作品标题与项目名直接对应”各编1条 outcome/award，其余照录条目不编。",
+    "P58 有3篇（104113/1549860 大皖+上线、1981559 两周年发布会）仅报道签约或发布会动态，无指标与实施做法，按“signed/发布不是实施知识”记0项。",
+    "P48 1379140 正文为报纸网页模板噪声（同题报道正文缺失），不据噪声编任何条目。",
+    "P16 7篇为《灵感中国》栏目本体视频文案，只有固定栏目定位句可编，同类条目跨文档重复但各自成条（不同 publication）。",
+    "P58 84238/1461514 等为笔谈或述评，知识陈述以引述负责人发言为主，已尽量选可核对的具体表述，转述性过强或纯口号者不编。"
+  ],
+  "runtime_minutes": 14,
+  "self_check": [
+    "quote_verbatim_all",
+    "item_id_unique",
+    "enum_ok",
+    "counts_consistent"
+  ]
+}

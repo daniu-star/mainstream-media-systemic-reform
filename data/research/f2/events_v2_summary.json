@@ -1,0 +1,716 @@
+{
+  "generated_at": "2026-11-24T12:16:21+00:00",
+  "spec_version": "v1.1",
+  "f2_status": "descriptive_only",
+  "forbidden_outputs": [
+    "hazard",
+    "hazard_ratio",
+    "diffusion",
+    "diffusion_rate",
+    "conversion_rate",
+    "survival",
+    "adoption_rate"
+  ],
+  "not_reported": {
+    "hazard": "gate_G1 C4 明令禁止；本脚本不产出任何风险比/瞬时发生率",
+    "diffusion_rate": "同上：不产出扩散率/采用率点估计",
+    "reason": "F2 定级 descriptive；具名外部接收机构的采用事实不足，main_outcome=null（详见 conclusion.statement）"
+  },
+  "inputs": {
+    "n_event_rows_raw": 162,
+    "n_event_rows_in_ledger": 162,
+    "n_facts": 134,
+    "n_doc_level_rows": 614,
+    "n_media_in_calendar": 199,
+    "n_media_months_rows": 6766
+  },
+  "composition": {
+    "rows_by_event_type": {
+      "publicity": 98,
+      "deployed": 13,
+      "signed": 13,
+      "onward_supply": 9,
+      "operating": 8,
+      "product_launch": 7,
+      "original_innovation": 7,
+      "institutional_establishment": 4,
+      "learning": 2,
+      "intent": 1
+    },
+    "facts_by_event_type_primary": {
+      "publicity": 84,
+      "deployed": 11,
+      "onward_supply": 8,
+      "operating": 8,
+      "product_launch": 7,
+      "original_innovation": 5,
+      "signed": 4,
+      "institutional_establishment": 4,
+      "learning": 2,
+      "intent": 1
+    },
+    "rows_by_subject_role": {
+      "applicant_self": 135,
+      "provider": 20,
+      "unclear": 5,
+      "adopter": 1,
+      "third_party": 1
+    },
+    "rows_by_receiver_granularity": {
+      "named": 147,
+      "collective": 13,
+      "unknown": 2
+    },
+    "rows_by_reception_class": {
+      "self": 135,
+      "named": 16,
+      "collective": 10,
+      "unknown": 1
+    },
+    "facts_by_subject_role": {
+      "['applicant_self']": 116,
+      "['provider']": 13,
+      "['applicant_self' 'provider']": 2,
+      "['adopter']": 1,
+      "['unclear']": 1,
+      "['third_party']": 1
+    },
+    "facts_by_receiver_granularity": {
+      "['named']": 120,
+      "['collective']": 12,
+      "['named' 'unknown']": 2
+    },
+    "n_facts_with_adoption": 19,
+    "n_facts_named_external_adoption": 0,
+    "n_facts_named_external_adoption_by_name_only": 1,
+    "n_rows_named_external_adoption": 1,
+    "n_rows_named_external_adoption_resolved": 0,
+    "n_rows_self_reception": 135,
+    "n_rows_collective_reception": 10,
+    "n_rows_publicity": 98,
+    "n_rows_external_resolved": 7,
+    "n_rows_self": 123,
+    "n_rows_same_group": 3,
+    "n_rows_unresolved_receiver": 29,
+    "n_facts_with_external_resolved_receiver": 3,
+    "n_facts_adoption_with_external_receiver": 0,
+    "receiver_mapping_source": "code/resolve_receivers.py（aorg→media_map，人工逐条判定；unmapped 单列不填 0）",
+    "note": "publicity 只是'被告知'，不并入 adopted；self/same_group/collective 不建跨机构 pair（CE-F2-4 / R12）"
+  },
+  "conclusion": {
+    "main_outcome": null,
+    "n_facts_named_external_adoption": 0,
+    "n_pairs_with_adoption_event": 0,
+    "n_pairs": 6,
+    "is_full_panel": true,
+    "shards_found": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "statement": "全 6 shard 口径（162 条事件）下仍无具名外部机构的 deployed|operating 事实：n_facts_named_external_adoption=0、n_pairs_with_adoption_event=0；可建 6 个 project×外部媒体 pair，但全部止步于 signed 级，故 main_outcome 只能为 null（signed 单独不计采用）。",
+    "next_step": "F2 仅能作描述性报告：当前具名外部采用事实远低于 min_acceptance（N≥30 且 ≥5 项目），不具备估 hazard / 扩散率的样本条件；不得用 199 家或 60×199 当分母。"
+  },
+  "monthly": {
+    "facts_by_month_first_event_date": {
+      "2023-01": 2,
+      "2023-03": 6,
+      "2023-07": 1,
+      "2023-09": 1,
+      "2023-10": 1,
+      "2024-02": 1,
+      "2024-03": 7,
+      "2024-04": 1,
+      "2024-06": 1,
+      "2024-07": 9,
+      "2024-09": 27,
+      "2024-10": 2,
+      "2024-11": 10,
+      "2025-01": 5,
+      "2025-02": 2,
+      "2025-03": 2,
+      "2025-04": 5,
+      "2025-05": 1,
+      "2025-06": 2,
+      "2025-11": 2,
+      "2025-12": 2,
+      "2026-01": 3,
+      "2026-03": 4,
+      "2026-04": 1,
+      "2026-05": 1,
+      "2026-10": 3
+    },
+    "adoption_facts_by_month": {
+      "2023-03": 6,
+      "2023-10": 1,
+      "2024-03": 3,
+      "2025-02": 1,
+      "2026-03": 1
+    },
+    "n_facts_undated": 32,
+    "note": "无 event_date 的事实单列计数，不按 0 或发布月强行回填（R15）"
+  },
+  "dedupe": {
+    "rule": "事实级计数一律取 fact_ledger（主键 fact_group_key = 归一化引证哈希）",
+    "n_facts_by_fact_group_key": 134,
+    "n_facts_if_group_by_fact_key": 115,
+    "n_facts_raw_event_rows": 162,
+    "n_facts_with_multiple_event_rows": 17
+  },
+  "denominator": {
+    "pair_definition": "project × 已解析外部媒体（self/same_group/collective/未映射均不建 pair）",
+    "n_pairs_event_derived_all": 6,
+    "n_pairs_event_derived_traceable": 6,
+    "n_pairs_excluded_nontraceable_project": 0,
+    "n_pairs_with_adoption_event": 0,
+    "n_pairs_signed_only": 6,
+    "n_months": 26,
+    "month_range": [
+      "2024-09",
+      "2026-10"
+    ],
+    "n_pair_months": 156,
+    "n_pair_months_observable_with_doc": 54,
+    "n_pair_months_observable_no_doc": 76,
+    "n_pair_months_unobservable_out_of_library": 26,
+    "n_pair_months_missing_calendar_row": 0,
+    "observable_share": 0.8333,
+    "receiver_resolution": {
+      "n_rows_external": 7,
+      "n_rows_self_excluded": 123,
+      "n_rows_same_group_excluded": 3,
+      "n_rows_unresolved_excluded": 29,
+      "n_rows_no_name_excluded": 15,
+      "n_external_media_distinct": 6,
+      "note": "unmapped / 无名 / collective 全部单列，不填入分母；不为对不上 media_map 的机构造代理"
+    },
+    "n_pair_months_if_risk_starts_at_first_event": 135,
+    "risk_start_rule": "主口径：pair 自 D0 起算（事件只用于识别关系，不改变风险起点）；敏感性口径：pair 自首个事件月份起算（仅参考，不作主分母）",
+    "pair_detail": [
+      {
+        "project_id": "P58",
+        "media_id": "m18a217821e09",
+        "n_events": 2,
+        "event_types": [
+          "signed"
+        ],
+        "has_adoption": false,
+        "has_signed": true,
+        "has_learning": false,
+        "first_event_date": "2024-11-20",
+        "receiver_names": [
+          "西藏传媒集团",
+          "西藏日报社"
+        ],
+        "needs_review_approximation": true
+      },
+      {
+        "project_id": "P58",
+        "media_id": "m5e3b05a1869d",
+        "n_events": 1,
+        "event_types": [
+          "signed"
+        ],
+        "has_adoption": false,
+        "has_signed": true,
+        "has_learning": false,
+        "first_event_date": null,
+        "receiver_names": [
+          "阜阳市融媒体中心"
+        ],
+        "needs_review_approximation": true
+      },
+      {
+        "project_id": "P58",
+        "media_id": "m6ec70b8ed6a8",
+        "n_events": 1,
+        "event_types": [
+          "signed"
+        ],
+        "has_adoption": false,
+        "has_signed": true,
+        "has_learning": false,
+        "first_event_date": "2026-04-18",
+        "receiver_names": [
+          "安徽日报报业集团"
+        ],
+        "needs_review_approximation": false
+      },
+      {
+        "project_id": "P58",
+        "media_id": "m9r9_jiangxi-daily",
+        "n_events": 1,
+        "event_types": [
+          "signed"
+        ],
+        "has_adoption": false,
+        "has_signed": true,
+        "has_learning": false,
+        "first_event_date": null,
+        "receiver_names": [
+          "江西日报社"
+        ],
+        "needs_review_approximation": false
+      },
+      {
+        "project_id": "P58",
+        "media_id": "m9r9_ningbo_ribao",
+        "n_events": 1,
+        "event_types": [
+          "signed"
+        ],
+        "has_adoption": false,
+        "has_signed": true,
+        "has_learning": false,
+        "first_event_date": null,
+        "receiver_names": [
+          "宁波日报报业集团"
+        ],
+        "needs_review_approximation": false
+      },
+      {
+        "project_id": "P58",
+        "media_id": "m9r9_yanfu_dazhongbao",
+        "n_events": 1,
+        "event_types": [
+          "signed"
+        ],
+        "has_adoption": false,
+        "has_signed": true,
+        "has_learning": false,
+        "first_event_date": null,
+        "receiver_names": [
+          "盐阜大众报报业集团"
+        ],
+        "needs_review_approximation": false
+      }
+    ],
+    "policy": "分母只取事件派生 pair 的可观测 pair-month；out_of_library / 缺日历行单列，绝不填 0；不以 199 家媒体或 60×199 为分母（CE-F2-1）；self/same_group 不进风险集（CE-F2-4）",
+    "pre_window": [
+      "2024-03-02",
+      "2024-09-01"
+    ],
+    "followup_end": "2026-10-31"
+  },
+  "ladder": {
+    "rung_counts": {
+      "publicity": 84,
+      "learning": 2,
+      "intent": 1,
+      "signed": 4,
+      "deployed": 11,
+      "operating": 8,
+      "onward_supply": 9,
+      "product_launch": 7,
+      "institutional_establishment": 4
+    },
+    "n_facts_adopted_deployed_or_operating": 19,
+    "n_facts_signed_only": 4,
+    "main_outcome": null,
+    "note": "main_outcome 置 null：具名外部接收机构的 deployed/operating 事实不足（见 n_facts_named_external_adoption），不足以定义'首次采用'事件；signed 单独不计入采用"
+  },
+  "project_level": {
+    "n_projects_with_facts": 31,
+    "n_traceable_projects": 16,
+    "traceable_projects": [
+      "P02",
+      "P12",
+      "P16",
+      "P21",
+      "P26",
+      "P28",
+      "P30",
+      "P35",
+      "P36",
+      "P37",
+      "P40",
+      "P41",
+      "P45",
+      "P47",
+      "P48",
+      "P58"
+    ],
+    "projects": [
+      {
+        "project_id": "P58",
+        "n_facts": 41,
+        "n_docs": 46,
+        "event_types": [
+          "deployed",
+          "institutional_establishment",
+          "intent",
+          "learning",
+          "onward_supply",
+          "operating",
+          "original_innovation",
+          "product_launch",
+          "publicity",
+          "signed"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "高",
+        "traceable": true
+      },
+      {
+        "project_id": "P35",
+        "n_facts": 12,
+        "n_docs": 17,
+        "event_types": [
+          "deployed",
+          "product_launch",
+          "publicity"
+        ],
+        "has_named_external_adoption": true,
+        "observability": "中",
+        "traceable": true
+      },
+      {
+        "project_id": "P12",
+        "n_facts": 11,
+        "n_docs": 11,
+        "event_types": [
+          "onward_supply",
+          "operating",
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "中",
+        "traceable": true
+      },
+      {
+        "project_id": "P26",
+        "n_facts": 7,
+        "n_docs": 8,
+        "event_types": [
+          "operating",
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "高",
+        "traceable": true
+      },
+      {
+        "project_id": "P48",
+        "n_facts": 7,
+        "n_docs": 9,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "中",
+        "traceable": true
+      },
+      {
+        "project_id": "P36",
+        "n_facts": 5,
+        "n_docs": 5,
+        "event_types": [
+          "onward_supply",
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "中",
+        "traceable": true
+      },
+      {
+        "project_id": "P40",
+        "n_facts": 5,
+        "n_docs": 5,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "中",
+        "traceable": true
+      },
+      {
+        "project_id": "P16",
+        "n_facts": 4,
+        "n_docs": 4,
+        "event_types": [
+          "product_launch",
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "中",
+        "traceable": true
+      },
+      {
+        "project_id": "P37",
+        "n_facts": 4,
+        "n_docs": 4,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "中",
+        "traceable": true
+      },
+      {
+        "project_id": "P41",
+        "n_facts": 4,
+        "n_docs": 4,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "中",
+        "traceable": true
+      },
+      {
+        "project_id": "P47",
+        "n_facts": 4,
+        "n_docs": 4,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "中",
+        "traceable": true
+      },
+      {
+        "project_id": "P02",
+        "n_facts": 3,
+        "n_docs": 3,
+        "event_types": [
+          "deployed"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "高",
+        "traceable": true
+      },
+      {
+        "project_id": "P21",
+        "n_facts": 3,
+        "n_docs": 5,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "中",
+        "traceable": true
+      },
+      {
+        "project_id": "P05",
+        "n_facts": 2,
+        "n_docs": 3,
+        "event_types": [
+          "deployed",
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P11",
+        "n_facts": 2,
+        "n_docs": 2,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P30",
+        "n_facts": 2,
+        "n_docs": 2,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "高",
+        "traceable": true
+      },
+      {
+        "project_id": "P42",
+        "n_facts": 2,
+        "n_docs": 2,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P43",
+        "n_facts": 2,
+        "n_docs": 2,
+        "event_types": [
+          "learning",
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P44",
+        "n_facts": 2,
+        "n_docs": 2,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P03",
+        "n_facts": 1,
+        "n_docs": 1,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P04",
+        "n_facts": 1,
+        "n_docs": 1,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P07",
+        "n_facts": 1,
+        "n_docs": 1,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P14",
+        "n_facts": 1,
+        "n_docs": 1,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P15",
+        "n_facts": 1,
+        "n_docs": 1,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P28",
+        "n_facts": 1,
+        "n_docs": 1,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "中",
+        "traceable": true
+      },
+      {
+        "project_id": "P31",
+        "n_facts": 1,
+        "n_docs": 1,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P38",
+        "n_facts": 1,
+        "n_docs": 1,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P45",
+        "n_facts": 1,
+        "n_docs": 1,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "中",
+        "traceable": true
+      },
+      {
+        "project_id": "P46",
+        "n_facts": 1,
+        "n_docs": 1,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P55",
+        "n_facts": 1,
+        "n_docs": 1,
+        "event_types": [
+          "operating"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      },
+      {
+        "project_id": "P59",
+        "n_facts": 1,
+        "n_docs": 1,
+        "event_types": [
+          "publicity"
+        ],
+        "has_named_external_adoption": false,
+        "observability": "低",
+        "traceable": false
+      }
+    ],
+    "note": "traceable 取 projects.observability ∈ {高,中}，不是'有事件就算可追踪'"
+  },
+  "data_gaps": {
+    "events_shards_found": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "skipped_legacy_files": [],
+    "n_rows_excluded": 0,
+    "n_doc_rows": 614,
+    "n_docs_event_without_doc_level": 0,
+    "n_events_count_mismatch": 0,
+    "n_facts_undated": 32,
+    "note": "全 6 shard 已到齐，上述为完整口径（可一键复跑核对）"
+  }
+}

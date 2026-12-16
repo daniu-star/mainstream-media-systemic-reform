@@ -1,0 +1,241 @@
+{
+ "shard": 2,
+ "n_docs_read": 102,
+ "n_docs_full_text": 6,
+ "n_events": 31,
+ "by_event_type": {
+  "deployed": 2,
+  "original_innovation": 2,
+  "publicity": 26,
+  "signed": 1
+ },
+ "by_subject_role": {
+  "applicant_self": 31
+ },
+ "by_receiver_granularity": {
+  "collective": 1,
+  "named": 29,
+  "unknown": 1
+ },
+ "by_status": {
+  "reported_completed": 31
+ },
+ "doc_relevance": {
+  "about_project": 33,
+  "false_positive": 48,
+  "mention_only": 8,
+  "partial": 13
+ },
+ "citation_hit_rate": 1.0,
+ "n_fact_keys": 29,
+ "false_positive_candidates": [
+  {
+   "publication_id": 3154,
+   "reason": "讲安徽省文旅厅主办的“我们的节日——欢欢喜喜过大年”活动，非南京报业“我们的节日"
+  },
+  {
+   "publication_id": 87160,
+   "reason": "人民日报“外媒看中国”栏目文章，非上海日报社同名脱口秀矩阵"
+  },
+  {
+   "publication_id": 92445,
+   "reason": "人民日报“外媒看中国”栏目文章，非上海日报社同名脱口秀矩阵"
+  },
+  {
+   "publication_id": 98079,
+   "reason": "人民日报“外媒看中国”栏目文章，非上海日报社同名脱口秀矩阵"
+  },
+  {
+   "publication_id": 157837,
+   "reason": "许昌幼儿师范学校自办中秋活动，非南京报业“我们的节日”平台"
+  },
+  {
+   "publication_id": 161374,
+   "reason": "建安区审计局自办活动，非南京报业“我们的节日”平台"
+  },
+  {
+   "publication_id": 175595,
+   "reason": "许昌科技学校自办春节活动，非南京报业“我们的节日”平台"
+  },
+  {
+   "publication_id": 194783,
+   "reason": "扶绥县文明实践中心自办活动，非南京报业“我们的节日”平台"
+  },
+  {
+   "publication_id": 212674,
+   "reason": "“小封签”指食安封签，非封面新闻“小封智作”"
+  },
+  {
+   "publication_id": 232692,
+   "reason": "人民日报“外媒看中国”栏目，非上海日报社同名脱口秀矩阵"
+  },
+  {
+   "publication_id": 252265,
+   "reason": "武汉文旅志愿者端午活动，与潮新闻《读端》栏目无关"
+  },
+  {
+   "publication_id": 261271,
+   "reason": "“李文三村”为村名，非海南日报文旅“三村”品牌"
+  },
+  {
+   "publication_id": 458011,
+   "reason": "重庆市政府工作报告“全媒体传播大脑”系重庆自有表述，非浙江传播大脑"
+  },
+  {
+   "publication_id": 815744,
+   "reason": "中宣部全国性“我们的节日”主题活动报道，非南京报业平台"
+  },
+  {
+   "publication_id": 824836,
+   "reason": "“三村”为村名简称，非海南日报“三村”文旅IP"
+  },
+  {
+   "publication_id": 825939,
+   "reason": "承德本地中秋活动，非南京报业“我们的节日”平台"
+  },
+  {
+   "publication_id": 872572,
+   "reason": "汉滨区小学端午文化节，非南京报业“我们的节日”平台"
+  },
+  {
+   "publication_id": 874098,
+   "reason": "孝感外宣发言摘登，仅提《新华每日电讯》议事厅栏目，非每日学习"
+  },
+  {
+   "publication_id": 988205,
+   "reason": "河北各地七夕活动，非南京报业“我们的节日”平台"
+  },
+  {
+   "publication_id": 1155962,
+   "reason": "“临海三村”指宁德三个渔村，非海南日报“三村”文旅IP"
+  },
+  {
+   "publication_id": 1273061,
+   "reason": "云南广播电视台“图个明白”产品，非合肥日报《图个明白》"
+  },
+  {
+   "publication_id": 1328325,
+   "reason": "人民日报“外媒看中国”栏目文章，非上海日报社同名脱口秀矩阵"
+  },
+  {
+   "publication_id": 1338766,
+   "reason": "“理响中国·图个明白”系他单位系列产品，非合肥日报《图个明白》"
+  },
+  {
+   "publication_id": 1423622,
+   "reason": "“三村”指省历史文化名村规划，非海南日报文旅“三村”品牌"
+  },
+  {
+   "publication_id": 1493358,
+   "reason": "“看见”系“在浙江看见文明中国”通用表述，非《看见》栏目"
+  },
+  {
+   "publication_id": 1502687,
+   "reason": "“在浙江看见文明中国”品牌，非湖州《看见》栏目"
+  },
+  {
+   "publication_id": 1597502,
+   "reason": "“柏塘三村”指博罗三个村，非海南日报“三村”文旅IP"
+  },
+  {
+   "publication_id": 1698478,
+   "reason": "“理响中国·图个明白”系他单位系列产品，非合肥日报《图个明白》"
+  },
+  {
+   "publication_id": 1706424,
+   "reason": "“一城四镇三村”指省级历史文化名村规划，正文仅视频代码"
+  },
+  {
+   "publication_id": 1719780,
+   "reason": "“理响中国·图个明白”系他单位系列产品"
+  },
+  {
+   "publication_id": 1741584,
+   "reason": "“理响中国·图个明白”系他单位系列产品"
+  },
+  {
+   "publication_id": 1741947,
+   "reason": "“三村”指尚志三村联办企业，非海南日报“三村”文旅IP"
+  },
+  {
+   "publication_id": 1747448,
+   "reason": "“理响中国·图个明白”系他单位系列产品"
+  },
+  {
+   "publication_id": 1764037,
+   "reason": "转载《新华每日电讯》丘北报道，非“每日学习”栏目内容"
+  },
+  {
+   "publication_id": 1788741,
+   "reason": "“三村”指陕西三个入选村，非海南日报“三村”文旅IP"
+  },
+  {
+   "publication_id": 1831810,
+   "reason": "“竹三村”为广州村名，非海南日报“三村”文旅IP"
+  },
+  {
+   "publication_id": 1840886,
+   "reason": "《新华每日电讯》生态专题报道，非“每日学习”栏目内容"
+  },
+  {
+   "publication_id": 1859178,
+   "reason": "“七三村”为贵州村名，非海南日报“三村”文旅IP"
+  },
+  {
+   "publication_id": 1867868,
+   "reason": "纪录片《吴越国》研讨会报道，“看见”系普通动词"
+  },
+  {
+   "publication_id": 1871150,
+   "reason": "河北各地端午活动，非南京报业“我们的节日”平台"
+  },
+  {
+   "publication_id": 1887344,
+   "reason": "十堰市“我们的节日·重阳”活动，非南京报业平台"
+  },
+  {
+   "publication_id": 1917379,
+   "reason": "转载《新华每日电讯》雄安报道，非“每日学习”栏目"
+  },
+  {
+   "publication_id": 1932336,
+   "reason": "《新华每日电讯》余村报道，非“每日学习”栏目内容"
+  },
+  {
+   "publication_id": 2001811,
+   "reason": "“看见”系“因为相信所以看见”口号，非湖州《看见》栏目"
+  },
+  {
+   "publication_id": 2030902,
+   "reason": "荆州“荆彩云传播大脑”由长江云新媒体集团建设，非浙江传播大脑"
+  },
+  {
+   "publication_id": 2030914,
+   "reason": "同上，荆州记者节报道中的荆彩云传播大脑非浙江产品"
+  },
+  {
+   "publication_id": 2175589,
+   "reason": "报道潮新闻钱江晚报“小店帮”，与湖州《看见》栏目无关"
+  },
+  {
+   "publication_id": 2266874,
+   "reason": "“理响中国·图个明白”系央广网产品，非合肥日报《图个明白》"
+  }
+ ],
+ "difficulties": [
+  "通用词/同名产品密集：”我们的节日“”三村“”图个明白“”看见“”传播大脑“等需按申请主体区分，多地同名活动与他单位同名产品（重庆全媒体传播大脑、荆州荆彩云传播大脑）按 R17 记 false_positive",
+  "中国新闻奖目录类文本：仅当作品标题即项目名且发布端为本机构媒体时抽（352921 抽 P35《现代化 中国”画“》与 P21《学习时间》），”中国军号“微博/客户端仅作发布端字段不抽",
+  "报业深融案例名单：仅对名单中明确给出申报主体与项目对应关系的条目抽（298117、1941727、1952576），大会案例展举例列举的项目不抽",
+  "会议发言摘编：申报方自己介绍项目做法/经验记 publicity（342649、427888、1952533 三例）；仅他人评价、观点转述或集团整体探索不抽",
+  "6 篇截断文档全部回 documents.parquet 取全文并按关键词窗口定位，引证偏移按全文，notes 标 full_text；非截断文档 excerpt 与全文逐字一致",
+  "视频页/单期内容页（InXinjiang、有声手账、学习时间单条、书香昆明视频页）正文多为标题+编辑信息，记 about_project 且 0 事件，不强行抽事件",
+  "十五五规划纲要、政府工作报告中的项目名多为规划部署或他单位同名表述，按宁少勿错不抽，记 mention_only/false_positive",
+  "旧版 v1 账本的口径（deployed 含”上线/投入运行“，signed 独立，publicity 覆盖成果展示）与 v1.1 对齐，避免”签约/计划/设立“误记 deployed"
+ ],
+ "self_check": {
+  "dates_in_range": true,
+  "no_enum_violation": true,
+  "one_row_per_receiver": true
+ },
+ "runtime_minutes": 31
+}

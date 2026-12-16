@@ -1,0 +1,210 @@
+{
+  "pool_docs": 63,
+  "files": {
+    "main1": {
+      "n_events": 12,
+      "missing_fields": 0,
+      "bad_enum": 0,
+      "bad_adoption_mode": 0,
+      "quote_mismatch": 0,
+      "citation_hit_rate": 1.0,
+      "by_event_type": {
+        "publicity": 10,
+        "deployed": 2
+      },
+      "by_status": {
+        "reported_completed": 12
+      },
+      "n_docs_with_events": 10
+    },
+    "review1": {
+      "n_events": 1,
+      "missing_fields": 0,
+      "bad_enum": 0,
+      "bad_adoption_mode": 0,
+      "quote_mismatch": 0,
+      "citation_hit_rate": 1.0,
+      "by_event_type": {
+        "publicity": 1
+      },
+      "by_status": {
+        "reported_completed": 1
+      },
+      "n_docs_with_events": 1
+    },
+    "main2": {
+      "n_events": 18,
+      "missing_fields": 0,
+      "bad_enum": 0,
+      "bad_adoption_mode": 0,
+      "quote_mismatch": 0,
+      "citation_hit_rate": 1.0,
+      "by_event_type": {
+        "publicity": 5,
+        "learning": 2,
+        "deployed": 5,
+        "operating": 3,
+        "onward_supply": 3
+      },
+      "by_status": {
+        "reported_completed": 13,
+        "reported_occurring": 5
+      },
+      "n_docs_with_events": 11
+    },
+    "review2": {
+      "n_events": 1,
+      "missing_fields": 0,
+      "bad_enum": 0,
+      "bad_adoption_mode": 0,
+      "quote_mismatch": 0,
+      "citation_hit_rate": 1.0,
+      "by_event_type": {
+        "publicity": 1
+      },
+      "by_status": {
+        "reported_completed": 1
+      },
+      "n_docs_with_events": 1
+    },
+    "main3": {
+      "n_events": 21,
+      "missing_fields": 0,
+      "bad_enum": 0,
+      "bad_adoption_mode": 0,
+      "quote_mismatch": 0,
+      "citation_hit_rate": 1.0,
+      "by_event_type": {
+        "deployed": 5,
+        "publicity": 6,
+        "operating": 1,
+        "learning": 1,
+        "onward_supply": 3,
+        "signed": 4,
+        "original_innovation": 1
+      },
+      "by_status": {
+        "reported_completed": 18,
+        "reported_occurring": 3
+      },
+      "n_docs_with_events": 11
+    },
+    "review3": {
+      "n_events": 3,
+      "missing_fields": 0,
+      "bad_enum": 0,
+      "bad_adoption_mode": 0,
+      "quote_mismatch": 0,
+      "citation_hit_rate": 1.0,
+      "by_event_type": {
+        "deployed": 1,
+        "operating": 1,
+        "learning": 1
+      },
+      "by_status": {
+        "reported_completed": 2,
+        "reported_occurring": 1
+      },
+      "n_docs_with_events": 2
+    }
+  },
+  "errors": [],
+  "counts": {
+    "summary1_consistent": true,
+    "runtime_minutes1": 6,
+    "n_docs_read1": 21,
+    "summary2_consistent": true,
+    "runtime_minutes2": 8,
+    "n_docs_read2": 21,
+    "summary3_consistent": true,
+    "runtime_minutes3": 9,
+    "n_docs_read3": 21
+  },
+  "agreement": {
+    "n_double_coded_docs": 12,
+    "doc_exact_match_rate": 1.0,
+    "n_docs_both_positive": 4,
+    "positive_jaccard_mean": 1.0,
+    "presence_agreement": 1.0,
+    "per_doc": {
+      "81484": {
+        "primary_types": [],
+        "review_types": []
+      },
+      "81502": {
+        "primary_types": [],
+        "review_types": []
+      },
+      "81518": {
+        "primary_types": [],
+        "review_types": []
+      },
+      "262050": {
+        "primary_types": [],
+        "review_types": []
+      },
+      "262192": {
+        "primary_types": [],
+        "review_types": []
+      },
+      "298117": {
+        "primary_types": [
+          "publicity"
+        ],
+        "review_types": [
+          "publicity"
+        ]
+      },
+      "327863": {
+        "primary_types": [],
+        "review_types": []
+      },
+      "330167": {
+        "primary_types": [
+          "learning"
+        ],
+        "review_types": [
+          "learning"
+        ]
+      },
+      "346131": {
+        "primary_types": [],
+        "review_types": []
+      },
+      "353042": {
+        "primary_types": [
+          "publicity"
+        ],
+        "review_types": [
+          "publicity"
+        ]
+      },
+      "359631": {
+        "primary_types": [
+          "deployed",
+          "operating"
+        ],
+        "review_types": [
+          "deployed",
+          "operating"
+        ]
+      },
+      "367908": {
+        "primary_types": [],
+        "review_types": []
+      }
+    }
+  },
+  "duplicate_event_ids": {},
+  "cost": {
+    "pool_chars": 446401,
+    "main_events": 51,
+    "events_per_10k_chars": 1.14,
+    "runtime_minutes_by_shard": [
+      6,
+      8,
+      9
+    ],
+    "minutes_per_10k_chars": 0.515
+  }
+}

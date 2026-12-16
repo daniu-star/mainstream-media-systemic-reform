@@ -1,0 +1,363 @@
+{
+  "shard": 3,
+  "n_docs_read": 103,
+  "n_docs_full_text": 7,
+  "n_events": 25,
+  "by_event_type": {
+    "deployed": 1,
+    "institutional_establishment": 3,
+    "learning": 1,
+    "onward_supply": 3,
+    "operating": 4,
+    "original_innovation": 1,
+    "product_launch": 3,
+    "publicity": 8,
+    "signed": 1
+  },
+  "by_subject_role": {
+    "applicant_self": 17,
+    "provider": 7,
+    "third_party": 1
+  },
+  "by_receiver_granularity": {
+    "collective": 5,
+    "named": 19,
+    "unknown": 1
+  },
+  "by_status": {
+    "reported_completed": 20,
+    "reported_occurring": 5
+  },
+  "doc_relevance": {
+    "about_project": 16,
+    "mention_only": 10,
+    "partial": 0,
+    "false_positive": 77
+  },
+  "citation_hit_rate": 1.0,
+  "n_fact_keys": 21,
+  "false_positive_candidates": [
+    {
+      "publication_id": 103120,
+      "reason": "人民日报/国际在线“外媒看中国”专栏，与上海日报社脱口秀同名不同主体"
+    },
+    {
+      "publication_id": 1107702,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1337436,
+      "reason": "地方“三村”地名/活动，与海南“三村”文旅品牌无关"
+    },
+    {
+      "publication_id": 1391503,
+      "reason": "地方“三村”地名/活动，与海南“三村”文旅品牌无关"
+    },
+    {
+      "publication_id": 1461300,
+      "reason": "浙江文化/规划/评论稿件，湖州《看见》栏目无事件"
+    },
+    {
+      "publication_id": 1472104,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1502683,
+      "reason": "浙江文化/规划/评论稿件，湖州《看见》栏目无事件"
+    },
+    {
+      "publication_id": 1541390,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1564613,
+      "reason": "地方“三村”地名/活动，与海南“三村”文旅品牌无关"
+    },
+    {
+      "publication_id": 157533,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1586449,
+      "reason": "浙江文化/规划/评论稿件，湖州《看见》栏目无事件"
+    },
+    {
+      "publication_id": 1642808,
+      "reason": "芜湖食安“小封签”，与“小封智作”大模型工具无关"
+    },
+    {
+      "publication_id": 164690,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1724456,
+      "reason": "“理响中国·图个明白”系列条目，非合肥日报《图个明白》"
+    },
+    {
+      "publication_id": 1724489,
+      "reason": "浙江文化/规划/评论稿件，湖州《看见》栏目无事件"
+    },
+    {
+      "publication_id": 1727349,
+      "reason": "“理响中国·图个明白”系列条目，非合肥日报《图个明白》"
+    },
+    {
+      "publication_id": 1734088,
+      "reason": "河北日报同名栏目文字稿，非经济日报社短视频产品"
+    },
+    {
+      "publication_id": 1734463,
+      "reason": "河北日报同名栏目文字稿，非经济日报社短视频产品"
+    },
+    {
+      "publication_id": 1741035,
+      "reason": "人民日报/国际在线“外媒看中国”专栏，与上海日报社脱口秀同名不同主体"
+    },
+    {
+      "publication_id": 1742042,
+      "reason": "“理响中国·图个明白”系列条目，非合肥日报《图个明白》"
+    },
+    {
+      "publication_id": 1743260,
+      "reason": "“理响中国·图个明白”系列条目，非合肥日报《图个明白》"
+    },
+    {
+      "publication_id": 177080,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1813078,
+      "reason": "长安大学“中国山水工程”学术成果，非中国自然资源报产品"
+    },
+    {
+      "publication_id": 1829622,
+      "reason": "地方“三村”地名/活动，与海南“三村”文旅品牌无关"
+    },
+    {
+      "publication_id": 1830410,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1833672,
+      "reason": "地方“三村”地名/活动，与海南“三村”文旅品牌无关"
+    },
+    {
+      "publication_id": 1840365,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1840506,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1840560,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1841072,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1842569,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1843109,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1843422,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1844060,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1844519,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1848457,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1852865,
+      "reason": "浙江文化/规划/评论稿件，湖州《看见》栏目无事件"
+    },
+    {
+      "publication_id": 1869835,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1871880,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1874123,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1875280,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1875746,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1879227,
+      "reason": "河北广播电视台“正午学习时间”短稿，与《学习时间》栏目主体不同"
+    },
+    {
+      "publication_id": 1883928,
+      "reason": "《新华每日电讯》版面转载，无“每日学习”栏目事件"
+    },
+    {
+      "publication_id": 1889336,
+      "reason": "《新华每日电讯》版面转载，无“每日学习”栏目事件"
+    },
+    {
+      "publication_id": 1908755,
+      "reason": "《新华每日电讯》版面转载，无“每日学习”栏目事件"
+    },
+    {
+      "publication_id": 1923080,
+      "reason": "十堰晚报“晚报红娘”活动，与都市热报社厢遇平台无关"
+    },
+    {
+      "publication_id": 1965897,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 1967836,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 202859,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 2030024,
+      "reason": "地方“三村”地名/活动，与海南“三村”文旅品牌无关"
+    },
+    {
+      "publication_id": 2150176,
+      "reason": "地方“三村”地名/活动，与海南“三村”文旅品牌无关"
+    },
+    {
+      "publication_id": 2158622,
+      "reason": "“理响中国·图个明白”系列条目，非合肥日报《图个明白》"
+    },
+    {
+      "publication_id": 2160442,
+      "reason": "“理响中国·图个明白”系列条目，非合肥日报《图个明白》"
+    },
+    {
+      "publication_id": 2162931,
+      "reason": "“理响中国·图个明白”系列条目，非合肥日报《图个明白》"
+    },
+    {
+      "publication_id": 2171400,
+      "reason": "人民日报/国际在线“外媒看中国”专栏，与上海日报社脱口秀同名不同主体"
+    },
+    {
+      "publication_id": 2286570,
+      "reason": "人民日报/国际在线“外媒看中国”专栏，与上海日报社脱口秀同名不同主体"
+    },
+    {
+      "publication_id": 322107,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 351339,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 356399,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 489239,
+      "reason": "重庆“全媒体传播大脑”，非浙江传播大脑"
+    },
+    {
+      "publication_id": 496546,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 634194,
+      "reason": "通用词命中，正文与该媒体项目无关"
+    },
+    {
+      "publication_id": 644739,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 647164,
+      "reason": "地方“三村”地名/活动，与海南“三村”文旅品牌无关"
+    },
+    {
+      "publication_id": 701203,
+      "reason": "第35届中国新闻奖目录，中国军号仅作发布端，无项目事件"
+    },
+    {
+      "publication_id": 766549,
+      "reason": "地方“三村”地名/活动，与海南“三村”文旅品牌无关"
+    },
+    {
+      "publication_id": 785019,
+      "reason": "通用词命中，正文与该媒体项目无关"
+    },
+    {
+      "publication_id": 785036,
+      "reason": "通用词命中，正文与该媒体项目无关"
+    },
+    {
+      "publication_id": 81518,
+      "reason": "第35届中国新闻奖目录，中国军号仅作发布端，无项目事件"
+    },
+    {
+      "publication_id": 816822,
+      "reason": "地方“三村”地名/活动，与海南“三村”文旅品牌无关"
+    },
+    {
+      "publication_id": 83576,
+      "reason": "人民日报/国际在线“外媒看中国”专栏，与上海日报社脱口秀同名不同主体"
+    },
+    {
+      "publication_id": 904758,
+      "reason": "地方“三村”地名/活动，与海南“三村”文旅品牌无关"
+    },
+    {
+      "publication_id": 937138,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 94353,
+      "reason": "地方“三村”地名/活动，与海南“三村”文旅品牌无关"
+    },
+    {
+      "publication_id": 96980,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    },
+    {
+      "publication_id": 971781,
+      "reason": "各地“我们的节日”节日活动报道，非南京报业传媒集团平台"
+    }
+  ],
+  "difficulties": [
+    "任务书写 102 篇，p2_shard3.parquet 实为 103 篇，已按实际全部判读。",
+    "P44/P21/P06/P20/P31 等为同名不同主体（各地“我们的节日”、河北“正午学习时间”、人民日报“外媒看中国”、河北“强信心 看数据”、“理响中国·图个明白”），全部记 false_positive。",
+    "两届中国新闻奖目录（81518/701203/353019）仅“作品标题＝项目名”时抽，P35 各记 1 条 publicity。",
+    "P58 多篇涉及传播大脑：公司设立、天目蓝云启用、传播大模型发布/备案、两周年发布会三款产品、跨省输出，按 R2/R3/R4 拆分为不同 event_type。",
+    "514457 一句同时述及“蔷薇”与“厢遇”两平台，按项目各抽一行（同 quote 不同 project_id）。",
+    "536833 中“2023年推出《现代化 中国‘画’》全媒体传播活动”按 R3 记 product_launch，获奖与入选并入 notes。"
+  ],
+  "self_check": {
+    "dates_in_range": true,
+    "no_enum_violation": true,
+    "one_row_per_receiver": true
+  },
+  "runtime_minutes": 27
+}

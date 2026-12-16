@@ -1,0 +1,58 @@
+[
+ {
+  "idx": 1,
+  "provider": "chuanbo",
+  "receiver": "安徽日报",
+  "resolution": "named_media_subject",
+  "publication_id": 1549860,
+  "edge_id": "E4914b0769c5d4"
+ },
+ {
+  "idx": 2,
+  "provider": "huawei",
+  "receiver": "北京日报",
+  "resolution": "named_media_subject",
+  "publication_id": 1575386,
+  "edge_id": "E2b75e39c1dd6b"
+ },
+ {
+  "idx": 3,
+  "provider": "huawei",
+  "receiver": "四川日报",
+  "resolution": "named_media_subject",
+  "publication_id": 1411227,
+  "edge_id": "Eb355ba28bf527"
+ },
+ {
+  "idx": 4,
+  "provider": "huawei",
+  "receiver": "央视网",
+  "resolution": "named_media_subject",
+  "publication_id": 1920997,
+  "edge_id": "E5af1ec744e4d5"
+ },
+ {
+  "idx": 5,
+  "provider": "huawei",
+  "receiver": "湖南日报",
+  "resolution": "named_media_subject",
+  "publication_id": 358070,
+  "edge_id": "E744a58c289713"
+ },
+ {
+  "idx": 6,
+  "provider": "tencent",
+  "receiver": "海南日报",
+  "resolution": "named_media_subject",
+  "publication_id": 761559,
+  "edge_id": "E32ab30b117b9c"
+ },
+ {
+  "idx": 7,
+  "provider": "tencent",
+  "receiver": "湖南日报",
+  "resolution": "named_media_subject",
+  "publication_id": 391850,
+  "edge_id": "E5a7368a4be4cc"
+ }
+]

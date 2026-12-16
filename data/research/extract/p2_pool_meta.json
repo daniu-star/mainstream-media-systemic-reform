@@ -1,0 +1,72 @@
+{
+ "caliber": "in_main_caliber (exact + alias low/medium, exclude anchor 1951603)",
+ "n_docs": 614,
+ "n_shards": 6,
+ "excerpt_chars": 6000,
+ "total_chars": 1770375,
+ "in_r2": 131,
+ "truncated": 37,
+ "adoption_language": 282,
+ "shards": [
+  {
+   "shard": 1,
+   "docs": 101,
+   "chars": 295058,
+   "truncated": 5,
+   "in_r2": 28,
+   "adoption_lang": 43,
+   "media": 33,
+   "projects": 22
+  },
+  {
+   "shard": 2,
+   "docs": 102,
+   "chars": 295059,
+   "truncated": 6,
+   "in_r2": 22,
+   "adoption_lang": 49,
+   "media": 36,
+   "projects": 29
+  },
+  {
+   "shard": 3,
+   "docs": 103,
+   "chars": 295059,
+   "truncated": 7,
+   "in_r2": 19,
+   "adoption_lang": 49,
+   "media": 42,
+   "projects": 23
+  },
+  {
+   "shard": 4,
+   "docs": 103,
+   "chars": 295057,
+   "truncated": 7,
+   "in_r2": 15,
+   "adoption_lang": 51,
+   "media": 36,
+   "projects": 26
+  },
+  {
+   "shard": 5,
+   "docs": 102,
+   "chars": 295085,
+   "truncated": 6,
+   "in_r2": 21,
+   "adoption_lang": 43,
+   "media": 34,
+   "projects": 28
+  },
+  {
+   "shard": 6,
+   "docs": 103,
+   "chars": 295057,
+   "truncated": 6,
+   "in_r2": 26,
+   "adoption_lang": 47,
+   "media": 38,
+   "projects": 29
+  }
+ ]
+}

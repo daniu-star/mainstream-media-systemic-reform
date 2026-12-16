@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+type: dataset
+title: "主流媒体系统性变革（2024–2026）：新闻语料、研究数据与论文"
+abstract: >-
+  199 家媒体、2,220,249 条刊发记录（2024-01-01 至 2026-10-31）的新闻语料索引与主题筛选正文，
+  以及围绕“知识迁移与能力分化”形成的五项发现研究数据：事件账本 162 条、知识项 230 条、
+  机构季度面板 2,124 格、供给边 6 条、数字账本 63 条、论文全文与图表设计规格。
+authors:
+  - name: "daniu-star"
+    affiliation: "Independent Researcher"
+version: "1.0"
+date-released: "2026-12-16"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/daniu-star/mainstream-media-systemic-reform"
+keywords:
+  - 主流媒体
+  - 系统性变革
+  - 知识迁移
+  - 创新扩散
+  - 能力分化
+  - 计算传播
+  - 新闻语料
+preferred-citation:
+  type: article
+  title: "知其成，何以得其法？主流媒体系统性变革中的知识迁移与能力分化"
+  authors:
+    - name: "daniu-star"
+  year: 2026
+  note: "Working paper v3 (2026-11-25). Full text in data/paper/论文全文_v3.md"

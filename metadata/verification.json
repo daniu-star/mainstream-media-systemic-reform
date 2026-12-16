@@ -1,0 +1,254 @@
+{
+ "index_csv": {
+  "rows": 2220249,
+  "distinct_media": 177,
+  "min_date": "2024-01-01",
+  "max_date": "2026-10-31",
+  "article": 2173724,
+  "bad_col_rows": 0,
+  "header": [
+   "publication_id",
+   "日期",
+   "media_id",
+   "标题",
+   "路径",
+   "内容形态"
+  ]
+ },
+ "articles_full": {
+  "rows": 2220249,
+  "distinct_id": 2220249,
+  "min_date": "2024-01-01",
+  "max_date": "2026-10-31"
+ },
+ "id_set_index_vs_articles": {
+  "index": 2220249,
+  "articles": 2220249,
+  "in_index_not_articles": 0,
+  "in_articles_not_index": 0
+ },
+ "filtered_parquet": {
+  "rows": 6716,
+  "ids": 6716,
+  "media": 144,
+  "uniq_sha": 5792
+ },
+ "filtered_csv": {
+  "rows": 6716,
+  "ids": 6716,
+  "media": 144,
+  "header": [
+   "publication_id",
+   "tier",
+   "score",
+   "thin",
+   "lexicon_version",
+   "terms",
+   "families",
+   "matched_fields",
+   "dup_sha",
+   "media_id",
+   "official_name",
+   "media_type",
+   "level",
+   "region",
+   "province",
+   "publish_date",
+   "title",
+   "author",
+   "source_label",
+   "canonical_url",
+   "content_sha256_full",
+   "content_kind",
+   "text_kind",
+   "date_source",
+   "body_text"
+  ]
+ },
+ "filtered_vs_articles": {
+  "rows": 6716,
+  "missing_in_articles": 0,
+  "sha_match": 6716
+ },
+ "filtered_csv_ids_equal_parquet": true,
+ "filtered_body_sha_recompute": {
+  "compared": 6716,
+  "matched": 6716,
+  "none": 0
+ },
+ "stats_by_media": {
+  "rows": 199,
+  "sum_articles": 64262,
+  "cols": [
+   "media_id",
+   "媒体",
+   "类型",
+   "层级",
+   "大区",
+   "省份",
+   "站点",
+   "篇数",
+   "有稿天数",
+   "最早日期",
+   "最晚日期"
+  ]
+ },
+ "stats_by_month": {
+  "rows": 34,
+  "sum_articles": 2220249,
+  "cols": [
+   "年月",
+   "篇数",
+   "有稿媒体数"
+  ]
+ },
+ "sha256": {
+  "全库索引.csv.xz": {
+   "bytes": 42259404,
+   "sha256": "8361f564e0b01f427f8f75dd568ff581146bd4fb8e0629251934c80d68a56c58"
+  },
+  "筛选数据.csv": {
+   "bytes": 97118916,
+   "sha256": "fe3f143a0ed7013b77686565f950ee005ddf3d16b8027fc900d31b4d4a57f613"
+  },
+  "筛选数据_精简.csv": {
+   "bytes": 2378817,
+   "sha256": "47728bf93e77b7d0d8b22b6156777b88350fb8f839eecb5a4bb41236c6020799"
+  },
+  "全库统计_按媒体.csv": {
+   "bytes": 21904,
+   "sha256": "0eaf5aa0c97b2f272af6d3f0c034867c11bcaeb82d6db75cdf024b8d0adc8769"
+  },
+  "全库统计_按年月.csv": {
+   "bytes": 659,
+   "sha256": "3f8c112d88e693d663ba4e1fb173798232375f3c60aa739285db079ec09b9366"
+  },
+  "抓取任务状态.csv": {
+   "bytes": 2356,
+   "sha256": "4fcc4718a30cf9de86912f321910f77c7e8d3a65a522359475ea45c1597e56bf"
+  },
+  "主题规则_v6.json": {
+   "bytes": 10868,
+   "sha256": "729911f302ec9a179cc91dabaf3bc04445b34bdc3fb38cd9aac472564108ed28"
+  },
+  "主题规则_v6.md": {
+   "bytes": 4673,
+   "sha256": "a8dc13cc44181db315f41184748b34e0a275b1fff260ca9d3b9c2d90c03f5177"
+  },
+  "样本_A.csv": {
+   "bytes": 10660,
+   "sha256": "cdfca6b9ad68ede163636a1e6f69d79d5ec1cc4b222f4e473eb8b7c4f35c077b"
+  },
+  "样本_B.csv": {
+   "bytes": 10260,
+   "sha256": "273a3cd8432348715a5fc3d294a99f08d958ed1d897ab2de6432cda7fb793acb"
+  },
+  "样本_C.csv": {
+   "bytes": 10894,
+   "sha256": "606cb0daf3d6ff3b731813a258e6fbba03ceac7ad33e9c73f65506a63dc13726"
+  },
+  "样本_W.csv": {
+   "bytes": 9621,
+   "sha256": "d88c39bda594f7c1ba3508d0a84237220598887c341d70687f5ac9c274b29d37"
+  },
+  "README.md": {
+   "bytes": 6052,
+   "sha256": "edcf40e83b36db64ef87164a3fc1d0b4890bb9b32e0aafeb6e11f4dc601ca524"
+  },
+  "manifest.json": {
+   "bytes": 19287,
+   "sha256": "cfafc4b1cd209077fdc76a2fdce1aa6950bc1e350e93cb3c74b3d5a03dc68449"
+  },
+  "code/topic.py": {
+   "bytes": 16930,
+   "sha256": "85bcbffa58b8e6311b060eb01e748ef5324e9717ff8f6cb1c023f9f1e6642393"
+  },
+  "code/label_topic.py": {
+   "bytes": 6882,
+   "sha256": "5a596fb1c08d4347e90fb753a811d6c128f4e8523fe8ddafab8a23c830f54e99"
+  },
+  "lexicon/systemic-reform.yaml": {
+   "bytes": 8534,
+   "sha256": "3d53accea5d49bdacce0861904293dae6f9d377e8864b8147aa225a338f146de"
+  },
+  "全库总量统计.md": {
+   "bytes": 2807,
+   "sha256": "5040af976c92817c0ab673a85a53d862534134e054098798c0d6944a3338b90c"
+  },
+  "统计_筛选结果.md": {
+   "bytes": 5568,
+   "sha256": "5d29aa349afb1f569d9e42b58c682ddabf85eb4055903c07b8a8d1d680911abd"
+  }
+ },
+ "research_tables": {
+  "events": 162,
+  "doc_level": 614,
+  "fact_ledger": 134,
+  "projects": 60,
+  "aliases": 179,
+  "peer_cases": 98,
+  "retrieval_log_v2": 4059,
+  "near_dup_clusters": 6716,
+  "receiver_org_map": 50,
+  "index_stage": 2220249,
+  "documents": 2220249,
+  "p2_pool": 614
+ },
+ "documents_vs_articles": {
+  "documents": 2220249,
+  "articles": 2220249,
+  "d_not_a": 0,
+  "a_not_d": 0
+ },
+ "repo_checks": {
+  "by_media_sum": 2220249,
+  "by_media_type": {
+   "website": 268678,
+   "newspaper": 1697502,
+   "broadcast": 254069
+  },
+  "by_media_level": {
+   "city": 901744,
+   "province": 1085955,
+   "central": 232550
+  },
+  "by_media_region": {
+   "north": 339414,
+   "south": 369310,
+   "west": 533193,
+   "east": 485446,
+   "national": 232550,
+   "central": 260336
+  },
+  "task_status": {
+   "done": 2943721,
+   "failed": 556579,
+   "pending": 17
+  },
+  "task_total": 3500317,
+  "filtered_csv_sha256": "fe3f143a0ed7013b77686565f950ee005ddf3d16b8027fc900d31b4d4a57f613",
+  "index_xz_sha256": "8361f564e0b01f427f8f75dd568ff581146bd4fb8e0629251934c80d68a56c58"
+ },
+ "release_artifacts": [
+  {
+   "name": "articles_full.parquet",
+   "bytes": 2543965417,
+   "sha256": "5e60c3a04ef03b9ed4956262556203bb7d67b8b26e880d0b518ecd2489d5ddea"
+  },
+  {
+   "name": "raw_index.jsonl.gz",
+   "bytes": 95524976,
+   "sha256": "7de0b61de0612d7001d4b0753b97d143ab3e6108593fc409c01e2edc5e9af29f"
+  },
+  {
+   "name": "media_crawl_research_2026-11-22.dump",
+   "bytes": 3102724893,
+   "sha256": "1655a2ee08f89e28c32ffd1ac8d4a4e998cafdeab792859298e55df0c6dc6982"
+  },
+  {
+   "name": "media_crawl_2026-11-22.dump",
+   "bytes": 3524423864,
+   "sha256": "63f73e16469e04b7e0340b746a2f1cc260f3696b747a802f37d10139b8c9bddf"
+  }
+ ]
+}

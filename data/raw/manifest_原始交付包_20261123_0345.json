@@ -1,0 +1,63 @@
+{
+  "batch_id": "20261123_0345",
+  "generated_at": "2026-11-23T03:46:09+08:00",
+  "timezone": "Asia/Shanghai",
+  "research_window": {
+    "start": "2024-01-01",
+    "end": "2026-10-31"
+  },
+  "schema_version": 2,
+  "lexicon_version": 5,
+  "code_version": "293f9c2",
+  "isolation": "REPEATABLE READ, READ ONLY (single connection, server-side cursors)",
+  "files": [
+    {
+      "name": "articles_full.parquet",
+      "rows": 2220249,
+      "bytes": 2543965417,
+      "sha256": "5e60c3a04ef03b9ed4956262556203bb7d67b8b26e880d0b518ecd2489d5ddea"
+    },
+    {
+      "name": "raw_index.jsonl.gz",
+      "rows": 2220249,
+      "bytes": 95524976,
+      "sha256": "7de0b61de0612d7001d4b0753b97d143ab3e6108593fc409c01e2edc5e9af29f"
+    },
+    {
+      "name": "topic_filtered.csv",
+      "rows": 16920,
+      "bytes": 129804040,
+      "sha256": "1f63533498e966e100f157e2e2405f746a37fdbe8197e277a9d7e65291e5e9db"
+    },
+    {
+      "name": "topic_filtered_slim.csv",
+      "rows": 16920,
+      "bytes": 5704848,
+      "sha256": "82e332d20462c45cdb6a4596a54354bd9d88d3c14b37e5dac3a7742e960ef6ed"
+    },
+    {
+      "name": "media.csv",
+      "rows": 199,
+      "bytes": 25775,
+      "sha256": "44b12a2033625b97aea821430ed038bd686adc76b51e4d65fe80d20df09faf66"
+    }
+  ],
+  "counts": {
+    "publication_total": 2220249,
+    "media_with_records": 177,
+    "topic_total": 16920,
+    "articles_full_rows": 2220249,
+    "raw_index_rows": 2220249,
+    "topic_rows": 16920,
+    "media_rows": 199
+  },
+  "notes": [
+    "全文 Parquet 与精简 JSONL、主题 CSV、媒体维表全部来自同一只读快照，行数必须自洽。",
+    "历史行（D99 之前入库）的 date_source/text_kind/quality_state 为 NULL，属预期，不回填。",
+    "topic 的 dup_sha 是 12 位历史展示前缀；完整哈希见 content_sha256_full。"
+  ],
+  "db_snapshot": {
+    "xmin": "65745325",
+    "snapshot": "65745325:65745325:"
+  }
+}

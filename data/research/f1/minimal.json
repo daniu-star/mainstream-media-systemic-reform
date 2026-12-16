@@ -1,0 +1,283 @@
+{
+  "finding": "F1",
+  "analysis": "minimal_T1.2",
+  "run_at": "2026-11-24T18:23:13+08:00",
+  "script": "正式研究/code/f1/build_pairs.py",
+  "script_sha256": "ec35d5332a0925a64cb03f9645a25df57b580245a5bee7eb96062689ed19848d",
+  "replication_command": "PYTHONUTF8=1 ./.venv/Scripts/python.exe 正式研究/code/f1/build_pairs.py",
+  "plan_ref": "config/analysis_plan.yaml#findings.F1 (plan_version v1, sha256 9af556e9…b39de6)",
+  "status": "exploratory",
+  "can_enter_text": false,
+  "why_not_canonical": [
+    "知识项在数据中不存在 item_id：事件账本只到「项目—文档」层，plan F1 unit 的 source_knowledge_item × target_report_version 未建立。",
+    "成果型/实施型二分未做：plan F1 pairing_rules.type_rule 需要知识项级 type 标签，本轮没有任何 type 字段，因此 D_t 与 R_成果/R_实施 都不可估。",
+    "「保留同一实质知识单元」需要逐字/可核对改写的文本核对；本轮只观测到『项目名在后续文档中出现』，属提及持久（mention persistence），不是知识保留（retention）。"
+  ],
+  "metric_note": {
+    "reported_estimand": "R_mention_t（项目名提及持久率，项目等权）",
+    "canonical_estimand": "R_t = retained_t / known_disclosed_t（知识单元保留率）与 D_t = R_成果(t) − R_实施(t)",
+    "relation": "R_mention 是 R_t 的弱代理（仅有指称、无知识内容核对），只可用于判断『配对链是否跑得通』，不可作证据。"
+  },
+  "input": {
+    "events": [
+      "outputs\\extract\\events_shard1.jsonl",
+      "outputs\\extract\\events_shard2.jsonl",
+      "outputs\\extract\\events_shard3.jsonl"
+    ],
+    "events_sha256": {
+      "events_shard1.jsonl": "233d6b361653bb676228eba1b56ef74391713fa90298fa2efd258f7dd0f9f504",
+      "events_shard2.jsonl": "d94f1135d17e419e622eec8f28b4652aa6c04ba5bcabcfb2fbbc9905111dd8a4",
+      "events_shard3.jsonl": "bfef32bf79d065b3626057c4306b5becf1662ac03d9f2346a6f61c93f76a6da1"
+    },
+    "pilot_shards": "outputs/extract/pilot_shards.parquet",
+    "retrieval_log": "outputs/staged/retrieval_log_v2.parquet",
+    "caliber": "in_main_caliber=True（精选别名+排除锚点自证 1951603）"
+  },
+  "n": {
+    "publicity_events_raw": 21,
+    "publicity_events_source_dedup": 16,
+    "projects_with_source": 4,
+    "source_doc_dedup_rule": "同 project 内按 retrieval_log dup_cluster 取最早披露，避免同内容转载重复计源"
+  },
+  "sources_per_project": {
+    "P26": 3,
+    "P35": 6,
+    "P36": 3,
+    "P58": 4
+  },
+  "bins": {
+    "0-30d": {
+      "N": 16,
+      "n_projects": 4,
+      "R": 0.520833,
+      "ci95": [
+        0.333333,
+        0.708333
+      ]
+    },
+    "31-90d": {
+      "N": 16,
+      "n_projects": 4,
+      "R": 0.791667,
+      "ci95": [
+        0.583333,
+        1.0
+      ]
+    },
+    "91-180d": {
+      "N": 16,
+      "n_projects": 4,
+      "R": 0.5,
+      "ci95": [
+        0.333333,
+        0.833333
+      ]
+    },
+    "181-365d": {
+      "N": 16,
+      "n_projects": 4,
+      "R": 0.75,
+      "ci95": [
+        0.25,
+        1.0
+      ]
+    }
+  },
+  "R_0_365": {
+    "N": 16,
+    "n_projects": 4,
+    "R": 1.0
+  },
+  "per_project": {
+    "P26": {
+      "n_sources": 3,
+      "bins": {
+        "0-30d": {
+          "known_disclosed": 3,
+          "retained": 1,
+          "n_target_docs": 2,
+          "R": 0.3333333333333333
+        },
+        "31-90d": {
+          "known_disclosed": 3,
+          "retained": 2,
+          "n_target_docs": 13,
+          "R": 0.6666666666666666
+        },
+        "91-180d": {
+          "known_disclosed": 3,
+          "retained": 1,
+          "n_target_docs": 10,
+          "R": 0.3333333333333333
+        },
+        "181-365d": {
+          "known_disclosed": 3,
+          "retained": 3,
+          "n_target_docs": 7,
+          "R": 1.0
+        }
+      },
+      "R_0_365": {
+        "known_disclosed": 3,
+        "retained": 3,
+        "R": 1.0
+      }
+    },
+    "P35": {
+      "n_sources": 6,
+      "bins": {
+        "0-30d": {
+          "known_disclosed": 6,
+          "retained": 2,
+          "n_target_docs": 18,
+          "R": 0.3333333333333333
+        },
+        "31-90d": {
+          "known_disclosed": 6,
+          "retained": 3,
+          "n_target_docs": 12,
+          "R": 0.5
+        },
+        "91-180d": {
+          "known_disclosed": 6,
+          "retained": 2,
+          "n_target_docs": 12,
+          "R": 0.3333333333333333
+        },
+        "181-365d": {
+          "known_disclosed": 6,
+          "retained": 6,
+          "n_target_docs": 15,
+          "R": 1.0
+        }
+      },
+      "R_0_365": {
+        "known_disclosed": 6,
+        "retained": 6,
+        "R": 1.0
+      }
+    },
+    "P36": {
+      "n_sources": 3,
+      "bins": {
+        "0-30d": {
+          "known_disclosed": 3,
+          "retained": 2,
+          "n_target_docs": 3,
+          "R": 0.6666666666666666
+        },
+        "31-90d": {
+          "known_disclosed": 3,
+          "retained": 3,
+          "n_target_docs": 19,
+          "R": 1.0
+        },
+        "91-180d": {
+          "known_disclosed": 3,
+          "retained": 1,
+          "n_target_docs": 8,
+          "R": 0.3333333333333333
+        },
+        "181-365d": {
+          "known_disclosed": 3,
+          "retained": 0,
+          "n_target_docs": 0,
+          "R": 0.0
+        }
+      },
+      "R_0_365": {
+        "known_disclosed": 3,
+        "retained": 3,
+        "R": 1.0
+      }
+    },
+    "P58": {
+      "n_sources": 4,
+      "bins": {
+        "0-30d": {
+          "known_disclosed": 4,
+          "retained": 3,
+          "n_target_docs": 8,
+          "R": 0.75
+        },
+        "31-90d": {
+          "known_disclosed": 4,
+          "retained": 4,
+          "n_target_docs": 17,
+          "R": 1.0
+        },
+        "91-180d": {
+          "known_disclosed": 4,
+          "retained": 4,
+          "n_target_docs": 18,
+          "R": 1.0
+        },
+        "181-365d": {
+          "known_disclosed": 4,
+          "retained": 4,
+          "n_target_docs": 48,
+          "R": 1.0
+        }
+      },
+      "R_0_365": {
+        "known_disclosed": 4,
+        "retained": 4,
+        "R": 1.0
+      }
+    }
+  },
+  "D_t": {
+    "value": null,
+    "reason": "成果型/实施型二分未做（无 item 级 type 标签），D_t 不可识别；本轮报 null 而非 0。",
+    "bootstrap": "项目簇 500 次仅用于 R_mention 的 CI；plan 冻结值 2000 次，本轮按 T1.2 指令 500 次。"
+  },
+  "deg_rules_triggered": [
+    {
+      "rule": "DG-F1-1",
+      "bin": "0-30d",
+      "trigger": "N_t=16<30 或 n_projects=4<5",
+      "action": "该 bin 不估 D；只报 R_mention 与分母"
+    },
+    {
+      "rule": "DG-F1-1",
+      "bin": "31-90d",
+      "trigger": "N_t=16<30 或 n_projects=4<5",
+      "action": "该 bin 不估 D；只报 R_mention 与分母"
+    },
+    {
+      "rule": "DG-F1-1",
+      "bin": "91-180d",
+      "trigger": "N_t=16<30 或 n_projects=4<5",
+      "action": "该 bin 不估 D；只报 R_mention 与分母"
+    },
+    {
+      "rule": "DG-F1-1",
+      "bin": "181-365d",
+      "trigger": "N_t=16<30 或 n_projects=4<5",
+      "action": "该 bin 不估 D；只报 R_mention 与分母"
+    }
+  ],
+  "min_acceptance": {
+    "plan": "N_t ≥30 且 ≥5 项目、成果/实施两型各 ≥10 三元组、≥2 bin 可估 D",
+    "met": false,
+    "why": "无 type 标签 → 两型三元组数为 0；D 不可估。只剩 R_mention 的通道检查。"
+  },
+  "competing_explanations_status": {
+    "CE-F1-1 篇幅压缩": "not_testable（无目标/源长度比与匹配样本）",
+    "CE-F1-2 时效衰减": "partially_controlled（每个 bin 内比较，跨 bin 不比较）",
+    "CE-F1-3 选择性披露": "reported（每项目披露数见 sources_per_project）",
+    "CE-F1-4 同文转载": "partially_controlled（源端按 dup_cluster 去重；目标端未去重，见 limitations）",
+    "CE-F1-5 主题池偏差": "not_testable（本轮只用主口径 alias/项目名命中，未做全库配对敏感性）",
+    "CE-F1-6 抽取语义误差": "reported（引证命中率 1.0，但无 item 级复核）"
+  },
+  "limitations": [
+    "样本仅 6 项目 / 63 篇；源披露事件 21 条，去重后更少，N 远低于 plan 的 30/项目 5 门槛。",
+    "目标文档只统计主口径 alias/project_name 命中，未做全库知识主题配对（plan CE-F1-5 的敏感性未做）。",
+    "目标文档未按 dup_cluster 去重：retention 是 bin 内二值，重复转载影响有限，但 n_target_docs 偏高。",
+    "T0 一律取披露文档 publish_date；事件账本 event_date 为更细的文中日期时未采用（避免与文档级窗口错位）。"
+  ],
+  "cannot_enter_paper": [
+    "R_mention_t 的任一数值（含 CI）不得作为 F1 证据或进摘要。",
+    "不得报告 D_t、不得称『成果型知识保留率更高』。"
+  ]
+}

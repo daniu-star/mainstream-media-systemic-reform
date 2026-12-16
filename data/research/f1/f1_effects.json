@@ -1,0 +1,166 @@
+{
+  "schema": "f1_effects/v1",
+  "finding": "F1 成功的空壳（知识项构成）",
+  "status": "exploratory",
+  "generated_at": "2026-11-24T21:01:41+08:00",
+  "replication_command": "PYTHONUTF8=1 ./.venv/Scripts/python.exe 正式研究/outputs/F1/build_items_agg.py",
+  "seed": 20261124,
+  "n_bootstrap": 1000,
+  "bootstrap_unit": "project（项目等权）",
+  "sample": {
+    "n_docs": 162,
+    "n_projects": 26,
+    "chars_read_total": 290007,
+    "chars_full_total": 450249,
+    "n_truncated_docs": 9,
+    "n_items": 230,
+    "by_class": {
+      "outcome": 96,
+      "implementation": 134
+    },
+    "by_subtype": {
+      "outcome/award": 36,
+      "implementation/other_impl": 34,
+      "implementation/step": 42,
+      "outcome/metric": 42,
+      "outcome/recognition": 9,
+      "implementation/tech_requirement": 34,
+      "implementation/org_role": 22,
+      "outcome/evaluation": 2,
+      "implementation/failure_adjust": 1,
+      "outcome/other_outcome": 7,
+      "implementation/resource": 1
+    },
+    "doc_relevance": {
+      "about_project": 123,
+      "partial": 39
+    },
+    "pool_meta_check": {
+      "n_docs": 162,
+      "n_projects": 26,
+      "chars_total": 450249,
+      "truncated": 9
+    }
+  },
+  "comparison": {
+    "unit": "编码知识项（item）× 文档（doc）",
+    "item_counts": {
+      "outcome": 96,
+      "implementation": 134
+    },
+    "item_share": {
+      "outcome": 0.4174,
+      "implementation": 0.5826
+    },
+    "density_per_10k_chars": {
+      "outcome": 2.1322,
+      "implementation": 2.9761
+    },
+    "density_per_10k_chars_read_basis_sensitivity": {
+      "outcome": 3.3103,
+      "implementation": 4.6206
+    },
+    "density_basis": "主口径分母 = 全文口径字符数 450249（与 Lead 指定分母一致）；敏感性 = 实际读入字符数 290007（9 篇 >9,000 字仅编码前 9,000 字）。",
+    "mean_specificity": {
+      "outcome": 2.7292,
+      "implementation": 2.5597
+    },
+    "mean_transferability": {
+      "outcome": 1.2188,
+      "implementation": 2.2836
+    },
+    "doc_shares": {
+      "docs_with_outcome": 0.4012,
+      "docs_with_implementation": 0.4753,
+      "docs_with_howto": 0.463
+    },
+    "doc_share_definition": "howto 文档 = 含至少一条 specificity≥2 的实施类条目（spec 定义）；成果文档 = 含至少一条 outcome 条目。"
+  },
+  "project_paired": {
+    "definition": "同一项目内 成果−实施 差值；项目等权；bootstrap 1,000 次（seed 20261124）",
+    "n_paired_projects": 25,
+    "n_projects_total": 26,
+    "estimates": {
+      "diff_density_outcome_minus_impl": {
+        "label": "两类密度差（每万字：成果−实施）",
+        "n_projects": 25,
+        "mean": -3.0453,
+        "ci95": [
+          -6.0326,
+          -0.6656
+        ]
+      },
+      "diff_spec_outcome_minus_impl": {
+        "label": "specificity 均值差（成果−实施）",
+        "n_projects": 16,
+        "mean": 0.3925,
+        "ci95": [
+          0.1289,
+          0.6491
+        ]
+      },
+      "diff_trans_outcome_minus_impl": {
+        "label": "transferability 均值差（成果−实施）",
+        "n_projects": 16,
+        "mean": -0.965,
+        "ci95": [
+          -1.0775,
+          -0.832
+        ]
+      },
+      "diff_howto_minus_outcome_docs": {
+        "label": "文档级：howto 文档占比 − 成果文档占比",
+        "n_projects": 25,
+        "mean": 0.095,
+        "ci95": [
+          -0.0987,
+          0.2955
+        ]
+      }
+    },
+    "caveat": "配对只在同时编出两类的项目上可算；仅一类有编码的项目不构成配对，故 n_paired_projects < n_projects。"
+  },
+  "direction_check": {
+    "hypothesis": "成果类密度高、可迁移性低；实施类密度低但可迁移性高（待检验，非结论）",
+    "observed_density_direction": "outcome<impl",
+    "observed_transfer_direction": "outcome<impl",
+    "observed_specificity_direction": "outcome>impl",
+    "rule": "数据反向即如实写反向；不得为契合预期而改口径。"
+  },
+  "integrity": {
+    "item_id_unique": true,
+    "enum_ok": true,
+    "fields_complete": true,
+    "doc_summary_matches_items": true,
+    "docs_cover_pool": true,
+    "quote_checks": {
+      "n_checked_in_excerpt": 220,
+      "n_match": 220,
+      "n_mismatch": 0,
+      "n_out_of_range_truncated": 10,
+      "citation_hit_rate_verified": 1.0,
+      "mismatch_samples": []
+    },
+    "length_checks": {
+      "statement_over_60": 0,
+      "quote_over_120": 0,
+      "notes_over_80": 0
+    }
+  },
+  "cannot_enter_paper": [
+    "不得写 R_t / D_t / 保留率 / 披露率（知识项成果—实施二分已编码，但无版本配对与 disclosure 状态，不构成 F1 主指标）。",
+    "不得把项数或密度跨项目直接比较后作“谁更成功”判断（文档池按项目相关性抽样，非等概率样本）。",
+    "不得把“实施类条目多”解释为“更能落地”，本脚本只报编码构成。"
+  ],
+  "inputs_sha256": {
+    "kitems_shard1.jsonl": "c6df8651e780824192f72587414f2b6d08707f82ff15ae2fb9d34d5e5b583e45",
+    "kitems_shard2.jsonl": "0aa33c356274009321d480fb54ba749c74317a5934af3bac15416f4222db379a",
+    "kitems_shard3.jsonl": "589b2e6c24c85cc64fc35373076ad670a547bd1fa3fb6cfc0e721629413e5268",
+    "doc_summary_shard1.jsonl": "b6f68abc772f51f33f31e96e3512b67959f4e2c7e2ab9f865d4d5d60d611e93d",
+    "doc_summary_shard2.jsonl": "732d6bb6675896fb19856621cfb9512374ee8aa221108d0fbbd3b993dd2a2b71",
+    "doc_summary_shard3.jsonl": "aa72b2448ad0823056a40defce1f19b3ed8aedaf2dd9c11bdf2cd8d0e0d1c17e",
+    "f1_shard1.parquet": "207ee1c821c7ed9a4035d3ddad3d039b2c9fd995fecab2567b65647d69c7a0d0",
+    "f1_shard2.parquet": "a2d29728e5093c459ec830d6326ee48b751a53115a5944e8a4d3cf222869ce8c",
+    "f1_shard3.parquet": "ded8b0a0fc060364462d7e1ddbce64d2e9106c21d4b83c9e2772f733af184f44"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "files": {
+    "00_摘要.md": {
+      "han": 497,
+      "hits": 0,
+      "by_rule": {
+        "defensive": 0,
+        "self_limit": 0,
+        "ordinal": 0,
+        "colon": 0,
+        "dash": 0,
+        "paren": 0,
+        "filler": 0,
+        "inflated": 0,
+        "colloquial": 0,
+        "capsule": 0,
+        "exclaim": 0,
+        "passive": 0
+      }
+    },
+    "01_引言.md": {
+      "han": 617,
+      "hits": 0,
+      "by_rule": {
+        "defensive": 0,
+        "self_limit": 0,
+        "ordinal": 0,
+        "colon": 0,
+        "dash": 0,
+        "paren": 0,
+        "filler": 0,
+        "inflated": 0,
+        "colloquial": 0,
+        "capsule": 0,
+        "exclaim": 0,
+        "passive": 0
+      }
+    },
+    "02_文献综述.md": {
+      "han": 2905,
+      "hits": 0,
+      "by_rule": {
+        "defensive": 0,
+        "self_limit": 0,
+        "ordinal": 0,
+        "colon": 0,
+        "dash": 0,
+        "paren": 0,
+        "filler": 0,
+        "inflated": 0,
+        "colloquial": 0,
+        "capsule": 0,
+        "exclaim": 0,
+        "passive": 0
+      }
+    },
+    "03_研究设计.md": {
+      "han": 1976,
+      "hits": 0,
+      "by_rule": {
+        "defensive": 0,
+        "self_limit": 0,
+        "ordinal": 0,
+        "colon": 0,
+        "dash": 0,
+        "paren": 0,
+        "filler": 0,
+        "inflated": 0,
+        "colloquial": 0,
+        "capsule": 0,
+        "exclaim": 0,
+        "passive": 0
+      }
+    },
+    "04_研究发现.md": {
+      "han": 5699,
+      "hits": 0,
+      "by_rule": {
+        "defensive": 0,
+        "self_limit": 0,
+        "ordinal": 0,
+        "colon": 0,
+        "dash": 0,
+        "paren": 0,
+        "filler": 0,
+        "inflated": 0,
+        "colloquial": 0,
+        "capsule": 0,
+        "exclaim": 0,
+        "passive": 0
+      }
+    },
+    "05_结论.md": {
+      "han": 1528,
+      "hits": 0,
+      "by_rule": {
+        "defensive": 0,
+        "self_limit": 0,
+        "ordinal": 0,
+        "colon": 0,
+        "dash": 0,
+        "paren": 0,
+        "filler": 0,
+        "inflated": 0,
+        "colloquial": 0,
+        "capsule": 0,
+        "exclaim": 0,
+        "passive": 0
+      }
+    }
+  },
+  "total_hits": 0,
+  "hits": [],
+  "verdict": "pass"
+}

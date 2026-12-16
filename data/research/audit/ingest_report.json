@@ -1,0 +1,313 @@
+{
+  "script": "code/ingest.py",
+  "script_version": "1.0.0",
+  "run_at": "2026-11-24T16:56:11+08:00",
+  "runtime_seconds": 113.7,
+  "environment": {
+    "python": "3.12.11",
+    "duckdb": "2.0.1",
+    "pandas": "3.1.1",
+    "threads": 8,
+    "memory_limit": "6GB"
+  },
+  "inputs": [
+    {
+      "path": "data\\delivery\\20261123_0345\\articles_full.parquet",
+      "exists": true,
+      "size_bytes": 2543965417,
+      "mtime": "2026-11-23T03:56:18+08:00",
+      "sha256": "5e60c3a04ef03b9ed4956262556203bb7d67b8b26e880d0b518ecd2489d5ddea"
+    },
+    {
+      "path": "data\\handoff\\主流媒体系统性变革_筛选数据_20261123_v6\\筛选数据.csv",
+      "exists": true,
+      "size_bytes": 97118916,
+      "mtime": "2026-11-23T14:38:59+08:00",
+      "sha256": "fe3f143a0ed7013b77686565f950ee005ddf3d16b8027fc900d31b4d4a57f613"
+    },
+    {
+      "path": "data\\handoff\\主流媒体系统性变革_筛选数据_20261123_v6\\全库索引.csv.xz",
+      "exists": true,
+      "size_bytes": 42259404,
+      "mtime": "2026-11-24T12:20:40+08:00",
+      "sha256": "8361f564e0b01f427f8f75dd568ff581146bd4fb8e0629251934c80d68a56c58"
+    }
+  ],
+  "outputs": {
+    "documents": "outputs\\staged\\documents.parquet",
+    "filtered": "outputs\\staged\\filtered.parquet",
+    "index_stage": "outputs\\staged\\index_stage.parquet"
+  },
+  "documents": {
+    "rows": 2220249,
+    "cols": [
+      "publication_id",
+      "media_id",
+      "title",
+      "publish_date",
+      "date_precision",
+      "published_at",
+      "body_text",
+      "content_sha256",
+      "content_kind",
+      "text_kind",
+      "canonical_url",
+      "media_url",
+      "source_label",
+      "quality_state",
+      "body_len",
+      "ym"
+    ],
+    "size_bytes": 2748441904,
+    "runtime_seconds": 67.2,
+    "null_counts": {
+      "publication_id": 0,
+      "media_id": 0,
+      "title": 1131,
+      "publish_date": 0,
+      "date_precision": 0,
+      "published_at": 2019157,
+      "body_text": 1581,
+      "content_sha256": 1581,
+      "content_kind": 0,
+      "text_kind": 2103982,
+      "canonical_url": 0,
+      "media_url": 2087735,
+      "source_label": 2215792,
+      "quality_state": 2103982,
+      "body_len": 1581,
+      "ym": 0
+    },
+    "null_rates": {
+      "publication_id": 0.0,
+      "media_id": 0.0,
+      "title": 0.000509,
+      "publish_date": 0.0,
+      "date_precision": 0.0,
+      "published_at": 0.909428,
+      "body_text": 0.000712,
+      "content_sha256": 0.000712,
+      "content_kind": 0.0,
+      "text_kind": 0.947633,
+      "canonical_url": 0.0,
+      "media_url": 0.940316,
+      "source_label": 0.997993,
+      "quality_state": 0.947633,
+      "body_len": 0.000712,
+      "ym": 0.0
+    },
+    "date_min": "2024-01-01",
+    "date_max": "2026-10-31",
+    "rows_outside_window": 0,
+    "media_count": 177,
+    "content_kind": {
+      "article": 2173724,
+      "video": 46525
+    },
+    "date_precision": {
+      "date": 2023614,
+      "datetime": 196635
+    },
+    "body_empty": 1581,
+    "body_ge200": 1972074,
+    "distinct_sha256": 2049180
+  },
+  "filtered": {
+    "rows": 6716,
+    "cols": [
+      "publication_id",
+      "tier",
+      "score",
+      "thin",
+      "lexicon_version",
+      "terms",
+      "families",
+      "matched_fields",
+      "dup_sha",
+      "media_id",
+      "official_name",
+      "media_type",
+      "level",
+      "region",
+      "province",
+      "publish_date",
+      "title",
+      "author",
+      "source_label",
+      "canonical_url",
+      "content_sha256_full",
+      "content_kind",
+      "text_kind",
+      "date_source",
+      "body_text",
+      "body_len"
+    ],
+    "size_bytes": 21050945,
+    "runtime_seconds": 1.9,
+    "tier": {
+      "A": 2677,
+      "B": 2803,
+      "C": 560,
+      "W": 676
+    },
+    "media_count": 144,
+    "dup_sha_unique": 5792,
+    "body_ge200": 6586,
+    "body_empty": 0,
+    "thin_true": 135,
+    "date_min": "2024-01-01",
+    "date_max": "2026-10-31",
+    "url_empty": 0,
+    "date_empty": 0,
+    "content_kind": {
+      "article": 6678,
+      "video": 38
+    },
+    "body_len_p50": 1535.0,
+    "body_len_p90": 8414.0,
+    "body_len_max": 88520,
+    "null_counts": {
+      "publication_id": 0,
+      "tier": 0,
+      "score": 0,
+      "thin": 0,
+      "lexicon_version": 0,
+      "terms": 0,
+      "families": 0,
+      "matched_fields": 0,
+      "dup_sha": 0,
+      "media_id": 0,
+      "official_name": 0,
+      "media_type": 0,
+      "level": 0,
+      "region": 0,
+      "province": 0,
+      "publish_date": 0,
+      "title": 0,
+      "author": 0,
+      "source_label": 0,
+      "canonical_url": 0,
+      "content_sha256_full": 0,
+      "content_kind": 0,
+      "text_kind": 0,
+      "date_source": 0,
+      "body_text": 0,
+      "body_len": 0
+    }
+  },
+  "index_stage": {
+    "rows": 2220249,
+    "rows_read_from_xz": 2220249,
+    "bad_rows": 0,
+    "cols": [
+      "publication_id",
+      "pub_date",
+      "media_id",
+      "title",
+      "path",
+      "content_kind",
+      "ym"
+    ],
+    "media_count": 177,
+    "date_min": "2024-01-01",
+    "date_max": "2026-10-31",
+    "size_bytes": 78276555,
+    "runtime_seconds": 18.8
+  },
+  "reconciliation": {
+    "baseline_checks": {
+      "all_rows": {
+        "expected": 2220249,
+        "observed": 2220249,
+        "pass": true,
+        "delta": 0
+      },
+      "filtered_rows": {
+        "expected": 6716,
+        "observed": 6716,
+        "pass": true,
+        "delta": 0
+      },
+      "filtered_dup_groups": {
+        "expected": 5792,
+        "observed": 5792,
+        "pass": true,
+        "delta": 0
+      },
+      "filtered_media": {
+        "expected": 144,
+        "observed": 144,
+        "pass": true,
+        "delta": 0
+      },
+      "tier_A": {
+        "expected": 2677,
+        "observed": 2677,
+        "pass": true,
+        "delta": 0
+      },
+      "tier_B": {
+        "expected": 2803,
+        "observed": 2803,
+        "pass": true,
+        "delta": 0
+      },
+      "tier_C": {
+        "expected": 560,
+        "observed": 560,
+        "pass": true,
+        "delta": 0
+      },
+      "tier_W": {
+        "expected": 676,
+        "observed": 676,
+        "pass": true,
+        "delta": 0
+      }
+    },
+    "all_pass": true,
+    "index_vs_parquet": {
+      "index_rows": 2220249,
+      "parquet_rows": 2220249,
+      "rows_equal": true,
+      "ids_in_index_not_parquet": 0,
+      "ids_in_parquet_not_index": 0,
+      "duplicate_ids_in_documents": 0,
+      "duplicate_ids_in_index": 0
+    },
+    "orphans": {
+      "filtered_rows": 6716,
+      "filtered_missing_in_documents": 0,
+      "filtered_dup_publication_id": 0,
+      "documents_missing_in_filtered": 2213533,
+      "orphan_ok": true
+    },
+    "body_consistency": {
+      "n": 6716,
+      "exact_equal": 6716,
+      "trim_equal": 6716,
+      "len_equal": 6716,
+      "csv_longer": 0,
+      "parquet_longer": 0,
+      "both_null": 0,
+      "exact_equal_rate": 1.0,
+      "sample_ge_200_ok": true
+    },
+    "hash_scheme": {
+      "checked": 30,
+      "sha256_utf8_of_body_matches_content_sha256_full": 30,
+      "note": "若为 0 说明 content_sha256_full 不是 sha256(body_text) 的裸值（可能含规范化/换行处理）；同文判定仍以该列为准（交付方口径）。"
+    },
+    "sha_cross": {
+      "filtered_sha_in_documents_sha": 6716,
+      "documents_distinct_sha": 2049180
+    }
+  },
+  "verdict": "PASS",
+  "notes": [
+    "documents 保留全部 body_text（含视频稿转写/简介），分析时按 content_kind/body_len 自行过滤。",
+    "filtered 的正文以 CSV 版本为准（交付方口径），已与 documents 做全量逐篇比对。",
+    "index_stage 仅 6 列索引，不含正文，只用于全库覆盖与 EOF 对账。",
+    "date_precision: date/datetime 之外没有 month/year 精度行；published_at 全量非空（需在 filtered 侧再查）。"
+  ]
+}

@@ -1,0 +1,490 @@
+[
+ {
+  "idx": 1,
+  "provider": "alibaba",
+  "receiver": "央广网",
+  "resolution": "named_media",
+  "publication_id": 2223414,
+  "edge_id": "E6e20cf04085a3"
+ },
+ {
+  "idx": 2,
+  "provider": "alibaba",
+  "receiver": "广州日报",
+  "resolution": "named_media",
+  "publication_id": 602844,
+  "edge_id": "E74c19a2e5316f"
+ },
+ {
+  "idx": 3,
+  "provider": "alibaba",
+  "receiver": "浙江日报",
+  "resolution": "self_reference",
+  "publication_id": 1466612,
+  "edge_id": "Ea3b53c9dc6020"
+ },
+ {
+  "idx": 4,
+  "provider": "alibaba",
+  "receiver": "海南日报",
+  "resolution": "self_reference",
+  "publication_id": 678207,
+  "edge_id": "Ec83974f1e7cbe"
+ },
+ {
+  "idx": 5,
+  "provider": "alibaba",
+  "receiver": "湖南日报",
+  "resolution": "named_media",
+  "publication_id": 670484,
+  "edge_id": "Ede65e9bb59564"
+ },
+ {
+  "idx": 6,
+  "provider": "alibaba",
+  "receiver": "贵州日报",
+  "resolution": "self_reference",
+  "publication_id": 789500,
+  "edge_id": "E761ea57616576"
+ },
+ {
+  "idx": 7,
+  "provider": "alibaba",
+  "receiver": "重庆日报",
+  "resolution": "self_reference",
+  "publication_id": 447484,
+  "edge_id": "E2a31d2268e226"
+ },
+ {
+  "idx": 8,
+  "provider": "alibaba",
+  "receiver": "镇江日报",
+  "resolution": "self_reference",
+  "publication_id": 1055211,
+  "edge_id": "Eea04ff1ead00b"
+ },
+ {
+  "idx": 9,
+  "provider": "baidu",
+  "receiver": "南国都市报",
+  "resolution": "named_media",
+  "publication_id": 1365405,
+  "edge_id": "E5f162b5a6362d"
+ },
+ {
+  "idx": 10,
+  "provider": "baidu",
+  "receiver": "四川日报",
+  "resolution": "self_reference",
+  "publication_id": 1415223,
+  "edge_id": "E2c3ff20afa58f"
+ },
+ {
+  "idx": 11,
+  "provider": "baidu",
+  "receiver": "广州日报",
+  "resolution": "named_media",
+  "publication_id": 372929,
+  "edge_id": "E51157de4d7807"
+ },
+ {
+  "idx": 12,
+  "provider": "baidu",
+  "receiver": "海南日报",
+  "resolution": "named_media",
+  "publication_id": 990895,
+  "edge_id": "Ef555a4291ead9"
+ },
+ {
+  "idx": 13,
+  "provider": "chuanbo",
+  "receiver": "安徽日报",
+  "resolution": "named_media",
+  "publication_id": 1549860,
+  "edge_id": "E4914b0769c5d4"
+ },
+ {
+  "idx": 14,
+  "provider": "chuanbo",
+  "receiver": "浙江日报",
+  "resolution": "self_reference",
+  "publication_id": 1501230,
+  "edge_id": "Ec298bc9a977f0"
+ },
+ {
+  "idx": 15,
+  "provider": "chuanbo",
+  "receiver": "西藏日报",
+  "resolution": "named_media",
+  "publication_id": 750230,
+  "edge_id": "Eb61744bfaf354"
+ },
+ {
+  "idx": 16,
+  "provider": "h3c",
+  "receiver": "浙江日报",
+  "resolution": "self_reference",
+  "publication_id": 1505738,
+  "edge_id": "Eca15642f086cd"
+ },
+ {
+  "idx": 17,
+  "provider": "huawei",
+  "receiver": "北京日报",
+  "resolution": "self_reference",
+  "publication_id": 1575386,
+  "edge_id": "Eb59cf081f74a9"
+ },
+ {
+  "idx": 18,
+  "provider": "huawei",
+  "receiver": "四川日报",
+  "resolution": "named_media",
+  "publication_id": 1363075,
+  "edge_id": "E9319ee00e1299"
+ },
+ {
+  "idx": 19,
+  "provider": "huawei",
+  "receiver": "央视网",
+  "resolution": "named_media",
+  "publication_id": 1920997,
+  "edge_id": "E5af1ec744e4d5"
+ },
+ {
+  "idx": 20,
+  "provider": "huawei",
+  "receiver": "安徽日报",
+  "resolution": "self_reference",
+  "publication_id": 11503,
+  "edge_id": "E6988470687cdf"
+ },
+ {
+  "idx": 21,
+  "provider": "huawei",
+  "receiver": "山西云媒体",
+  "resolution": "self_reference",
+  "publication_id": 1804298,
+  "edge_id": "Ed047ed78cec32"
+ },
+ {
+  "idx": 22,
+  "provider": "huawei",
+  "receiver": "山西日报",
+  "resolution": "self_reference",
+  "publication_id": 1123098,
+  "edge_id": "E58f6b813720e7"
+ },
+ {
+  "idx": 23,
+  "provider": "huawei",
+  "receiver": "广州日报",
+  "resolution": "named_media",
+  "publication_id": 528323,
+  "edge_id": "Eab29a13924023"
+ },
+ {
+  "idx": 24,
+  "provider": "huawei",
+  "receiver": "广西日报",
+  "resolution": "self_reference",
+  "publication_id": 2015904,
+  "edge_id": "Edc84bebde8616"
+ },
+ {
+  "idx": 25,
+  "provider": "huawei",
+  "receiver": "新华日报",
+  "resolution": "self_reference",
+  "publication_id": 1505299,
+  "edge_id": "E4714d9d0038c8"
+ },
+ {
+  "idx": 26,
+  "provider": "huawei",
+  "receiver": "株洲日报",
+  "resolution": "named_media",
+  "publication_id": 678980,
+  "edge_id": "E5c344802f8954"
+ },
+ {
+  "idx": 27,
+  "provider": "huawei",
+  "receiver": "河北日报",
+  "resolution": "self_reference",
+  "publication_id": 807502,
+  "edge_id": "E22148d962d280"
+ },
+ {
+  "idx": 28,
+  "provider": "huawei",
+  "receiver": "河南日报",
+  "resolution": "named_media",
+  "publication_id": 2074503,
+  "edge_id": "Ed9c0195212563"
+ },
+ {
+  "idx": 29,
+  "provider": "huawei",
+  "receiver": "海南日报",
+  "resolution": "named_media",
+  "publication_id": 1000955,
+  "edge_id": "E73b916cfb20aa"
+ },
+ {
+  "idx": 30,
+  "provider": "huawei",
+  "receiver": "湖北日报",
+  "resolution": "named_media",
+  "publication_id": 663179,
+  "edge_id": "E7b0f0215f18e9"
+ },
+ {
+  "idx": 31,
+  "provider": "huawei",
+  "receiver": "湖南日报",
+  "resolution": "named_media",
+  "publication_id": 311167,
+  "edge_id": "E0ddb201fe0923"
+ },
+ {
+  "idx": 32,
+  "provider": "huawei",
+  "receiver": "甘肃经济网",
+  "resolution": "self_reference",
+  "publication_id": 173174,
+  "edge_id": "E62cb6f22a2525"
+ },
+ {
+  "idx": 33,
+  "provider": "huawei",
+  "receiver": "盐阜大众报",
+  "resolution": "self_reference",
+  "publication_id": 1622709,
+  "edge_id": "E8c72a31be488f"
+ },
+ {
+  "idx": 34,
+  "provider": "huawei",
+  "receiver": "西藏日报",
+  "resolution": "self_reference",
+  "publication_id": 730322,
+  "edge_id": "Ea389383500b86"
+ },
+ {
+  "idx": 35,
+  "provider": "huawei",
+  "receiver": "贵州日报",
+  "resolution": "self_reference",
+  "publication_id": 739418,
+  "edge_id": "E8cd9a6d8e62cf"
+ },
+ {
+  "idx": 36,
+  "provider": "huawei",
+  "receiver": "赣南日报",
+  "resolution": "self_reference",
+  "publication_id": 1076104,
+  "edge_id": "E44af8ede35cfc"
+ },
+ {
+  "idx": 37,
+  "provider": "huawei",
+  "receiver": "重庆日报",
+  "resolution": "self_reference",
+  "publication_id": 309216,
+  "edge_id": "Eb132d29aa0355"
+ },
+ {
+  "idx": 38,
+  "provider": "huawei",
+  "receiver": "长江日报",
+  "resolution": "named_media",
+  "publication_id": 350502,
+  "edge_id": "E1d0f7055aa0c3"
+ },
+ {
+  "idx": 39,
+  "provider": "huawei",
+  "receiver": "陕西日报",
+  "resolution": "self_reference",
+  "publication_id": 1823804,
+  "edge_id": "E3e534a7dc7eab"
+ },
+ {
+  "idx": 40,
+  "provider": "iflytek",
+  "receiver": "光明日报",
+  "resolution": "named_media",
+  "publication_id": 57075,
+  "edge_id": "Edd2c045e5c01e"
+ },
+ {
+  "idx": 41,
+  "provider": "iflytek",
+  "receiver": "天津日报",
+  "resolution": "self_reference",
+  "publication_id": 223531,
+  "edge_id": "Ed40d239a2b836"
+ },
+ {
+  "idx": 42,
+  "provider": "iflytek",
+  "receiver": "安徽日报",
+  "resolution": "self_reference",
+  "publication_id": 30632,
+  "edge_id": "Eeb9d2eef02e9c"
+ },
+ {
+  "idx": 43,
+  "provider": "iflytek",
+  "receiver": "广西日报",
+  "resolution": "self_reference",
+  "publication_id": 2004748,
+  "edge_id": "E705a8efc4d7bb"
+ },
+ {
+  "idx": 44,
+  "provider": "iflytek",
+  "receiver": "承德日报",
+  "resolution": "self_reference",
+  "publication_id": 786494,
+  "edge_id": "Eea0f84c4ca11b"
+ },
+ {
+  "idx": 45,
+  "provider": "iflytek",
+  "receiver": "株洲日报",
+  "resolution": "named_media",
+  "publication_id": 726442,
+  "edge_id": "Ed96cdbdb51778"
+ },
+ {
+  "idx": 46,
+  "provider": "iflytek",
+  "receiver": "河北日报",
+  "resolution": "self_reference",
+  "publication_id": 852984,
+  "edge_id": "Ef5a43d72b1d18"
+ },
+ {
+  "idx": 47,
+  "provider": "iflytek",
+  "receiver": "浙江日报",
+  "resolution": "self_reference",
+  "publication_id": 1503514,
+  "edge_id": "E3ab6608c4cd26"
+ },
+ {
+  "idx": 48,
+  "provider": "iflytek",
+  "receiver": "湖南日报",
+  "resolution": "named_media",
+  "publication_id": 324462,
+  "edge_id": "E9b8ca3d6ea662"
+ },
+ {
+  "idx": 49,
+  "provider": "iflytek",
+  "receiver": "福建日报",
+  "resolution": "self_reference",
+  "publication_id": 728057,
+  "edge_id": "E39e7a523c9967"
+ },
+ {
+  "idx": 50,
+  "provider": "iflytek",
+  "receiver": "许昌网",
+  "resolution": "self_reference",
+  "publication_id": 137897,
+  "edge_id": "Ebc68a2fcd5416"
+ },
+ {
+  "idx": 51,
+  "provider": "iflytek",
+  "receiver": "贵州日报",
+  "resolution": "self_reference",
+  "publication_id": 889406,
+  "edge_id": "E60fc4dfd060a1"
+ },
+ {
+  "idx": 52,
+  "provider": "tencent",
+  "receiver": "广州日报",
+  "resolution": "named_media",
+  "publication_id": 575680,
+  "edge_id": "Ebb9f421a8c2d9"
+ },
+ {
+  "idx": 53,
+  "provider": "tencent",
+  "receiver": "新华日报",
+  "resolution": "self_reference",
+  "publication_id": 1465859,
+  "edge_id": "E6057771eb6443"
+ },
+ {
+  "idx": 54,
+  "provider": "tencent",
+  "receiver": "江西日报",
+  "resolution": "self_reference",
+  "publication_id": 1660405,
+  "edge_id": "E458b002317030"
+ },
+ {
+  "idx": 55,
+  "provider": "tencent",
+  "receiver": "河北日报",
+  "resolution": "self_reference",
+  "publication_id": 789823,
+  "edge_id": "E22440ad7c7d64"
+ },
+ {
+  "idx": 56,
+  "provider": "tencent",
+  "receiver": "海南日报",
+  "resolution": "named_media",
+  "publication_id": 761559,
+  "edge_id": "E32ab30b117b9c"
+ },
+ {
+  "idx": 57,
+  "provider": "tencent",
+  "receiver": "湖南日报",
+  "resolution": "named_media",
+  "publication_id": 391850,
+  "edge_id": "E5a7368a4be4cc"
+ },
+ {
+  "idx": 58,
+  "provider": "tencent",
+  "receiver": "贵州日报",
+  "resolution": "named_media",
+  "publication_id": 1034621,
+  "edge_id": "Ea220910bd015f"
+ },
+ {
+  "idx": 59,
+  "provider": "tencent",
+  "receiver": "重庆日报",
+  "resolution": "self_reference",
+  "publication_id": 290998,
+  "edge_id": "E647384b35f650"
+ },
+ {
+  "idx": 60,
+  "provider": "tencent",
+  "receiver": "闽南日报",
+  "resolution": "self_reference",
+  "publication_id": 1615562,
+  "edge_id": "Ecfd882ea09d22"
+ },
+ {
+  "idx": 61,
+  "provider": "tencent",
+  "receiver": "陕西日报",
+  "resolution": "self_reference",
+  "publication_id": 1784462,
+  "edge_id": "E75e930d29b44a"
+ }
+]

@@ -1,0 +1,304 @@
+{
+  "shard": 1,
+  "n_docs_read": 101,
+  "n_docs_full_text": 5,
+  "n_events": 37,
+  "by_event_type": {
+    "deployed": 3,
+    "intent": 1,
+    "onward_supply": 4,
+    "original_innovation": 2,
+    "product_launch": 2,
+    "publicity": 15,
+    "signed": 10
+  },
+  "by_subject_role": {
+    "adopter": 1,
+    "applicant_self": 22,
+    "provider": 9,
+    "unclear": 5
+  },
+  "by_receiver_granularity": {
+    "collective": 3,
+    "named": 34
+  },
+  "by_status": {
+    "planned": 1,
+    "reported_completed": 33,
+    "reported_occurring": 3
+  },
+  "doc_relevance": {
+    "about_project": 23,
+    "false_positive": 62,
+    "mention_only": 10,
+    "partial": 6
+  },
+  "citation_hit_rate": 1.0,
+  "n_fact_keys": 26,
+  "false_positive_candidates": [
+    {
+      "publication_id": 1582560,
+      "reason": "仅列举发稿平台时提到《新华每日电讯》报纸名，未涉“每日学习”栏目"
+    },
+    {
+      "publication_id": 1606721,
+      "reason": "漯河市郾城区检察院自办同名“我们的节日·春节”活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 1596157,
+      "reason": "仅提《新华每日电讯》报纸名作发稿平台，未涉“每日学习”栏目"
+    },
+    {
+      "publication_id": 296136,
+      "reason": "人民日报同名专栏“外媒看中国”，非上海日报社P06脱口秀节目"
+    },
+    {
+      "publication_id": 235659,
+      "reason": "“三村”指静海区三个二堡村，通用词命中，与海南三村品牌无关"
+    },
+    {
+      "publication_id": 48427,
+      "reason": "安徽省“我们的节日·清明”主题活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 2182473,
+      "reason": "“理响中国·图个明白”为哈尔滨新闻网转载专栏，非合肥日报P31产品"
+    },
+    {
+      "publication_id": 2000744,
+      "reason": "中宣部等主办的全国“我们的节日·端午”活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 1482788,
+      "reason": "第四届报业创新发展大会闭幕综述，无湖州《看见》栏目内容"
+    },
+    {
+      "publication_id": 1483919,
+      "reason": "浙江文化建设20年综述，未提及湖州《看见》栏目"
+    },
+    {
+      "publication_id": 901767,
+      "reason": "安康石泉五三村李子产业报道，村名误命中“三村”"
+    },
+    {
+      "publication_id": 1418007,
+      "reason": "报纸网页模板噪声，正文仅标题导航，“三村”为村名泛称"
+    },
+    {
+      "publication_id": 1509731,
+      "reason": "泰州“苏中三村”乡村游报道，与海南P48“三村”品牌无关"
+    },
+    {
+      "publication_id": 701063,
+      "reason": "中国新闻奖获奖作品目录，“中国军号”仅为1件摄影作品发布端"
+    },
+    {
+      "publication_id": 1787967,
+      "reason": "《新华每日电讯》头版报道云南文明实践，正文无“每日学习”栏目"
+    },
+    {
+      "publication_id": 1495962,
+      "reason": "省委“十五五”规划建议，“看见”仅出现于“看见文明中国”品牌"
+    },
+    {
+      "publication_id": 1748508,
+      "reason": "哈尔滨新闻网“理响中国·图个明白”，非合肥日报P31产品"
+    },
+    {
+      "publication_id": 968827,
+      "reason": "孝感市“我们的节日·春节”活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 1920683,
+      "reason": "仅标题含报纸名，正文为首都都市圈规划报道"
+    },
+    {
+      "publication_id": 1502681,
+      "reason": "浙江省“十五五”规划纲要，无湖州《看见》栏目内容"
+    },
+    {
+      "publication_id": 1502738,
+      "reason": "同篇规划纲要转载（dup_group），“看见”为通用词"
+    },
+    {
+      "publication_id": 231802,
+      "reason": "许昌幼儿师范学校“我们的节日”活动，与P44平台无关"
+    },
+    {
+      "publication_id": 2043675,
+      "reason": "河南省委书记在《新华每日电讯》署名文章，正文无“每日学习”"
+    },
+    {
+      "publication_id": 2227399,
+      "reason": "央广网“理响中国·图个明白”，非合肥日报P31产品"
+    },
+    {
+      "publication_id": 99964,
+      "reason": "人民日报“外媒看中国”专栏，非上海日报P06脱口秀"
+    },
+    {
+      "publication_id": 1108993,
+      "reason": "中宣部指导的各地清明活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 1897518,
+      "reason": "仅标题含报纸名，正文为清明习俗报道"
+    },
+    {
+      "publication_id": 500973,
+      "reason": "中国青年报“阅享季”活动，与扬子晚报P45少年志平台无关"
+    },
+    {
+      "publication_id": 1889753,
+      "reason": "仅标题含报纸名，正文为河北民间投资报道，无“每日学习”"
+    },
+    {
+      "publication_id": 1880744,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1877903,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1877577,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1512788,
+      "reason": "台州大陈岛“三村”联动报道，与海南日报P48品牌无关"
+    },
+    {
+      "publication_id": 1873940,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1872926,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 839775,
+      "reason": "“外卖小封签”为食安封签，非封面传媒P57小封智作"
+    },
+    {
+      "publication_id": 2030021,
+      "reason": "青海共和县两镇三村公路报道，与海南日报P48品牌无关"
+    },
+    {
+      "publication_id": 1865769,
+      "reason": "仅标题含报纸名，正文为唐山产业报道，无“每日学习”"
+    },
+    {
+      "publication_id": 1877941,
+      "reason": "内蒙古自治区“我们的节日·七夕”活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 158612,
+      "reason": "和顺县“我们的节日·七夕”活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 158628,
+      "reason": "中宣部等联合举办七夕活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 226224,
+      "reason": "崇左市“我们的节日·七夕”活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 1849209,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1849037,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1847066,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 127246,
+      "reason": "人民日报“外媒看中国”专栏，非上海日报P06脱口秀"
+    },
+    {
+      "publication_id": 1846834,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1845653,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1845192,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1843025,
+      "reason": "全国“我们的节日·中秋”由江苏广电承办，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 1842588,
+      "reason": "仅标题含报纸名，正文为雄安产业报道，无“每日学习”"
+    },
+    {
+      "publication_id": 1842465,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1842277,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1841740,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1841270,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 2254149,
+      "reason": "桦川县三村舞蹈汇演，与海南日报P48“三村”品牌无关"
+    },
+    {
+      "publication_id": 1840819,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 869883,
+      "reason": "株洲市“我们的节日·重阳”活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 1542671,
+      "reason": "全国“我们的节日·重阳”示范活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 1840744,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    },
+    {
+      "publication_id": 1871419,
+      "reason": "全国“我们的节日·重阳”内蒙古活动，与南京报业P44平台无关"
+    },
+    {
+      "publication_id": 1840078,
+      "reason": "河北台自办“正午学习时间”，同名栏目非P21产品"
+    }
+  ],
+  "difficulties": [
+    "G1 类型错高发区（签约/计划/设立/发布）按 R1—R4 拆分：1981492 一场发布会拆为 1 publicity + 1 product_launch + 10 signed（5 家媒体按接收方拆行、5 家产业合作 direction=joint），signed 不升格 deployed。",
+    "同名栏目/通用词误命中多：河北台“正午学习时间”（P21）5 篇、人民日报“外媒看中国”（P06）、央广网“理响中国·图个明白”（P31）、各地“我们的节日”（P44）、“三村”村名（P48）均判 false_positive。",
+    "P18 共 9 篇，8 篇仅标题出现报纸名“新华每日电讯”、正文与“每日学习”栏目无关，判 false_positive；1 篇仅在段落列举栏目，判 mention_only。",
+    "《灵感中国》栏目正片与《InXinjiang》正片共 15 篇属项目内容本身，判 about_project 但 0 事件，不把内容生产记成采用或运营。",
+    "event_date 仅到月的处理：原文“2023年3月”记为 2023-03-01 并在 notes 注明，规范未定义月粒度写法。",
+    "“蔷薇”智能内容风控系统获王选新闻科学技术奖一等奖，原文无获奖时间，用 publish_date_fallback 并注明，confidence 0.7。",
+    "P12 区域超级传播平台服务县级媒体仅见 1 篇通讯员手记（内容合作），按 R6（无 ≥2 时点）记 onward_supply 而非 operating。",
+    "传播大脑“国内首个由媒体技术公司研发…大模型”仅有“首个”表述，evidence_tier=claim_only，未计入 self_rnd_verbatim。"
+  ],
+  "self_check": {
+    "dates_in_range": true,
+    "no_enum_violation": true,
+    "one_row_per_receiver": true
+  },
+  "runtime_minutes": 30
+}

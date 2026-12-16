@@ -1,0 +1,201 @@
+{
+  "generated_by": "validation (task-10, R10)",
+  "sample_n": 20,
+  "ledger_n": 51,
+  "sampling": {
+    "frame": "outputs/extract/events_shard{1,2,3}.jsonl 全 51 条",
+    "stratify_by": "event_type",
+    "quota": {
+      "publicity": 6,
+      "deployed": 5,
+      "operating": 2,
+      "onward_supply": 2,
+      "signed": 2,
+      "learning": 2,
+      "original_innovation": 1
+    },
+    "quota_rule": "原配额 publicity 5 + 其余层 1；实测其余层(intent/self_configured/independent_redevelopment/ended)为 0，按最大层优先回填给 publicity → 6",
+    "within_stratum": "按 (publication_id, event_id) 升序，等距取每等长块中点 idx_i=floor((i+0.5)*n/k)，无随机数",
+    "script": "outputs/validate/qa_sample_select.py"
+  },
+  "counts": {
+    "accept": 11,
+    "false_positive": 2,
+    "type_wrong": 4,
+    "subject_wrong": 2,
+    "date_wrong": 1,
+    "unsure": 0
+  },
+  "rates": {
+    "false_positive_rate": 0.1,
+    "type_error_rate": 0.2,
+    "subject_error_rate": 0.1,
+    "date_error_rate": 0.05,
+    "any_defect_rate": 0.45,
+    "accept_rate": 0.55
+  },
+  "wilson95": {
+    "false_positive_rate": [
+      0.0279,
+      0.301
+    ],
+    "type_error_rate": [
+      0.0807,
+      0.416
+    ],
+    "any_defect_rate": [
+      0.2582,
+      0.6579
+    ]
+  },
+  "by_event_type": {
+    "publicity": {
+      "n_sampled": 6,
+      "accept": 6,
+      "false_positive": 0,
+      "type_wrong": 0,
+      "subject_wrong": 0,
+      "date_wrong": 0,
+      "unsure": 0,
+      "fp_rate": 0.0,
+      "type_error_rate": 0.0,
+      "any_defect_rate": 0.0
+    },
+    "deployed": {
+      "n_sampled": 5,
+      "accept": 3,
+      "false_positive": 1,
+      "type_wrong": 1,
+      "subject_wrong": 0,
+      "date_wrong": 0,
+      "unsure": 0,
+      "fp_rate": 0.2,
+      "type_error_rate": 0.2,
+      "any_defect_rate": 0.4
+    },
+    "operating": {
+      "n_sampled": 2,
+      "accept": 0,
+      "false_positive": 0,
+      "type_wrong": 0,
+      "subject_wrong": 1,
+      "date_wrong": 1,
+      "unsure": 0,
+      "fp_rate": 0.0,
+      "type_error_rate": 0.0,
+      "any_defect_rate": 1.0
+    },
+    "onward_supply": {
+      "n_sampled": 2,
+      "accept": 1,
+      "false_positive": 1,
+      "type_wrong": 0,
+      "subject_wrong": 0,
+      "date_wrong": 0,
+      "unsure": 0,
+      "fp_rate": 0.5,
+      "type_error_rate": 0.0,
+      "any_defect_rate": 0.5
+    },
+    "signed": {
+      "n_sampled": 2,
+      "accept": 1,
+      "false_positive": 0,
+      "type_wrong": 0,
+      "subject_wrong": 1,
+      "date_wrong": 0,
+      "unsure": 0,
+      "fp_rate": 0.0,
+      "type_error_rate": 0.0,
+      "any_defect_rate": 0.5
+    },
+    "learning": {
+      "n_sampled": 2,
+      "accept": 0,
+      "false_positive": 0,
+      "type_wrong": 2,
+      "subject_wrong": 0,
+      "date_wrong": 0,
+      "unsure": 0,
+      "fp_rate": 0.0,
+      "type_error_rate": 1.0,
+      "any_defect_rate": 1.0
+    },
+    "original_innovation": {
+      "n_sampled": 1,
+      "accept": 0,
+      "false_positive": 0,
+      "type_wrong": 1,
+      "subject_wrong": 0,
+      "date_wrong": 0,
+      "unsure": 0,
+      "fp_rate": 0.0,
+      "type_error_rate": 1.0,
+      "any_defect_rate": 1.0
+    }
+  },
+  "extrapolation_to_ledger": {
+    "est_false_positive": 5.4,
+    "est_type_wrong": 6.4,
+    "est_any_defect": 17.8,
+    "n_events_ledger": 51,
+    "by_type": {
+      "publicity": {
+        "n_ledger": 21,
+        "est_false_positive": 0.0,
+        "est_type_wrong": 0.0,
+        "est_any_defect": 0.0
+      },
+      "deployed": {
+        "n_ledger": 12,
+        "est_false_positive": 2.4,
+        "est_type_wrong": 2.4,
+        "est_any_defect": 4.8
+      },
+      "operating": {
+        "n_ledger": 4,
+        "est_false_positive": 0.0,
+        "est_type_wrong": 0.0,
+        "est_any_defect": 4.0
+      },
+      "onward_supply": {
+        "n_ledger": 6,
+        "est_false_positive": 3.0,
+        "est_type_wrong": 0.0,
+        "est_any_defect": 3.0
+      },
+      "signed": {
+        "n_ledger": 4,
+        "est_false_positive": 0.0,
+        "est_type_wrong": 0.0,
+        "est_any_defect": 2.0
+      },
+      "learning": {
+        "n_ledger": 3,
+        "est_false_positive": 0.0,
+        "est_type_wrong": 3.0,
+        "est_any_defect": 3.0
+      },
+      "original_innovation": {
+        "n_ledger": 1,
+        "est_false_positive": 0.0,
+        "est_type_wrong": 1.0,
+        "est_any_defect": 1.0
+      }
+    }
+  },
+  "gate": {
+    "thresholds": {
+      "false_positive_rate_max": 0.2,
+      "type_error_rate_max": 0.1
+    },
+    "false_positive_pass": true,
+    "type_error_pass": false,
+    "verdict": "FAIL_TYPE_ERROR"
+  },
+  "mechanical_checks": {
+    "quote_verbatim": "20/20 body_text[start:end]==evidence_quote（qa_build_context.py 程序化校验）",
+    "enum_ok": true,
+    "event_id_unique": true
+  }
+}

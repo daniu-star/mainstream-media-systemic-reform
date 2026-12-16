@@ -1,0 +1,1101 @@
+{
+  "finding": "F5",
+  "analysis": "minimal_T1.2_feasibility_and_caliber_design",
+  "run_at": "2026-11-24T18:23:20+08:00",
+  "script": "正式研究/code/f5/panel.py",
+  "script_sha256": "3aea88a1c5fea4eb38bae8557dafd9d9bd535b3a54b70e5d23bfb1fc314141e5",
+  "replication_command": "PYTHONUTF8=1 ./.venv/Scripts/python.exe 正式研究/code/f5/panel.py",
+  "plan_ref": "config/analysis_plan.yaml#findings.F5（v1）+ Lead 2026-11-24 口径通报",
+  "status": "feasibility_only",
+  "can_enter_text": "仅可进『功能集可观测性判定 + 口径设计 + 重建成本』；不得进 U/I/G/ΔG 任何结果数字",
+  "claim_boundary": "本轮不产出 U_it、I_it、G_U、G_I、ΔG_U、ΔG_I 的估计值；这些字段全为 null 并附原因",
+  "headline": {
+    "n_functions_fixed": 5,
+    "core_set": [
+      "F_CONTENT",
+      "F_OPS",
+      "F_TRAINING"
+    ],
+    "sensitivity_only_functions": [
+      "F_ASSET",
+      "F_EDIT"
+    ],
+    "observable_orgs_base_total": 162,
+    "dgf5_1": true,
+    "dgf5_3": true,
+    "supports_main_criterion": false
+  },
+  "function_set": {
+    "fixed": [
+      {
+        "id": "F_EDIT",
+        "name": "智能采编"
+      },
+      {
+        "id": "F_ASSET",
+        "name": "媒资管理"
+      },
+      {
+        "id": "F_OPS",
+        "name": "技术运维"
+      },
+      {
+        "id": "F_CONTENT",
+        "name": "内容供给"
+      },
+      {
+        "id": "F_TRAINING",
+        "name": "培训"
+      }
+    ],
+    "priority": [
+      "F_EDIT",
+      "F_ASSET",
+      "F_OPS",
+      "F_CONTENT",
+      "F_TRAINING"
+    ],
+    "observability_table": [
+      {
+        "function_id": "F_EDIT",
+        "function_name": "智能采编",
+        "observable_orgs_2024H1": 4,
+        "observable_orgs_2025H1": 12,
+        "meets_30_base": false,
+        "status": "sensitivity_only_after_DG_F5_1",
+        "base_docs_2024H1": 1277,
+        "judged_rule": "逐篇判读：主体=机构、对象=该功能系统/模块、行为=部署或运行；仅关键词命中不计"
+      },
+      {
+        "function_id": "F_ASSET",
+        "function_name": "媒资管理",
+        "observable_orgs_2024H1": 19,
+        "observable_orgs_2025H1": 15,
+        "meets_30_base": false,
+        "status": "sensitivity_only_after_DG_F5_1",
+        "base_docs_2024H1": 1277,
+        "judged_rule": "逐篇判读：主体=机构、对象=该功能系统/模块、行为=部署或运行；仅关键词命中不计"
+      },
+      {
+        "function_id": "F_OPS",
+        "function_name": "技术运维",
+        "observable_orgs_2024H1": 33,
+        "observable_orgs_2025H1": 30,
+        "meets_30_base": true,
+        "status": "in_core_set",
+        "base_docs_2024H1": 1277,
+        "judged_rule": "逐篇判读：主体=机构、对象=该功能系统/模块、行为=部署或运行；仅关键词命中不计"
+      },
+      {
+        "function_id": "F_CONTENT",
+        "function_name": "内容供给",
+        "observable_orgs_2024H1": 32,
+        "observable_orgs_2025H1": 16,
+        "meets_30_base": true,
+        "status": "in_core_set",
+        "base_docs_2024H1": 1277,
+        "judged_rule": "逐篇判读：主体=机构、对象=该功能系统/模块、行为=部署或运行；仅关键词命中不计"
+      },
+      {
+        "function_id": "F_TRAINING",
+        "function_name": "培训",
+        "observable_orgs_2024H1": 74,
+        "observable_orgs_2025H1": 37,
+        "meets_30_base": true,
+        "status": "in_core_set",
+        "base_docs_2024H1": 1277,
+        "judged_rule": "逐篇判读：主体=机构、对象=该功能系统/模块、行为=部署或运行；仅关键词命中不计"
+      }
+    ],
+    "core_set_after_DG_F5_1": [
+      "F_CONTENT",
+      "F_OPS",
+      "F_TRAINING"
+    ],
+    "rule": "功能集冻结后不因结果增删；not_applicable 需 ≥2 Agent 一致 + 明示结构性证据，否则 unknown_applicability；每事件只归 1 主功能"
+  },
+  "rule_feasibility": {
+    "events_total": 51,
+    "capability_events": 17,
+    "function_assignment_counts_all_events": {
+      "unknown": 24,
+      "F_CONTENT": 12,
+      "F_OPS": 11,
+      "F_EDIT": 2,
+      "ambiguous": 2
+    },
+    "function_assignment_counts_capability_events": {
+      "F_OPS": 8,
+      "F_CONTENT": 3,
+      "F_EDIT": 2,
+      "ambiguous": 2,
+      "unknown": 2
+    },
+    "unknown_share": 0.4706,
+    "mapped_to_core_set": 23,
+    "verdict": "优先序规则可把多数部署/运行类事件归入唯一功能，但仍有一批 unknown/ambiguous；规则按 plan 用『明确系统名 > 动宾结构 > 关键词』三级判定，无法判的记 unknown 不计分子",
+    "examples": [
+      {
+        "event_id": "P35-372929-E2",
+        "project_id": "P35",
+        "event_type": "deployed",
+        "is_capability_event": true,
+        "is_innovation_event": false,
+        "date": "2023-03-01",
+        "quarter": "2023Q1",
+        "function_assigned": "F_OPS",
+        "candidate_functions": [
+          "F_OPS"
+        ],
+        "hit_rule_class": "动宾/系统"
+      },
+      {
+        "event_id": "P35-493195-E1",
+        "project_id": "P35",
+        "event_type": "publicity",
+        "is_capability_event": false,
+        "is_innovation_event": false,
+        "date": "2024-09-02",
+        "quarter": "2024Q3",
+        "function_assigned": "F_CONTENT",
+        "candidate_functions": [
+          "F_CONTENT"
+        ],
+        "hit_rule_class": "动宾结构"
+      },
+      {
+        "event_id": "P35-493195-E2",
+        "project_id": "P35",
+        "event_type": "deployed",
+        "is_capability_event": true,
+        "is_innovation_event": false,
+        "date": "2023-03-01",
+        "quarter": "2023Q1",
+        "function_assigned": "F_OPS",
+        "candidate_functions": [
+          "F_OPS"
+        ],
+        "hit_rule_class": "动宾/系统"
+      },
+      {
+        "event_id": "P26-311836-E1",
+        "project_id": "P26",
+        "event_type": "publicity",
+        "is_capability_event": false,
+        "is_innovation_event": false,
+        "date": "2024-09-02",
+        "quarter": "2024Q3",
+        "function_assigned": "F_CONTENT",
+        "candidate_functions": [
+          "F_CONTENT"
+        ],
+        "hit_rule_class": "动宾结构"
+      },
+      {
+        "event_id": "P26-330167-E1",
+        "project_id": "P26",
+        "event_type": "learning",
+        "is_capability_event": false,
+        "is_innovation_event": false,
+        "date": "2024-11-05",
+        "quarter": "2024Q4",
+        "function_assigned": "F_CONTENT",
+        "candidate_functions": [
+          "F_CONTENT"
+        ],
+        "hit_rule_class": "动宾结构"
+      },
+      {
+        "event_id": "P02-359631-E1",
+        "project_id": "P02",
+        "event_type": "deployed",
+        "is_capability_event": true,
+        "is_innovation_event": false,
+        "date": "2024-03-01",
+        "quarter": "2024Q1",
+        "function_assigned": "F_OPS",
+        "candidate_functions": [
+          "F_OPS"
+        ],
+        "hit_rule_class": "动宾/系统"
+      },
+      {
+        "event_id": "P02-359631-E2",
+        "project_id": "P02",
+        "event_type": "operating",
+        "is_capability_event": true,
+        "is_innovation_event": false,
+        "date": "2024-02-01",
+        "quarter": "2024Q1",
+        "function_assigned": "F_CONTENT",
+        "candidate_functions": [
+          "F_CONTENT"
+        ],
+        "hit_rule_class": "动宾结构"
+      },
+      {
+        "event_id": "P02-377675-E1",
+        "project_id": "P02",
+        "event_type": "deployed",
+        "is_capability_event": true,
+        "is_innovation_event": false,
+        "date": "2024-03-01",
+        "quarter": "2024Q1",
+        "function_assigned": "F_OPS",
+        "candidate_functions": [
+          "F_OPS"
+        ],
+        "hit_rule_class": "动宾/系统"
+      }
+    ]
+  },
+  "panel_structure": {
+    "org_function_period_rows": 3480,
+    "subjects_in_universe": 58,
+    "functions": 5,
+    "quarters_complete": 11,
+    "expected_cells": 3190,
+    "in_main_analysis_rows": 3190,
+    "evidence_layer_status": "not_yet_extracted(T0.9+)",
+    "has_evidence_nonnull": 0,
+    "applicable_true": 3480,
+    "not_applicable_true": 0,
+    "unknown_applicability_true": 0,
+    "org_observed_quarter_true": 760,
+    "media_id_missing_rows": 2340,
+    "fixed_panel_orgs_2024h1": 109,
+    "note": "骨架可跑（58 主体 × 5 功能 × 11 完整季），但证据层全 null：U 的分子要等 T0.9+ 抽取，I 要从抽取事件重构"
+  },
+  "rebuild_cost": {
+    "unit_cost_source": "T1.3 pilot_eval（63 篇 / 446,401 字 / 51 事件；0.515 分钟/万字、1.14 条/万字）",
+    "avg_chars_per_doc": 7085.7,
+    "by_candidate_base": [
+      {
+        "candidate_base": "融媒体中心",
+        "docs": 15343,
+        "est_chars": 108716357,
+        "est_agent_minutes_1_copy": 5598.9,
+        "est_agent_hours_1_copy": 93.31,
+        "note": "关键词命中篇数存在重叠且含噪声（上线/接入尤甚），去重后才是抽取分母"
+      },
+      {
+        "candidate_base": "技术平台",
+        "docs": 3447,
+        "est_chars": 24424511,
+        "est_agent_minutes_1_copy": 1257.9,
+        "est_agent_hours_1_copy": 20.96,
+        "note": "关键词命中篇数存在重叠且含噪声（上线/接入尤甚），去重后才是抽取分母"
+      },
+      {
+        "candidate_base": "中央厨房/融媒体平台/智能采编",
+        "docs": 2381,
+        "est_chars": 16871123,
+        "est_agent_minutes_1_copy": 868.9,
+        "est_agent_hours_1_copy": 14.48,
+        "note": "关键词命中篇数存在重叠且含噪声（上线/接入尤甚），去重后才是抽取分母"
+      },
+      {
+        "candidate_base": "统一/共建/共享平台",
+        "docs": 7078,
+        "est_chars": 50152798,
+        "est_agent_minutes_1_copy": 2582.9,
+        "est_agent_hours_1_copy": 43.05,
+        "note": "关键词命中篇数存在重叠且含噪声（上线/接入尤甚），去重后才是抽取分母"
+      },
+      {
+        "candidate_base": "系统性变革",
+        "docs": 3102,
+        "est_chars": 21979934,
+        "est_agent_minutes_1_copy": 1132.0,
+        "est_agent_hours_1_copy": 18.87,
+        "note": "关键词命中篇数存在重叠且含噪声（上线/接入尤甚），去重后才是抽取分母"
+      },
+      {
+        "candidate_base": "上线",
+        "docs": 87624,
+        "est_chars": 620880019,
+        "est_agent_minutes_1_copy": 31975.3,
+        "est_agent_hours_1_copy": 532.92,
+        "note": "关键词命中篇数存在重叠且含噪声（上线/接入尤甚），去重后才是抽取分母"
+      },
+      {
+        "candidate_base": "接入",
+        "docs": 22879,
+        "est_chars": 162114420,
+        "est_agent_minutes_1_copy": 8348.9,
+        "est_agent_hours_1_copy": 139.15,
+        "note": "关键词命中篇数存在重叠且含噪声（上线/接入尤甚），去重后才是抽取分母"
+      }
+    ],
+    "formula": "agent_minutes = docs × avg_chars / 10000 × 0.515；三副本独立抽取按需乘 3（plan D2 只对 10—20% 抽样做复核）",
+    "cost_caveat": "T1.3 实测另报『293 篇全量外推约 41 分钟单 Agent』，与单位成本公式外推不一致；两口径差异属批次并行/预热开销，P2 前须用 T0.8 实测校准（pending）",
+    "dedupe_required": true
+  },
+  "expected_coverage": {
+    "base_period_observable_orgs_total": 162,
+    "base_period_orgs_per_function": {
+      "F_EDIT": 4,
+      "F_ASSET": 19,
+      "F_OPS": 33,
+      "F_CONTENT": 32,
+      "F_TRAINING": 74
+    },
+    "core_set_orgs_floor": 32,
+    "U_denominator": 5,
+    "U_denominator_core": 3,
+    "plan_requirement_orgs_per_function": 30,
+    "plan_requirement_I_events": 50,
+    "plan_requirement_panel_orgs": 30,
+    "expected_observable_share_note": "以 2024H1 判读底座 1,277 篇中可辨机构占比外推：33/1277、32/1277、74/1277（OPS/CONTENT/TRAINING），未做覆盖漂移校正"
+  },
+  "feasibility": {
+    "function_set_fixed": true,
+    "dgf5_1_triggered": true,
+    "dgf5_1_low_functions": [
+      "F_EDIT",
+      "F_ASSET"
+    ],
+    "dgf5_1_action": "core set 收缩为 {技术运维, 内容供给, 培训}；功能定义不增不减，其余 2 个转 sensitivity_only",
+    "dgf5_3_triggered": true,
+    "dgf5_3_reason": "pilot 仅 6 个主体且 lead<10 / follow<20；无法形成事前分组，DG-F5-3 规定降为描述性",
+    "u_computable": false,
+    "u_reason": "org_function_period 的 has_evidence/evidence_count/U_component 全 null（evidence_layer_status=not_yet_extracted），分子不可得；不得用事件账本代理冒充",
+    "i_computable": false,
+    "i_reason": "事件账本 51 条中 is_innovation_event=1 条，且多无主体自研证据；远低于 I≥50 且不足以构成 I_it",
+    "g_computable": false,
+    "g_reason": "无 lead/follow 事前分组（需 ≥10/≥20 机构），G_U/G_I 不可估；本轮不出任何 delta 数字",
+    "joint_support_testable": false,
+    "min_acceptance_met": false
+  },
+  "min_acceptance": {
+    "lead_gte10_follow_gte20": false,
+    "panel_gte30_orgs": false,
+    "i_gte50": false,
+    "base_late_each_2_observed_quarters": false,
+    "function_denominator_gte3": true,
+    "met": false,
+    "verdict": "descriptive / feasibility_only：F5 在 P1 只能做可行性与口径冻结，不能出 U/I/G 结果"
+  },
+  "estimates": {
+    "U_it": null,
+    "I_it": null,
+    "G_U": null,
+    "G_I": null,
+    "Delta_G_U": null,
+    "Delta_G_I": null,
+    "reason_null": "U 缺证据层（has_evidence/U_component 全 null）、I 有效事件≈0、G 缺 lead/follow 分组；按 Lead 口径不硬跑、不出数字"
+  },
+  "deg_rules_triggered": [
+    {
+      "rule": "DG-F5-1",
+      "trigger": "2024H1 可辨机构：智能采编 4、媒资管理 19（<30）",
+      "action": "core set 收缩为 {技术运维,内容供给,培训}",
+      "triggered": true
+    },
+    {
+      "rule": "DG-F5-3",
+      "trigger": "lead<10 且 follow<20（pilot 仅 6 主体）",
+      "action": "降为描述性；本轮进一步降为可行性判定",
+      "triggered": true
+    },
+    {
+      "rule": "DG-F5-2",
+      "trigger": "覆盖漂移 + 固定面板要求",
+      "action": "主分析限 eligible_org_panel（2024H1 有稿 109 家）",
+      "triggered": false
+    }
+  ],
+  "competing_explanations_status": {
+    "CE-F5-1 覆盖漂移": "reported（固定面板 109 家；本轮只做结构检查）",
+    "CE-F5-2 功能集选择": "reported（先定 core set 再看结果，DG-F5-1 由 T0.8 外部判读触发，非结果驱动）",
+    "CE-F5-3 规模效应": "not_testable（无机构规模/预算变量）",
+    "CE-F5-4 事件可得性": "reported（I 只能来自抽取事件，pilot 覆盖 63/293=21.5%）",
+    "CE-F5-5 自述偏差": "not_testable"
+  },
+  "limitations": [
+    "U 的分子需 corpus-wide 证据层（T0.9+），本轮 org_function_period 的 has_evidence 全 null。",
+    "I_it 需要按 capability_measures 逐条判读，现有 51 条账本只有 1 条 original_innovation。",
+    "58 个主体中仅 6 个有 pilot 事件映射；org_observed_quarter 有 2,460 行缺失。",
+    "功能归属目前靠关键词优先序，语义归属需三 Agent 复核（G2 阳性一致率 ≥80%）。"
+  ],
+  "cannot_enter_paper": [
+    "U_it / I_it / G_U / G_I / ΔG 及任何区间（均未估）。",
+    "『功能覆盖追赶/趋同/分化』类结论（无结果）。",
+    "把 5 个功能的可辨机构数当作功能采用率（那是判读样本内的计数，不是总体比例）。"
+  ],
+  "next_steps_preconditions": [
+    "T0.9+ 抽取 corpus-wide 部署/运行证据，写入 org_function_period.has_evidence/evidence_count。",
+    "按 capability_measures 重建 I 事件（自研/独立开发/软著 + 主体证据 + 90 天去重）。",
+    "lead/follow 事前分组（行政位置或 2024H1 能力分位）在 G1 前冻结切点，不得用期末结果定义。"
+  ],
+  "rows": [
+    {
+      "event_id": "P58-1451249-E1",
+      "project_id": "P58",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-12-09",
+      "quarter": "2024Q4",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P36-1951561-E1",
+      "project_id": "P36",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-09-02",
+      "quarter": "2024Q3",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P36-1952576-E1",
+      "project_id": "P36",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-09-06",
+      "quarter": "2024Q3",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P58-1981559-E1",
+      "project_id": "P58",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2025-01-18",
+      "quarter": "2025Q1",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P35-352921-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-11-08",
+      "quarter": "2024Q4",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P35-353042-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-11-08",
+      "quarter": "2024Q4",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P35-372929-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-03-30",
+      "quarter": "2024Q1",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P35-372929-E2",
+      "project_id": "P35",
+      "event_type": "deployed",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2023-03-01",
+      "quarter": "2023Q1",
+      "function_assigned": "F_OPS",
+      "candidate_functions": [
+        "F_OPS"
+      ],
+      "hit_rule_class": "动宾/系统"
+    },
+    {
+      "event_id": "P35-493195-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-09-02",
+      "quarter": "2024Q3",
+      "function_assigned": "F_CONTENT",
+      "candidate_functions": [
+        "F_CONTENT"
+      ],
+      "hit_rule_class": "动宾结构"
+    },
+    {
+      "event_id": "P35-493195-E2",
+      "project_id": "P35",
+      "event_type": "deployed",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2023-03-01",
+      "quarter": "2023Q1",
+      "function_assigned": "F_OPS",
+      "candidate_functions": [
+        "F_OPS"
+      ],
+      "hit_rule_class": "动宾/系统"
+    },
+    {
+      "event_id": "P35-528045-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-11-08",
+      "quarter": "2024Q4",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P35-536833-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-11-29",
+      "quarter": "2024Q4",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P26-311836-E1",
+      "project_id": "P26",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-09-02",
+      "quarter": "2024Q3",
+      "function_assigned": "F_CONTENT",
+      "candidate_functions": [
+        "F_CONTENT"
+      ],
+      "hit_rule_class": "动宾结构"
+    },
+    {
+      "event_id": "P26-311836-E2",
+      "project_id": "P26",
+      "event_type": "learning",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-09-02",
+      "quarter": "2024Q3",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P26-330167-E1",
+      "project_id": "P26",
+      "event_type": "learning",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-11-05",
+      "quarter": "2024Q4",
+      "function_assigned": "F_CONTENT",
+      "candidate_functions": [
+        "F_CONTENT"
+      ],
+      "hit_rule_class": "动宾结构"
+    },
+    {
+      "event_id": "P02-359631-E1",
+      "project_id": "P02",
+      "event_type": "deployed",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2024-03-01",
+      "quarter": "2024Q1",
+      "function_assigned": "F_OPS",
+      "candidate_functions": [
+        "F_OPS"
+      ],
+      "hit_rule_class": "动宾/系统"
+    },
+    {
+      "event_id": "P02-359631-E2",
+      "project_id": "P02",
+      "event_type": "operating",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2024-02-01",
+      "quarter": "2024Q1",
+      "function_assigned": "F_CONTENT",
+      "candidate_functions": [
+        "F_CONTENT"
+      ],
+      "hit_rule_class": "动宾结构"
+    },
+    {
+      "event_id": "P02-377675-E1",
+      "project_id": "P02",
+      "event_type": "deployed",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2024-03-01",
+      "quarter": "2024Q1",
+      "function_assigned": "F_OPS",
+      "candidate_functions": [
+        "F_OPS"
+      ],
+      "hit_rule_class": "动宾/系统"
+    },
+    {
+      "event_id": "P02-377675-E2",
+      "project_id": "P02",
+      "event_type": "operating",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2024-02-01",
+      "quarter": "2024Q1",
+      "function_assigned": "F_CONTENT",
+      "candidate_functions": [
+        "F_CONTENT"
+      ],
+      "hit_rule_class": "动宾结构"
+    },
+    {
+      "event_id": "P35-525501-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-11-08",
+      "quarter": "2024Q4",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P35-525501-E2",
+      "project_id": "P35",
+      "event_type": "deployed",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2023-03-01",
+      "quarter": "2023Q1",
+      "function_assigned": "F_OPS",
+      "candidate_functions": [
+        "F_OPS"
+      ],
+      "hit_rule_class": "动宾/系统"
+    },
+    {
+      "event_id": "P35-352985-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-11-08",
+      "quarter": "2024Q4",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P35-528075-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-11-08",
+      "quarter": "2024Q4",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P58-1952528-E1",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-09-03",
+      "quarter": "2024Q3",
+      "function_assigned": "F_CONTENT",
+      "candidate_functions": [
+        "F_CONTENT"
+      ],
+      "hit_rule_class": "动宾结构"
+    },
+    {
+      "event_id": "P58-1981566-E1",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2025-01-18",
+      "quarter": "2025Q1",
+      "function_assigned": "F_EDIT",
+      "candidate_functions": [
+        "F_EDIT"
+      ],
+      "hit_rule_class": "系统/产品名"
+    },
+    {
+      "event_id": "P58-1981566-E2",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2025-01-18",
+      "quarter": "2025Q1",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P58-1981566-E3",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2025-01-18",
+      "quarter": "2025Q1",
+      "function_assigned": "F_OPS",
+      "candidate_functions": [
+        "F_OPS"
+      ],
+      "hit_rule_class": "动宾/系统"
+    },
+    {
+      "event_id": "P58-1461514-E1",
+      "project_id": "P58",
+      "event_type": "operating",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2025-02-19",
+      "quarter": "2025Q1",
+      "function_assigned": "F_OPS",
+      "candidate_functions": [
+        "F_OPS"
+      ],
+      "hit_rule_class": "动宾/系统"
+    },
+    {
+      "event_id": "P58-1461514-E2",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2025-02-19",
+      "quarter": "2025Q1",
+      "function_assigned": "ambiguous",
+      "candidate_functions": [
+        "F_EDIT",
+        "F_OPS"
+      ],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P36-1952632-E1",
+      "project_id": "P36",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-09-06",
+      "quarter": "2024Q3",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P02-238851-E1",
+      "project_id": "P02",
+      "event_type": "deployed",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2024-03-01",
+      "quarter": "2024Q1",
+      "function_assigned": "F_OPS",
+      "candidate_functions": [
+        "F_OPS"
+      ],
+      "hit_rule_class": "动宾/系统"
+    },
+    {
+      "event_id": "P26-298117-E1",
+      "project_id": "P26",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-07-08",
+      "quarter": "2024Q3",
+      "function_assigned": "F_CONTENT",
+      "candidate_functions": [
+        "F_CONTENT"
+      ],
+      "hit_rule_class": "动宾结构"
+    },
+    {
+      "event_id": "P26-312266-E1",
+      "project_id": "P26",
+      "event_type": "operating",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2024-09-06",
+      "quarter": "2024Q3",
+      "function_assigned": "F_CONTENT",
+      "candidate_functions": [
+        "F_CONTENT"
+      ],
+      "hit_rule_class": "动宾结构"
+    },
+    {
+      "event_id": "P26-378967-E1",
+      "project_id": "P26",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2025-04-26",
+      "quarter": "2025Q2",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P26-1952533-E1",
+      "project_id": "P26",
+      "event_type": "learning",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-09-02",
+      "quarter": "2024Q3",
+      "function_assigned": "F_CONTENT",
+      "candidate_functions": [
+        "F_CONTENT"
+      ],
+      "hit_rule_class": "动宾结构"
+    },
+    {
+      "event_id": "P35-466529-E1",
+      "project_id": "P35",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-07-08",
+      "quarter": "2024Q3",
+      "function_assigned": "F_CONTENT",
+      "candidate_functions": [
+        "F_CONTENT"
+      ],
+      "hit_rule_class": "动宾结构"
+    },
+    {
+      "event_id": "P35-466529-E2",
+      "project_id": "P35",
+      "event_type": "deployed",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2023-03-01",
+      "quarter": "2023Q1",
+      "function_assigned": "F_OPS",
+      "candidate_functions": [
+        "F_OPS"
+      ],
+      "hit_rule_class": "动宾/系统"
+    },
+    {
+      "event_id": "P36-1941727-E1",
+      "project_id": "P36",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-07-01",
+      "quarter": "2024Q3",
+      "function_assigned": "F_CONTENT",
+      "candidate_functions": [
+        "F_CONTENT"
+      ],
+      "hit_rule_class": "动宾结构"
+    },
+    {
+      "event_id": "P36-1941727-E2",
+      "project_id": "P36",
+      "event_type": "onward_supply",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-07-06",
+      "quarter": "2024Q3",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P58-750230-E1",
+      "project_id": "P58",
+      "event_type": "signed",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-11-20",
+      "quarter": "2024Q4",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P58-1447872-E1",
+      "project_id": "P58",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-11-01",
+      "quarter": "2024Q4",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P58-1447872-E2",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2024-11-09",
+      "quarter": "2024Q4",
+      "function_assigned": "F_CONTENT",
+      "candidate_functions": [
+        "F_CONTENT"
+      ],
+      "hit_rule_class": "动宾结构"
+    },
+    {
+      "event_id": "P58-1981492-E1",
+      "project_id": "P58",
+      "event_type": "publicity",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2025-01-18",
+      "quarter": "2025Q1",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P58-1981492-E2",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2025-01-18",
+      "quarter": "2025Q1",
+      "function_assigned": "F_EDIT",
+      "candidate_functions": [
+        "F_EDIT"
+      ],
+      "hit_rule_class": "系统/产品名"
+    },
+    {
+      "event_id": "P58-1981492-E3",
+      "project_id": "P58",
+      "event_type": "signed",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2025-01-18",
+      "quarter": "2025Q1",
+      "function_assigned": "F_OPS",
+      "candidate_functions": [
+        "F_OPS"
+      ],
+      "hit_rule_class": "动宾/系统"
+    },
+    {
+      "event_id": "P58-1981492-E4",
+      "project_id": "P58",
+      "event_type": "signed",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2025-01-18",
+      "quarter": "2025Q1",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P58-2002136-E1",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2023-01-18",
+      "quarter": "2023Q1",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P58-2002136-E2",
+      "project_id": "P58",
+      "event_type": "deployed",
+      "is_capability_event": true,
+      "is_innovation_event": false,
+      "date": "2025-01-19",
+      "quarter": "2025Q1",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P58-2002136-E3",
+      "project_id": "P58",
+      "event_type": "original_innovation",
+      "is_capability_event": true,
+      "is_innovation_event": true,
+      "date": "2023-09-01",
+      "quarter": "2023Q3",
+      "function_assigned": "ambiguous",
+      "candidate_functions": [
+        "F_EDIT",
+        "F_OPS"
+      ],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P58-2002136-E4",
+      "project_id": "P58",
+      "event_type": "signed",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2025-01-19",
+      "quarter": "2025Q1",
+      "function_assigned": "unknown",
+      "candidate_functions": [],
+      "hit_rule_class": null
+    },
+    {
+      "event_id": "P58-2002136-E5",
+      "project_id": "P58",
+      "event_type": "onward_supply",
+      "is_capability_event": false,
+      "is_innovation_event": false,
+      "date": "2025-01-19",
+      "quarter": "2025Q1",
+      "function_assigned": "F_OPS",
+      "candidate_functions": [
+        "F_OPS"
+      ],
+      "hit_rule_class": "动宾/系统"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "generated_at": "2026-11-24T12:09:24+00:00",
+  "spec_version": "v1.1",
+  "extract_dir": "C:\\Users\\13067\\Desktop\\论文\\主流媒体系统性变革\\正式研究\\outputs\\extract",
+  "pool": {
+    "n_docs": 614,
+    "with_body_excerpt": 614,
+    "n_truncated": 37,
+    "by_source": {
+      "p2_pool": 551,
+      "pilot_shards": 63
+    }
+  },
+  "events": {
+    "shards_found": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "shards": {
+      "shard1": {
+        "file": "events_shard1.jsonl",
+        "schema_version": "v1.1",
+        "n_rows": 37,
+        "bad_lines": [],
+        "n_bad_lines": 0,
+        "used": true,
+        "n_events": 37
+      },
+      "shard2": {
+        "file": "events_shard2.jsonl",
+        "schema_version": "v1.1",
+        "n_rows": 31,
+        "bad_lines": [],
+        "n_bad_lines": 0,
+        "used": true,
+        "n_events": 31
+      },
+      "shard3": {
+        "file": "events_shard3.jsonl",
+        "schema_version": "v1.1",
+        "n_rows": 25,
+        "bad_lines": [],
+        "n_bad_lines": 0,
+        "used": true,
+        "n_events": 25
+      },
+      "shard4": {
+        "file": "events_shard4.jsonl",
+        "schema_version": "v1.1",
+        "n_rows": 15,
+        "bad_lines": [],
+        "n_bad_lines": 0,
+        "used": true,
+        "n_events": 15
+      },
+      "shard5": {
+        "file": "events_shard5.jsonl",
+        "schema_version": "v1.1",
+        "n_rows": 23,
+        "bad_lines": [],
+        "n_bad_lines": 0,
+        "used": true,
+        "n_events": 23
+      },
+      "shard6": {
+        "file": "events_shard6.jsonl",
+        "schema_version": "v1.1",
+        "n_rows": 31,
+        "bad_lines": [],
+        "n_bad_lines": 0,
+        "used": true,
+        "n_events": 31
+      }
+    },
+    "skipped_files": [],
+    "n_rows_total": 162,
+    "n_events_in_ledger": 162,
+    "n_recite_failures": 0,
+    "n_duplicate_event_id": 0,
+    "citation_hit_rate": 1.0,
+    "match_basis_counts": {
+      "excerpt": 161,
+      "fulltext": 1
+    }
+  },
+  "doc_level": {
+    "shards_found": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "shards": {
+      "shard1": {
+        "file": "doc_level_shard1.jsonl",
+        "n_rows": 101,
+        "n_bad_lines": 0,
+        "schema_version": "v1.1",
+        "used": true
+      },
+      "shard2": {
+        "file": "doc_level_shard2.jsonl",
+        "n_rows": 102,
+        "n_bad_lines": 0,
+        "schema_version": "v1.1",
+        "used": true
+      },
+      "shard3": {
+        "file": "doc_level_shard3.jsonl",
+        "n_rows": 103,
+        "n_bad_lines": 0,
+        "schema_version": "v1.1",
+        "used": true
+      },
+      "shard4": {
+        "file": "doc_level_shard4.jsonl",
+        "n_rows": 103,
+        "n_bad_lines": 0,
+        "schema_version": "v1.1",
+        "used": true
+      },
+      "shard5": {
+        "file": "doc_level_shard5.jsonl",
+        "n_rows": 102,
+        "n_bad_lines": 0,
+        "schema_version": "v1.1",
+        "used": true
+      },
+      "shard6": {
+        "file": "doc_level_shard6.jsonl",
+        "n_rows": 103,
+        "n_bad_lines": 0,
+        "schema_version": "v1.1",
+        "used": true
+      }
+    },
+    "n_doc_rows": 614,
+    "n_unique_docs": 614,
+    "n_event_docs_without_doc_level": 0,
+    "n_doc_level_without_event": 522,
+    "n_events_count_mismatch": 0,
+    "by_doc_relevance": {
+      "false_positive": 393,
+      "about_project": 123,
+      "mention_only": 59,
+      "partial": 39
+    }
+  },
+  "dedupe": {
+    "note": "部署类事件按 fact_key 去重后计数；原始行数保留以便审计，不得直接当独立采用数。",
+    "adoption_rows_raw": 21,
+    "adoption_facts_dedup": 19,
+    "adoption_rows_within_facts": 22,
+    "by_event_type_rows": {
+      "publicity": 98,
+      "deployed": 13,
+      "signed": 13,
+      "onward_supply": 9,
+      "operating": 8,
+      "product_launch": 7,
+      "original_innovation": 7,
+      "institutional_establishment": 4,
+      "learning": 2,
+      "intent": 1
+    },
+    "by_event_type_facts": {
+      "publicity": 84,
+      "deployed": 11,
+      "onward_supply": 8,
+      "operating": 8,
+      "product_launch": 7,
+      "original_innovation": 5,
+      "signed": 4,
+      "institutional_establishment": 4,
+      "learning": 2,
+      "intent": 1
+    },
+    "n_facts": 134,
+    "n_rows": 162
+  },
+  "reception": {
+    "by_class": {
+      "self": 135,
+      "named": 16,
+      "collective": 10,
+      "unknown": 1
+    },
+    "by_class_x_type": [
+      {
+        "reception_class": "collective",
+        "event_type": "onward_supply",
+        "n": 8
+      },
+      {
+        "reception_class": "collective",
+        "event_type": "operating",
+        "n": 2
+      },
+      {
+        "reception_class": "named",
+        "event_type": "deployed",
+        "n": 1
+      },
+      {
+        "reception_class": "named",
+        "event_type": "learning",
+        "n": 2
+      },
+      {
+        "reception_class": "named",
+        "event_type": "onward_supply",
+        "n": 1
+      },
+      {
+        "reception_class": "named",
+        "event_type": "signed",
+        "n": 12
+      },
+      {
+        "reception_class": "self",
+        "event_type": "deployed",
+        "n": 12
+      },
+      {
+        "reception_class": "self",
+        "event_type": "institutional_establishment",
+        "n": 4
+      },
+      {
+        "reception_class": "self",
+        "event_type": "intent",
+        "n": 1
+      },
+      {
+        "reception_class": "self",
+        "event_type": "operating",
+        "n": 6
+      },
+      {
+        "reception_class": "self",
+        "event_type": "original_innovation",
+        "n": 6
+      },
+      {
+        "reception_class": "self",
+        "event_type": "product_launch",
+        "n": 7
+      },
+      {
+        "reception_class": "self",
+        "event_type": "publicity",
+        "n": 98
+      },
+      {
+        "reception_class": "self",
+        "event_type": "signed",
+        "n": 1
+      },
+      {
+        "reception_class": "unknown",
+        "event_type": "original_innovation",
+        "n": 1
+      }
+    ],
+    "adoption_named_external": 1,
+    "adoption_named_external_facts": 1
+  },
+  "outputs": {
+    "events": "C:\\Users\\13067\\Desktop\\论文\\主流媒体系统性变革\\正式研究\\outputs\\staged\\events.parquet",
+    "doc_level": "C:\\Users\\13067\\Desktop\\论文\\主流媒体系统性变革\\正式研究\\outputs\\staged\\doc_level.parquet",
+    "fact_ledger": "C:\\Users\\13067\\Desktop\\论文\\主流媒体系统性变革\\正式研究\\outputs\\staged\\fact_ledger.parquet",
+    "recite_failures": "C:\\Users\\13067\\Desktop\\论文\\主流媒体系统性变革\\正式研究\\outputs\\validate\\recite_failures.csv"
+  },
+  "source_hashes": {
+    "events_shard1.jsonl": "47c6bff271b9ca72809868f692527118fce3d492df19e85258f2becb164f208a",
+    "events_shard2.jsonl": "2e8420f8b5921f39e12da065f089cb3bc2751084263cf66a5aec19f0fd8ff93c",
+    "events_shard3.jsonl": "23aae2ce34413f52469b689bb69b453165c33770375d0941158e24f23c8aae98",
+    "events_shard4.jsonl": "fb7bea5a6eec914536b68d92e93efac3e0b18cc8b2d07cd9ed006fb46b0a98db",
+    "events_shard5.jsonl": "f3e26a7524dea3eb49996143710fa3c086f5ffbfc9cf9c0c03fe8c6b7e273eeb",
+    "events_shard6.jsonl": "abdeb6ef45222b11ba4445e37b3fc6635032ffa3bdb298a3f4c3d7946cd417d1"
+  },
+  "runtime_seconds": 25.16,
+  "status": "ok"
+}

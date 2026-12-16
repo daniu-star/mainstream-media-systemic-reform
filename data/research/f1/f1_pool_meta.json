@@ -1,0 +1,33 @@
+{
+  "schema": "f1_pool/v1",
+  "n_docs": 162,
+  "n_projects": 26,
+  "chars_total": 450249,
+  "truncated": 9,
+  "relevance": {
+    "about_project": 123,
+    "partial": 39
+  },
+  "definition": "doc_relevance in (about_project, partial); project_id = 该文档事件的项目，否则 projects_mentioned[1]",
+  "shards": {
+    "1": {
+      "docs": 54,
+      "projects": 18,
+      "chars": 155233,
+      "truncated": 3
+    },
+    "2": {
+      "docs": 54,
+      "projects": 19,
+      "chars": 130234,
+      "truncated": 2
+    },
+    "3": {
+      "docs": 54,
+      "projects": 18,
+      "chars": 164782,
+      "truncated": 4
+    }
+  },
+  "note": "9 篇 >9,000 字，需回 documents.parquet 取全文后再编码；body_excerpt=left(body,9000)"
+}

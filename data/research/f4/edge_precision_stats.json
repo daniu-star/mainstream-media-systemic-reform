@@ -1,0 +1,127 @@
+{
+  "sample_size": 100,
+  "correct": 10,
+  "precision_raw": 0.1,
+  "wilson_lo": 0.0552,
+  "wilson_hi": 0.1744,
+  "threshold": 0.85,
+  "meets_threshold": false,
+  "by_provider": [
+    {
+      "provider_key": "bytedance",
+      "n": 25,
+      "correct": 0,
+      "precision": 0.0,
+      "wilson_lo": 0.0,
+      "wilson_hi": 0.1332
+    },
+    {
+      "provider_key": "huawei",
+      "n": 24,
+      "correct": 3,
+      "precision": 0.125,
+      "wilson_lo": 0.0434,
+      "wilson_hi": 0.31
+    },
+    {
+      "provider_key": "tencent",
+      "n": 18,
+      "correct": 3,
+      "precision": 0.1667,
+      "wilson_lo": 0.0584,
+      "wilson_hi": 0.3922
+    },
+    {
+      "provider_key": "alibaba",
+      "n": 13,
+      "correct": 0,
+      "precision": 0.0,
+      "wilson_lo": 0.0,
+      "wilson_hi": 0.2281
+    },
+    {
+      "provider_key": "iflytek",
+      "n": 9,
+      "correct": 0,
+      "precision": 0.0,
+      "wilson_lo": 0.0,
+      "wilson_hi": 0.2992
+    },
+    {
+      "provider_key": "baidu",
+      "n": 7,
+      "correct": 1,
+      "precision": 0.1429,
+      "wilson_lo": 0.0257,
+      "wilson_hi": 0.5131
+    },
+    {
+      "provider_key": "chuanbo",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson_lo": 0.4385,
+      "wilson_hi": 1.0
+    },
+    {
+      "provider_key": "h3c",
+      "n": 1,
+      "correct": 0,
+      "precision": 0.0,
+      "wilson_lo": 0.0,
+      "wilson_hi": 0.7935
+    }
+  ],
+  "by_receiver_resolution": [
+    {
+      "receiver_resolution": "publisher_self_reference",
+      "n": 66,
+      "correct": 3,
+      "precision": 0.0455,
+      "wilson_lo": 0.0156,
+      "wilson_hi": 0.1253
+    },
+    {
+      "receiver_resolution": "own_publisher_mentioned",
+      "n": 26,
+      "correct": 6,
+      "precision": 0.2308,
+      "wilson_lo": 0.1103,
+      "wilson_hi": 0.4205
+    },
+    {
+      "receiver_resolution": "single_media_mentioned",
+      "n": 5,
+      "correct": 1,
+      "precision": 0.2,
+      "wilson_lo": 0.0362,
+      "wilson_hi": 0.6245
+    },
+    {
+      "receiver_resolution": "nearest_multi_media",
+      "n": 3,
+      "correct": 0,
+      "precision": 0.0,
+      "wilson_lo": 0.0,
+      "wilson_hi": 0.5615
+    }
+  ],
+  "correct_idx": [
+    16,
+    46,
+    47,
+    48,
+    60,
+    64,
+    68,
+    96,
+    97,
+    98
+  ],
+  "error_families": {
+    "third_party_receiver": "他机构/政府/企业采用被误归到发布媒体",
+    "distribution_channel": "抖音/腾讯视频等渠道分发与账号运营",
+    "generic_phrase": "共建/战略合作等泛词或口号",
+    "old_news_or_listing": "旧事重提、名单/榜单、活动赞助"
+  }
+}

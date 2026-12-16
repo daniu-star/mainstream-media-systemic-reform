@@ -1,0 +1,132 @@
+{
+  "script": "code/registry.py",
+  "script_version": "1.0.0",
+  "run_at": "2026-11-24T17:02:13+08:00",
+  "runtime_seconds": 66.1,
+  "anchor": {
+    "path": "01_数据勘察\\anchor_1951603_body.txt",
+    "publication_id": 1951603,
+    "expected_projects": 60,
+    "parsed_projects": 60
+  },
+  "category_counts": {
+    "内容供给": 21,
+    "传播建设": 17,
+    "运营服务": 12,
+    "数字技术": 7,
+    "体制机制": 3
+  },
+  "category_counts_expected": {
+    "传播建设": 17,
+    "内容供给": 21,
+    "运营服务": 12,
+    "数字技术": 7,
+    "体制机制": 3
+  },
+  "category_match": true,
+  "applicant_media_mapping": {
+    "mapped": 21,
+    "total": 60,
+    "unmapped_projects": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P07",
+      "P08",
+      "P09",
+      "P10",
+      "P11",
+      "P13",
+      "P14",
+      "P15",
+      "P17",
+      "P18",
+      "P21",
+      "P22",
+      "P23",
+      "P24",
+      "P25",
+      "P28",
+      "P30",
+      "P33",
+      "P37",
+      "P38",
+      "P39",
+      "P41",
+      "P44",
+      "P45",
+      "P46",
+      "P49",
+      "P50",
+      "P52",
+      "P53",
+      "P54",
+      "P55",
+      "P56",
+      "P57",
+      "P59",
+      "P60"
+    ],
+    "method_counts": {
+      "NaN": 39,
+      "substring": 20,
+      "fuzzy_core": 1
+    }
+  },
+  "aliases": {
+    "n_aliases": 179,
+    "risk_final_counts": {
+      "low": 139,
+      "medium": 28,
+      "high": 12
+    },
+    "n_shared_aliases": 0,
+    "runtime_seconds": 65.6,
+    "n_alias_rows": 179
+  },
+  "observability_pre": {
+    "低": 30,
+    "高": 16,
+    "中": 14
+  },
+  "outputs": {
+    "projects": "outputs\\staged\\projects.parquet",
+    "aliases": "outputs\\staged\\aliases.parquet",
+    "alias_conflicts": "outputs\\audit\\alias_conflicts.md"
+  },
+  "notes": [
+    "observability 为粗判（全库标题命中的去重稿件数），T0.8 将用 retrieval_log 校准。",
+    "第 44 项原文缺前引号，已补全；类别计数与 01 勘察报告一致（17/21/12/7/3）。",
+    "申报单位到 media_id 的映射仅作辅助（observability 不依赖它）；未映射项多为非媒体申报主体。"
+  ],
+  "peer_cases": {
+    "peer_rows": 98,
+    "lists": 12,
+    "items": 86,
+    "by_recognition": {
+      "confirmed_reported": 44,
+      "unit_only": 42
+    },
+    "by_list_level": {
+      "国家级": 6,
+      "省级": 4,
+      "行业": 2
+    },
+    "by_list_type": {
+      "评选榜单": 3,
+      "优秀案例": 2,
+      "优秀案例库": 2,
+      "典型案例": 2,
+      "创新案例": 2,
+      "示范名单": 1
+    },
+    "anchor_applicant_overlap_items": 0,
+    "outputs": {
+      "peer_cases": "outputs\\staged\\peer_cases.parquet",
+      "peer_cases_md": "outputs\\audit\\peer_cases.md"
+    },
+    "runtime_seconds": 1.0,
+    "script_version": "1.0.0"
+  }
+}

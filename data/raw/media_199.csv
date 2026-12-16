@@ -1,0 +1,200 @@
+﻿media_id,official_name,media_type,level,level_status,region,province,city,supervisor,press_no,inclusion_reason
+m007e3e0c6d25,人民日报,newspaper,central,inferred,national,中央,,,,分层随机抽样：中央新闻单位/单位
+m00e85edf3103,云南日报,newspaper,province,inferred,west,云南,,,,分层随机抽样：地方新闻单位/单位
+m010ea516f027,湛江新闻网,website,city,inferred,south,广东,,,,分层随机抽样：地方新闻网站/网站
+m034b710940d8,浙江网信网,website,province,inferred,east,浙江,,,,分层随机抽样：地方新闻网站/网站
+m03d209d19b4f,承德日报,newspaper,city,inferred,north,河北,,,,分层随机抽样：地方新闻单位/单位
+m08b21ded4826,重庆日报,newspaper,province,inferred,west,重庆,,,,分层随机抽样：地方新闻单位/单位
+m0c2930eb97e2,三峡新闻网,website,city,inferred,central,湖北,,,,分层随机抽样：地方新闻网站/网站
+m0c75020178dd,福建网络广播电视台,broadcast,province,inferred,east,福建,,,,分层随机抽样：地方新闻网站/网站
+m0cctv_central,央视网,broadcast,central,inferred,national,中央,,,,中央级广电补充（D64）：样本原缺中央级广电，按中央-省-市层次补齐
+m0cnr_central,央广网,broadcast,central,inferred,national,中央,,,,中央级广电补充（D64）：样本原缺中央级广电，按中央-省-市层次补齐
+m0cri_central,国际在线,broadcast,central,inferred,national,中央,,,,中央级广电补充（D64）：样本原缺中央级广电，按中央-省-市层次补齐
+m0d5b309b7127,菏泽广电网,broadcast,city,inferred,east,山东,,,,分层随机抽样：地方新闻网站/网站
+m1183c2255d92,经济日报,newspaper,central,inferred,national,中央,,,,分层随机抽样：中央新闻单位/单位
+m11c37d8b66fa,左江日报,newspaper,city,inferred,south,广西,,,,分层随机抽样：地方新闻单位/单位
+m1348ceece1dc,晋中广播电视台视听网,broadcast,city,inferred,north,山西,,,,分层随机抽样：地方新闻网站/网站
+m18a217821e09,西藏日报,newspaper,province,inferred,west,西藏,,,,分层随机抽样：地方新闻单位/单位
+m1beaef45e5fa,安康日报,newspaper,city,inferred,west,陕西,,,,分层随机抽样：地方新闻单位/单位
+m21584240b2f5,河工新闻网,website,city,inferred,north,河北,,,,分层随机抽样：地方新闻网站/网站
+m2b77cd6b267a,甘肃农民网,website,province,inferred,west,甘肃,,,,分层随机抽样：地方新闻网站/网站
+m2dec451deaff,赣南日报,newspaper,city,inferred,east,江西,,,,分层随机抽样：地方新闻单位/单位
+m30d54521f908,福建日报,newspaper,province,inferred,east,福建,,,,分层随机抽样：地方新闻单位/单位
+m31daa54cf43b,株洲日报,newspaper,city,inferred,central,湖南,,,,分层随机抽样：地方新闻单位/单位
+m37532d877545,襄阳网,website,city,inferred,central,湖北,,,,分层随机抽样：地方新闻网站/网站
+m3b6b9af53911,解放日报,newspaper,city,inferred,east,上海,,,,分层随机抽样：地方新闻单位/单位
+m3d00d3a8ea34,晋中日报,newspaper,city,inferred,north,山西,,,,分层随机抽样：地方新闻单位/单位
+m41b2078ea006,陕西农村报,newspaper,province,inferred,west,陕西,,,,分层随机抽样：地方新闻单位/单位
+m45888d3ffc17,云南网,website,province,inferred,west,云南,,,,分层随机抽样：地方新闻网站/网站
+m45940a54ae3b,iChongqing,website,city,inferred,west,重庆,,,,分层随机抽样：地方新闻网站/网站
+m48086272cc54,长江日报,newspaper,city,inferred,central,湖北,,,,分层随机抽样：地方新闻单位/单位
+m49878bd5a536,闽北日报,newspaper,city,inferred,east,福建,,,,分层随机抽样：地方新闻单位/单位
+m4fa55b9b0307,文汇报,newspaper,city,inferred,east,上海,,,,分层随机抽样：地方新闻单位/单位
+m5006eb721faf,甘肃经济网,website,province,inferred,west,甘肃,,,,分层随机抽样：地方新闻网站/网站
+m505fa637d146,许昌网,website,city,inferred,central,河南,,,,分层随机抽样：地方新闻网站/网站
+m52c129c49213,忻州广播电视网,broadcast,city,inferred,north,山西,,,,分层随机抽样：地方新闻网站/网站
+m5349a811107c,广州日报,newspaper,city,inferred,south,广东,,,,分层随机抽样：地方新闻单位/单位
+m573863ff4ead,闽东日报,newspaper,city,inferred,east,福建,,,,分层随机抽样：地方新闻单位/单位
+m58e9dbee7623,四川网络广播电视台,broadcast,province,inferred,west,四川,,,,分层随机抽样：地方新闻网站/网站
+m5c3ecd0de186,广西日报,newspaper,province,inferred,south,广西,,,,分层随机抽样：地方新闻单位/单位
+m5e07b1535329,自贡网,website,city,inferred,west,四川,,,,分层随机抽样：地方新闻网站/网站
+m5e3b05a1869d,阜阳日报,newspaper,city,inferred,east,安徽,,,,分层随机抽样：地方新闻单位/单位
+m60623129cc2b,光明日报,newspaper,central,inferred,national,中央,,,,分层随机抽样：中央新闻单位/单位
+m62ad9a808c22,河北日报,newspaper,province,inferred,north,河北,,,,分层随机抽样：地方新闻单位/单位
+m62ef800af98c,宜昌三峡广播电视台,broadcast,city,inferred,central,湖北,,,,分层随机抽样：地方新闻单位/单位
+m6a8548fc1e47,长沙广播电视网,broadcast,city,inferred,central,湖南,,,,分层随机抽样：地方新闻网站/网站
+m6c1dfc277f6a,湖北日报,newspaper,province,inferred,central,湖北,,,,分层随机抽样：地方新闻单位/单位
+m6ec70b8ed6a8,安徽日报,newspaper,province,inferred,east,安徽,,,,分层随机抽样：地方新闻单位/单位
+m6f45fde47df1,四川日报,newspaper,province,inferred,west,四川,,,,分层随机抽样：地方新闻单位/单位
+m6f921249a3df,河南日报,newspaper,province,inferred,central,河南,,,,分层随机抽样：地方新闻单位/单位
+m774fffdaf60e,凉山新闻网,website,city,inferred,west,四川,,,,分层随机抽样：地方新闻网站/网站
+m775ca6a73dd5,自贡日报,newspaper,city,inferred,west,四川,,,,分层随机抽样：地方新闻单位/单位
+m79a2a59dc420,上海日报,newspaper,province,inferred,east,上海,,,,分层随机抽样：地方新闻单位/单位
+m7bc244d56aae,惠州新闻网,website,city,inferred,south,广东,,,,分层随机抽样：地方新闻网站/网站
+m7f0d17afcf68,吕梁新闻网,website,city,inferred,north,山西,,,,分层随机抽样：地方新闻网站/网站
+m7f4dafcb4f71,黄冈日报,newspaper,city,inferred,central,湖北,,,,分层随机抽样：地方新闻单位/单位
+m8860ad8685e9,新华日报,newspaper,province,verified,east,江苏,,,,分层随机抽样：地方新闻单位/单位
+m88edd4ea59ae,来宾日报,newspaper,city,inferred,south,广西,,,,分层随机抽样：地方新闻单位/单位
+m897472899210,云视网,broadcast,province,verified,west,云南,,,,分层随机抽样：地方新闻网站/网站
+m8bc67a309e76,石家庄新闻网,website,city,inferred,north,河北,,,,分层随机抽样：地方新闻网站/网站
+m8ee23d010617,崇左新闻网,website,city,inferred,south,广西,,,,分层随机抽样：地方新闻网站/网站
+m936d98af4f77,三门峡广播电视台,broadcast,city,inferred,central,河南,,,,分层随机抽样：地方新闻单位/单位
+m9389e5975c61,海南网络广播电视台,broadcast,province,inferred,south,海南,,,,分层随机抽样：地方新闻网站/网站
+m9afdbedcb9fd,内蒙古广播电视台,broadcast,province,inferred,north,内蒙古,,,,分层随机抽样：地方新闻单位/单位
+m9c27c3e25d16,山西云媒体,newspaper,province,inferred,north,山西,,,,分层随机抽样：地方新闻单位/单位
+m9c50156eb98c,尚一网,website,city,inferred,central,湖南,,,,分层随机抽样：地方新闻网站/网站
+m9c5d8bf84732,国际旅游岛商报,newspaper,city,inferred,south,海南,,,,分层随机抽样：地方新闻单位/单位
+m9eb3d70af9a9,天津广播电视台,broadcast,province,inferred,north,天津,,,,分层随机抽样：地方新闻单位/单位
+m9r10-cswbszb-com,城市晚报,newspaper,city,inferred,north,吉林,城市,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-ctnews-com-cn,中国旅游报,newspaper,city,inferred,north,北京,中国旅游报,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-dubao-ztnews-net,昭通日报,newspaper,city,inferred,west,云南,昭通,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-gs-zy-com,张掖日报,newspaper,city,inferred,west,甘肃,张掖,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-hf365-com,合肥日报,newspaper,city,inferred,east,安徽,合肥,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-hnrb-huainannet-com,淮南日报,newspaper,city,inferred,east,安徽,淮南,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-hxsbs-com,华兴时报,newspaper,city,inferred,west,宁夏,华兴,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-jnsb-xhby-net,江南时报,newspaper,city,inferred,east,江苏,江南,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-lasaribao-cn,拉萨晚报,newspaper,city,inferred,west,西藏,拉萨,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-lhrb-com-cn,漯河日报,newspaper,city,inferred,central,河南,漯河,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-newsyc-com,宜春日报,newspaper,city,inferred,central,江西,宜春,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-paper-cnstock-com,上海证券报,newspaper,city,inferred,east,上海,上海证券报,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-paper-dxalrb-org-cn,大兴安岭日报,newspaper,city,inferred,north,黑龙江,大兴安岭,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-paper-zbnews-net,淄博日报,newspaper,city,inferred,east,山东,淄博,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-qjszb-cqqjnews-cn,綦江日报,newspaper,city,inferred,west,重庆,綦江,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-rb-xxrb-com-cn,新乡日报,newspaper,city,inferred,central,河南,新乡,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-sanqin-com,三秦都市报,newspaper,province,inferred,west,陕西,西安,,,扩容补充（newspaper/province，寻源实测可采）
+m9r10-smrb-smnet-com-cn,三明日报,newspaper,city,inferred,east,福建,三明,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-szbk-chuzhou-cn,滁州日报,newspaper,city,inferred,east,安徽,滁州,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-yicai-com,第一财经日报,newspaper,city,inferred,east,上海,第一财经,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r10-ykd-com-cn,营口日报,newspaper,city,inferred,north,辽宁,营口,,,扩容补充（53BK 目录 + TLS 指纹探活，2026-11-19）
+m9r13-gzstv,贵州广播电视台,broadcast,province,inferred,west,贵州,,,,扩容补充（broadcast/province，寻源实测可采）
+m9r13-hebtv,河北网络广播电视台,broadcast,province,inferred,north,河北,,,,扩容补充（broadcast/province，寻源实测可采）
+m9r13b-cztv,中国蓝新闻（浙江广播电视集团）,broadcast,province,inferred,east,浙江,,,,扩容补充（broadcast/province，寻源实测可采）
+m9r13b-dayoo,大洋网,website,city,inferred,south,广东,广州,,,Round13b 补缺（南部/市级）：广州频道 150956_{page}.shtml，49~56 链接/页（去重正文 ~22），p6 起无新增 → max_pages 7，弱回溯
+m9r13b-xiancn,西安新闻网,website,city,inferred,west,陕西,西安,,,Round13b 补缺（西部/市级）：node_51147_{page}.html 分页，23~26 条/页，p10 回溯至 2026-10-12（41 天，未达 90 天）
+m9r13b-ycwb,金羊网,website,province,inferred,south,广东,,,,Round13b 补缺（南部/省级）：JS 壳站点，render_mode=on 后 n_bd_gz_{page}.htm 每页 40 条、10 页，渲染详情可取 h1/正文/发表时间
+m9r13s-cnhubei,荆楚网,website,province,inferred,central,湖北,,,,扩容补充（website/province，寻源实测可采）
+m9r13s-hangzhou,杭州网,website,city,inferred,east,浙江,浙江,,,扩容补充（website/city，寻源实测可采）
+m9r13s-huanbohai,环渤海新闻网,website,city,inferred,north,河北,河北,,,扩容补充（website/city，寻源实测可采）
+m9r13sw-myrb,绵阳新闻网,website,city,inferred,west,四川,四川,,,扩容补充（website/city，寻源实测可采）
+m9r13sw-scol,四川在线,website,province,inferred,west,四川,,,,扩容补充（website/province，寻源实测可采）
+m9r13sw-sznews,深圳新闻网,website,city,inferred,south,广东,广东,,,扩容补充（website/city，寻源实测可采）
+m9r13sw-zsnews,中山网,website,city,inferred,south,广东,广东,,,扩容补充（website/city，寻源实测可采）
+m9r14-jmnews,江门新闻网,website,city,inferred,south,广东,广东,,,扩容补充（website/city，寻源实测可采）
+m9r14-northnews,正北方网,website,province,inferred,north,内蒙古,,,,扩容补充（website/province，寻源实测可采）
+m9r15-luoyang,洛阳广播电视台,broadcast,city,inferred,central,河南,河南,,,扩容补充（broadcast/city，寻源实测可采）
+m9r15-shiyan,十堰广播电视台,broadcast,city,inferred,central,湖北,湖北,,,扩容补充（broadcast/city，寻源实测可采）
+m9r15-xiaogan,孝感广播电视台,broadcast,city,inferred,central,湖北,湖北,,,扩容补充（broadcast/city，寻源实测可采）
+m9r16e-mnw,闽南网,website,city,inferred,east,福建,福建,,,扩容补充（website/city，寻源实测可采）
+m9r16e-qzwb,泉州网,website,city,inferred,east,福建,福建,,,扩容补充（website/city，寻源实测可采）
+m9r16e-sdnews,鲁网,website,province,inferred,east,山东,,,,扩容补充（website/province，寻源实测可采）
+m9r16e-ycnews,盐城新闻网,website,city,inferred,east,江苏,江苏,,,扩容补充（website/city，寻源实测可采）
+m9r16e-zbnews,淄博新闻网,website,city,inferred,east,山东,山东,,,扩容补充（website/city，寻源实测可采）
+m9r16w-cbg,视界网,website,province,inferred,west,重庆,,,,扩容补充（website/province，寻源实测可采）
+m9r16w-sxdaily,群众新闻网,website,province,inferred,west,陕西,,,,扩容补充（website/province，寻源实测可采）
+m9r16w-xjnet,新疆网,website,province,inferred,west,新疆,,,,扩容补充（website/province，寻源实测可采）
+m9r16w-xzxw,西藏新闻网,website,province,inferred,west,西藏,,,,扩容补充（website/province，寻源实测可采）
+m9r16w-yili,伊犁新闻网,website,city,inferred,west,新疆,新疆,,,扩容补充（website/city，寻源实测可采）
+m9r17c-daqing,大庆广播电视台,broadcast,city,inferred,north,黑龙江,黑龙江,,,扩容补充（broadcast/city，寻源实测可采）
+m9r17c-jiaozuo,焦作广播电视台,broadcast,city,inferred,central,河南,河南,,,扩容补充（broadcast/city，寻源实测可采）
+m9r17c-jingzhou,荆州广播电视台,broadcast,city,inferred,central,湖北,湖北,,,扩容补充（broadcast/city，寻源实测可采）
+m9r20-langya,琅琊新闻网,website,city,inferred,east,山东,临沂,,,临沂日报报业集团旗下新闻门户（琅琊网/琅琊新闻网），河北山东两省 blocked 站复探中唯一拿到服务端真分页且正文可提取的网站型媒体；池内山东 21 行只有临沂日报（m9r9_linyi_ribao），无该网站行。
+m9r21-czgd,沧州广播电视台,broadcast,city,inferred,north,河北,沧州,,,扩容补充（broadcast/city，寻源实测可采）
+m9r22-huangshan,黄山日报,newspaper,city,inferred,east,安徽,黄山,,,扩容补充（newspaper/city，寻源实测可采）
+m9r22-meizhou,湄洲日报,newspaper,city,inferred,east,福建,莆田,,,扩容补充（newspaper/city，寻源实测可采）
+m9r22-nantong,南通日报,newspaper,city,inferred,east,江苏,南通,,,扩容补充（newspaper/city，寻源实测可采）
+m9r22-pingxiang,萍乡日报,newspaper,city,inferred,east,江西,萍乡,,,扩容补充（newspaper/city，寻源实测可采）
+m9r22-wuxi,无锡日报,newspaper,city,inferred,east,江苏,无锡,,,扩容补充（newspaper/city，寻源实测可采）
+m9r22-zhuhai,珠海特区报,newspaper,city,inferred,south,广东,珠海,,,扩容补充（newspaper/city，寻源实测可采）
+m9r23-weinan,渭南日报,newspaper,city,inferred,west,陕西,渭南,,,扩容补充（newspaper/city，寻源实测可采）
+m9r23-xianyang,咸阳日报,newspaper,city,inferred,west,陕西,咸阳,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_beijing-daily,北京日报,newspaper,province,inferred,north,北京,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_bingtuan-daily,兵团日报,newspaper,province,inferred,west,新疆,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_binzhou_ribao,滨州日报,newspaper,city,inferred,east,山东,山东,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_changzhou_ribao,常州日报,newspaper,city,inferred,east,江苏,江苏,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_dahe-daily,大河报,newspaper,province,inferred,central,河南,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_dazhong-daily,大众日报,newspaper,province,inferred,east,山东,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_gansu-daily,甘肃日报,newspaper,province,inferred,west,甘肃,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_hebnews,河北新闻网,website,province,inferred,north,河北,,,,扩容补充（website/province，寻源实测可采）
+m9r9_heilongjiang-daily,黑龙江日报,newspaper,province,inferred,north,黑龙江,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_iqilu,齐鲁网,broadcast,province,inferred,east,山东,,,,扩容补充（broadcast/province，寻源实测可采）
+m9r9_jiangxi-daily,江西日报,newspaper,province,inferred,east,江西,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_jilin-daily,吉林日报,newspaper,province,inferred,north,吉林,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_liaoning-daily,辽宁日报,newspaper,province,inferred,north,辽宁,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_linyi_ribao,临沂日报,newspaper,city,inferred,east,山东,山东,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_liuzhou_ribao,柳州日报,newspaper,city,inferred,south,广西,广西,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_luzhou_ribao,泸州日报,newspaper,city,inferred,west,四川,四川,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_minnan_ribao,闽南日报,newspaper,city,inferred,east,福建,福建,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_ningbo_ribao,宁波日报,newspaper,city,inferred,east,浙江,浙江,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_ningxia-daily,宁夏日报,newspaper,province,inferred,west,宁夏,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_ningxia-fazhibao,宁夏法治报,newspaper,province,inferred,west,宁夏,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_qingdao_ribao,青岛日报,newspaper,city,inferred,east,山东,山东,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_qinghai-daily,青海日报,newspaper,province,inferred,west,青海,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_quanzhou_wanbao,泉州晚报,newspaper,city,inferred,east,福建,福建,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_qujing_ribao,曲靖日报,newspaper,city,inferred,west,云南,云南,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_shaanxi-daily,陕西日报,newspaper,province,inferred,west,陕西,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_shangrao_ribao,上饶日报,newspaper,city,inferred,east,江西,江西,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_shenghuobao,生活报,newspaper,province,inferred,north,黑龙江,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_wuhu_ribao,芜湖日报,newspaper,city,inferred,east,安徽,安徽,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_xinxiaoxibao,新消息报,newspaper,province,inferred,west,宁夏,,,,扩容补充（newspaper/province，寻源实测可采）
+m9r9_yancheng_wanbao,盐城晚报,newspaper,city,inferred,east,江苏,江苏,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_yanfu_dazhongbao,盐阜大众报,newspaper,city,inferred,east,江苏,江苏,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_yantai_ribao,烟台日报,newspaper,city,inferred,east,山东,山东,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_yueyang_ribao,岳阳日报,newspaper,city,inferred,central,湖南,湖南,,,扩容补充（newspaper/city，寻源实测可采）
+m9r9_zaozhuang_ribao,枣庄日报,newspaper,city,inferred,east,山东,山东,,,扩容补充（newspaper/city，寻源实测可采）
+ma3063581e627,襄阳日报,newspaper,city,inferred,central,湖北,,,,分层随机抽样：地方新闻单位/单位
+ma36ed9077dcb,包头日报,newspaper,city,inferred,north,内蒙古,,,,分层随机抽样：地方新闻单位/单位
+ma8fbd00fe4c7,孝感日报,newspaper,city,inferred,central,湖北,,,,分层随机抽样：地方新闻单位/单位
+ma9ea49358bef,安顺日报,newspaper,city,inferred,west,贵州,,,,分层随机抽样：地方新闻单位/单位
+mbae91d5d4696,海峡导报,newspaper,city,inferred,east,福建,,,,分层随机抽样：地方新闻单位/单位
+mbf647df945fc,海峡都市报,newspaper,city,inferred,east,福建,,,,分层随机抽样：地方新闻单位/单位
+mc050fa7e8e0f,湖南日报,newspaper,province,inferred,central,湖南,,,,分层随机抽样：地方新闻单位/单位
+mc1dc0475e579,天津日报,newspaper,province,inferred,north,天津,,,,分层随机抽样：地方新闻单位/单位
+mc43c209a22c9,现代快报网,website,city,inferred,east,江苏,,,,分层随机抽样：地方新闻网站/网站
+mc47d17fb1f62,梅州日报,newspaper,city,inferred,south,广东,,,,分层随机抽样：地方新闻单位/单位
+mc496f0472680,青海新闻网,website,province,inferred,west,青海,,,,分层随机抽样：地方新闻网站/网站
+mc94fec12a347,南国都市报,newspaper,city,inferred,south,海南,,,,分层随机抽样：地方新闻单位/单位
+mca33a1ee071f,汉江网,website,city,inferred,central,湖北,,,,分层随机抽样：地方新闻网站/网站
+mcb7949d71858,濮阳网,website,city,inferred,central,河南,,,,分层随机抽样：地方新闻网站/网站
+mceb5e21fa08f,南方日报,newspaper,city,inferred,south,广东,,,,分层随机抽样：地方新闻单位/单位
+mcf6c12da18f4,哈尔滨新闻网,website,city,inferred,north,黑龙江,,,,分层随机抽样：地方新闻网站/网站
+md7d9c857f1ca,巴中传媒网,website,city,inferred,west,四川,,,,分层随机抽样：地方新闻网站/网站
+md92865acd59a,南方科技报,newspaper,city,inferred,south,广西,,,,分层随机抽样：地方新闻单位/单位
+mda682b0791eb,和合承德网,website,city,inferred,north,河北,,,,分层随机抽样：地方新闻网站/网站
+mdcc43cebcd69,海南日报,newspaper,province,inferred,south,海南,,,,分层随机抽样：地方新闻单位/单位
+mddbdb8279f07,中国青年报,newspaper,central,inferred,national,中央,,,,分层随机抽样：中央新闻单位/单位
+mde7af590a99a,南方英文网,website,city,inferred,south,广东,,,,分层随机抽样：地方新闻网站/网站
+me0801758ebe1,长春广播电视台,broadcast,city,inferred,north,吉林,,,,分层随机抽样：地方新闻单位/单位
+me0cc00bab3e8,镇江日报,newspaper,city,inferred,east,江苏,,,,分层随机抽样：地方新闻单位/单位
+me113214d5a36,北京日报,newspaper,province,inferred,north,北京,,,,分层随机抽样：地方新闻单位/单位
+me28c75277c5d,茂名网,website,city,inferred,south,广东,,,,分层随机抽样：地方新闻网站/网站
+me692293ecf9c,文山发布网,website,city,inferred,west,云南,,,,分层随机抽样：地方新闻网站/网站
+mecc6b4104487,贺州新闻网,website,city,inferred,south,广西,,,,分层随机抽样：地方新闻网站/网站
+meeaf54bac02a,鹤壁网,website,city,inferred,central,河南,,,,分层随机抽样：地方新闻网站/网站
+mf03b2d44745d,贵州日报,newspaper,province,inferred,west,贵州,,,,分层随机抽样：地方新闻单位/单位
+mf372c42dc0d2,安徽网,website,province,inferred,east,安徽,,,,分层随机抽样：地方新闻网站/网站
+mf6b0d52d0054,南方农村报网站,website,city,inferred,south,广东,,,,分层随机抽样：地方新闻网站/网站
+mf73355aafb9e,河北法制网,website,province,inferred,north,河北,,,,分层随机抽样：地方新闻网站/网站
+mf7e23e6f0707,佛山电视台,broadcast,city,inferred,south,广东,,,,分层随机抽样：地方新闻单位/单位
+mf96ade32d528,浙江日报,newspaper,province,inferred,east,浙江,,,,分层随机抽样：地方新闻单位/单位
+mfafc732b425a,山西日报,newspaper,province,inferred,north,山西,,,,分层随机抽样：地方新闻单位/单位
+mfdaa0b0b418b,鹤壁新闻网,website,city,inferred,central,河南,,,,分层随机抽样：地方新闻网站/网站

@@ -1,6 +1,6 @@
 # 数据字典
 
-本字典描述仓库中主要数据集的文件位置、粒度、字段与取值。完整文件清单（363 个文件、逐文件 SHA-256、行数/列数）见 [`../metadata/file_inventory.tsv`](../metadata/file_inventory.tsv) 与 [`../metadata/manifest.json`](../metadata/manifest.json)。
+本字典描述仓库中主要数据集的文件位置、粒度、字段与取值。完整文件清单（382 个文件、逐文件 SHA-256、行数/列数）见 [`../metadata/file_inventory.tsv`](../metadata/file_inventory.tsv) 与 [`../metadata/manifest.json`](../metadata/manifest.json)。
 
 约定：所有 CSV 为 UTF-8（带 BOM），所有 Parquet 为 ZSTD 压缩；日期为 `YYYY-MM-DD` 字符串或日期类型；缺失一律为空 / null，**不以 0 代替未知**。
 

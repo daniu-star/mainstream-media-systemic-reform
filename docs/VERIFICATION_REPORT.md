@@ -84,7 +84,7 @@
 
 ## 6. 仓库文件核验
 
-`metadata/manifest.json` 记录全部 **363 个文件**（273,462,261 字节 = 260.8 MiB）的路径、字节数、SHA-256 与行列数；`metadata/SHA256SUMS` 为 `sha256sum -c` 兼容格式。任何人可运行：
+`metadata/manifest.json` 记录全部 **382 个文件**（273,561,709 字节 = 260.9 MiB）的路径、字节数、SHA-256 与行列数；`metadata/SHA256SUMS` 为 `sha256sum -c` 兼容格式。任何人可运行：
 
 ```bash
 python tools/verify_repo.py        # 校验大小、SHA-256 与 parquet 行数
@@ -111,7 +111,7 @@ Release `v1.0-fulltext` 的每个资产均附 `.sha256` 与还原说明，原始
 
 - 全库 2,220,249 条记录在索引、正文、统计三路一致；筛选 6,716 条在 CSV、parquet、全库正文、哈希四路一致；
 - 研究派生表的行数、事件构成、引证偏移、账本与全文对账全部通过（mismatch 0，problems 0）；
-- 仓库 363 个文件全部登记哈希，可用 `tools/verify_repo.py` 复核；
+- 仓库 382 个文件全部登记哈希，可用 `tools/verify_repo.py` 复核；
 - 两处源文件缺陷已修正或披露，未发现数据丢失、截断或不可解释的数值漂移。
 
 综上，本数据集达到公开与复用的完整性要求。若复核发现新问题，请在 Issues 反馈，我们将在下一版本修正并记录。

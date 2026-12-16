@@ -105,7 +105,7 @@ python tools/restore_fulltext.py --parts-dir release_parts --out articles_full.p
 - 6,716 条筛选记录的 `body_text` 重算 SHA-256 与 `content_sha256_full` 全部一致（6,716/6,716），且全部存在于 `articles_full.parquet`；
 - `documents.parquet` 2,220,249 行，ID 集合与 `articles_full.parquet` 完全一致；
 - 研究表行数与账本一致：events 162、doc_level 614、fact_ledger 134、projects 60、aliases 179、peer_cases 98、retrieval_log_v2 4,059、near_dup_clusters 6,716、receiver_org_map 50、p2_pool 614、机构季度面板 2,124 格；
-- 仓库内 363 个文件的 SHA-256 记录在 `metadata/SHA256SUMS`，可用 `tools/verify_repo.py` 一键复核。
+- 仓库内 382 个文件的 SHA-256 记录在 `metadata/SHA256SUMS`，可用 `tools/verify_repo.py` 一键复核。
 
 ## 七、已知缺陷与使用限制
 
@@ -128,4 +128,4 @@ python tools/restore_fulltext.py --parts-dir release_parts --out articles_full.p
 
 数据问题、勘误或权利主张请通过 GitHub Issues 联系；如权利人对某条内容提出异议，我们将在核实后从仓库与 Release 中移除相应记录，并在 `CHANGELOG.md` 记录。
 
-**版本**：v1.0（2026-12-16）。仓库文件 363 个、260.8 MiB；Release `v1.0-fulltext` 资产见 [Release 页](https://github.com/daniu-star/mainstream-media-systemic-reform/releases/tag/v1.0-fulltext)。
+**版本**：v1.0（2026-12-16）。仓库文件 382 个、260.9 MiB；Release `v1.0-fulltext` 资产见 [Release 页](https://github.com/daniu-star/mainstream-media-systemic-reform/releases/tag/v1.0-fulltext)。

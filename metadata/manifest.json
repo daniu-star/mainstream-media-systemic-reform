@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T16:48:48+0800",
+ "generated_at": "2026-12-16T17:00:03+0800",
  "repo_files": 382,
- "repo_bytes": 273561709,
+ "repo_bytes": 273562191,
  "repo_mib": 260.9,
  "files": [
   {
@@ -43,7 +43,7 @@
   {
    "path": "README.md",
    "bytes": 12832,
-   "sha256": "f8273a8493fb648c4cbd7fba86610e9be5335439ca89040f849346357e082cd5",
+   "sha256": "fc0d4b570cbfa5f053c5112635e408c60cc461880d9cf7669fc245568c58f378",
    "description": "数据仓库总说明"
   },
   {
@@ -528,8 +528,8 @@
   },
   {
    "path": "data/fulltext/README.md",
-   "bytes": 3565,
-   "sha256": "f62a4419f50c1273872763a6a36f06bd1fc7dc783c30a1d7128f6297d38bb841",
+   "bytes": 3723,
+   "sha256": "793565dc47645d22e347a49015540fbf1e3668c2736372cf7d3c8f1f4a8598a2",
    "description": "全库 222 万篇正文（Release 资产）说明与还原方法"
   },
   {
@@ -3458,14 +3458,14 @@
   },
   {
    "path": "docs/DATA_AVAILABILITY.md",
-   "bytes": 4863,
-   "sha256": "45870cefe893338b2a527f35611c7311b08a170956b91767bd8004db3406ebaf",
+   "bytes": 4892,
+   "sha256": "d6094441cbe1b9a489df982e1469ef170c08ea5631faa8ab85b63606acb77623",
    "description": "数据可得性声明：仓库内容、Release 内容、范围与约束"
   },
   {
    "path": "docs/DATA_DICTIONARY.md",
    "bytes": 19906,
-   "sha256": "22274db91dd2b971081c08cf8c917afd5caea0db32a922ba3da8403b08e71949",
+   "sha256": "8a912213965d7ff0e2c275681250422a9b17a82edefb9068722485de71fbcc59",
    "description": "数据字典：文件、字段、类型与取值"
   },
   {
@@ -3488,14 +3488,14 @@
   },
   {
    "path": "docs/VERIFICATION_REPORT.md",
-   "bytes": 8366,
-   "sha256": "d991ccdfa8423e7f1d0ffe730f1deb9511e0982d8a62d79645fb7efc54d046ad",
+   "bytes": 8616,
+   "sha256": "ad85e073aeb43048102e486144b337f40bb9cdee178818d237ceb5e06f3782b8",
    "description": "完整性核验报告（行数、主键、哈希、跨表一致性）"
   },
   {
    "path": "tools/restore_fulltext.py",
-   "bytes": 5529,
-   "sha256": "7848624af23c44425d9e6857eb8ee7c97c3b7d3dd7a620632854c57efe488793",
+   "bytes": 5574,
+   "sha256": "3bdb5cff139a0ad9ef0354c5d008c5469ab1ba723f9e9940b0e45601ff44fd95",
    "description": "将 Release 分卷还原为 articles_full.parquet 并校验 SHA-256"
   },
   {

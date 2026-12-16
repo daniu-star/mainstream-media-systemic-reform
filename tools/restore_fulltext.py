@@ -53,13 +53,13 @@ ASSETS = {
         "bytes": 3102724893,
         "sha256": "1655a2ee08f89e28c32ffd1ac8d4a4e998cafdeab792859298e55df0c6dc6982",
         "rows": None,
-        "parts": [f"media_crawl_research_2026-11-22.dump.part{i:04d}" for i in range(4)],
+        "parts": ["media_crawl_research_2026-11-22.dump.part0000", "media_crawl_research_2026-11-22.dump.part0001"],
     },
     "media_crawl_2026-11-22.dump": {
         "bytes": 3524423864,
         "sha256": "63f73e16469e04b7e0340b746a2f1cc260f3696b747a802f37d10139b8c9bddf",
         "rows": None,
-        "parts": [f"media_crawl_2026-11-22.dump.part{i:04d}" for i in range(5)],
+        "parts": ["media_crawl_2026-11-22.dump.part0000", "media_crawl_2026-11-22.dump.part0001"],
     },
 }
 

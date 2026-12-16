@@ -84,7 +84,7 @@
 
 ## 6. 仓库文件核验
 
-`metadata/manifest.json` 记录全部 **382 个文件**（273,561,709 字节 = 260.9 MiB）的路径、字节数、SHA-256 与行列数；`metadata/SHA256SUMS` 为 `sha256sum -c` 兼容格式。任何人可运行：
+`metadata/manifest.json` 记录全部 **382 个文件**（约 260.9 MiB，逐文件字节数见 `metadata/manifest.json`）的路径、字节数、SHA-256 与行列数；`metadata/SHA256SUMS` 为 `sha256sum -c` 兼容格式。任何人可运行：
 
 ```bash
 python tools/verify_repo.py        # 校验大小、SHA-256 与 parquet 行数
@@ -96,7 +96,7 @@ sha256sum -c metadata/SHA256SUMS   # 注意需在仓库根目录执行
 
 ## 7. Release 资产核验
 
-Release `v1.0-fulltext` 的每个资产均附 `.sha256` 与还原说明，原始文件哈希：
+Release `v1.0-fulltext` 的资产以分卷发布，整文件哈希如下（分卷哈希见 `metadata/release_manifest.json` 与本报告第 6 节清单）：
 
 | 资产 | 字节数 | SHA-256 |
 |---|---|---|
@@ -105,7 +105,7 @@ Release `v1.0-fulltext` 的每个资产均附 `.sha256` 与还原说明，原始
 | `media_crawl_research_2026-11-22.dump` | 3,102,724,893 | `1655a2ee08f89e28c32ffd1ac8d4a4e998cafdeab792859298e55df0c6dc6982` |
 | `media_crawl_2026-11-22.dump` | 3,524,423,864 | `63f73e16469e04b7e0340b746a2f1cc260f3696b747a802f37d10139b8c9bddf` |
 
-分卷资产的还原方式：`python tools/restore_fulltext.py --parts-dir release_parts --out articles_full.parquet`，脚本按顺序拼接分卷、还原为完整文件并核对上表 SHA-256 与 2,220,249 行。
+分卷规则：`articles_full.parquet` 每卷 850,000,000 B（3 卷），两个 `.dump` 每卷 1,800,000,000 B（各 2 卷）。还原方式：`python tools/restore_fulltext.py --parts-dir release_parts --out articles_full.parquet`，脚本按顺序拼接分卷、还原为完整文件并核对上表 SHA-256 与 2,220,249 行；`--asset <名称>` 可还原其他资产。
 
 ## 8. 核验结论
 

@@ -25,7 +25,7 @@
 | 研究库转储 `media_crawl_research_2026-11-22.dump` | **Release `v1.0-fulltext`**（4 分卷） | 2,959 MiB | `pg_dump -Fc` |
 | 采集系统库转储 `media_crawl_2026-11-22.dump` | **Release `v1.0-fulltext`**（5 分卷） | 3,361 MiB | `pg_dump -Fc`，含 `crawl_task` 等 25 张表 |
 
-**仓库工作树**：382 个文件、273,561,709 字节（260.9 MiB）；克隆后含 `.git` 历史仍小于 1 GB。
+**仓库工作树**：382 个文件、约 260.9 MiB（逐文件大小见 `metadata/manifest.json`）；克隆后含 `.git` 历史仍小于 1 GB。
 
 ## 3. 为什么全库正文放在 Release
 

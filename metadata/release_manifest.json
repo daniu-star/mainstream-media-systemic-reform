@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-16",
+  "chunk_bytes": 850000000,
+  "assets": [
+    {
+      "name": "articles_full.parquet",
+      "source_path": "C:\\Users\\13067\\Desktop\\论文\\主流媒体系统性变革\\data\\delivery\\20261123_0345\\articles_full.parquet",
+      "source_bytes": 2543965417,
+      "source_sha256": "5e60c3a04ef03b9ed4956262556203bb7d67b8b26e880d0b518ecd2489d5ddea",
+      "parts": [
+        {
+          "file": "articles_full.parquet.part0000",
+          "bytes": 850000000,
+          "sha256": "67a67a4c77d9bea7b4d183c06d61abf12d985433f87419d356eec73e77d268ec"
+        },
+        {
+          "file": "articles_full.parquet.part0001",
+          "bytes": 850000000,
+          "sha256": "da6b7b9f94dd91912574421c37795ea6fcb08088741a00abd75acee255b52edf"
+        },
+        {
+          "file": "articles_full.parquet.part0002",
+          "bytes": 843965417,
+          "sha256": "479280d8f6dc5c27f14dda7c4efb62b6fce7119951964d822f4aa40ad6f7fa3e"
+        }
+      ],
+      "split_verify": "PASS"
+    },
+    {
+      "name": "raw_index.jsonl.gz",
+      "source_path": "C:\\Users\\13067\\Desktop\\论文\\主流媒体系统性变革\\data\\delivery\\20261123_0345\\raw_index.jsonl.gz",
+      "source_bytes": 95524976,
+      "source_sha256": "7de0b61de0612d7001d4b0753b97d143ab3e6108593fc409c01e2edc5e9af29f"
+    },
+    {
+      "name": "media_crawl_research_2026-11-22.dump",
+      "source_path": "C:\\Users\\13067\\Desktop\\论文\\主流媒体系统性变革\\data\\exports\\media_crawl_research_2026-11-22.dump",
+      "source_bytes": 3102724893,
+      "source_sha256": "1655a2ee08f89e28c32ffd1ac8d4a4e998cafdeab792859298e55df0c6dc6982",
+      "parts": [
+        {
+          "file": "media_crawl_research_2026-11-22.dump.part0000",
+          "bytes": 1800000000,
+          "sha256": "57759085525997b5e69b82e5c3aa7dcee4ec87789b71e971d8454640d0a1ef33"
+        },
+        {
+          "file": "media_crawl_research_2026-11-22.dump.part0001",
+          "bytes": 1302724893,
+          "sha256": "0cbea9b235e86f840c66a4e38e2baa5851ce794b379085d8007d9726bb6c6b16"
+        }
+      ],
+      "split_verify": "PASS",
+      "chunk_bytes": 1800000000
+    },
+    {
+      "name": "media_crawl_2026-11-22.dump",
+      "source_path": "C:\\Users\\13067\\Desktop\\论文\\主流媒体系统性变革\\data\\exports\\media_crawl_2026-11-22.dump",
+      "source_bytes": 3524423864,
+      "source_sha256": "63f73e16469e04b7e0340b746a2f1cc260f3696b747a802f37d10139b8c9bddf",
+      "parts": [
+        {
+          "file": "media_crawl_2026-11-22.dump.part0000",
+          "bytes": 1800000000,
+          "sha256": "975c3b526b0211ed273812a0228c4f7bab5b21230bbc6e16720cd2838f017ca1"
+        },
+        {
+          "file": "media_crawl_2026-11-22.dump.part0001",
+          "bytes": 1724423864,
+          "sha256": "81aeec3fd0a2baded4d894e3c6afad2d111e53b4e74ba4e12b6d56e1933d11ac"
+        }
+      ],
+      "split_verify": "PASS",
+      "chunk_bytes": 1800000000
+    }
+  ],
+  "elapsed_seconds": 20.4,
+  "elapsed_seconds_total": 51.3
+}

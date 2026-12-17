@@ -372,12 +372,12 @@ data/research/validate/recite_failures.csv	167	448d40e0d4293a9408a5f6c2955747ed1
 data/research/validate/render_g3_reconcile.py	13431	196e5a5b4e598b5be1268f0f9c11a049e4c2e79214e44364ec959885cd250321			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
 data/research/validate/render_g3_reconcile_v3.py	8881	944154cc14e9435bb74e394754d17fcbd31b5c6f3737015d583487d7d624f0ef			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
 data/research/validate/render_g3_reconcile_v4.py	12323	5a44da39ca093b6736cd89d8119f21e4aba3d96c01b5e4e88ea0461c03fdf0eb			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
-docs/CODEBOOK.md	13184	b449c1862da566c2d12e8fdb69bf8200c27af634ee4421c4a750dca88ed612c9			编码手册：变量、事件类型、知识项、指标与证据等级
-docs/DATA_AVAILABILITY.md	5218	9393c657cf8436fa9a0d37f9efa586c11c69e7bce3218746dfb5a299a899b02f			数据可得性声明：仓库内容、Release 内容、范围与约束
-docs/DATA_DICTIONARY.md	19942	74d8e3780e6f75769dfdb6f167a749669b1633dec6f35dbe9f4fb47282611bef			数据字典：文件、字段、类型与取值
-docs/ETHICS_AND_RIGHTS.md	4110	52bb84f2ed53cf37822ab350662aab5e6c189d48a9fe0fb9e422ce35a0b6b5a5			研究伦理、版权与数据权利说明
-docs/KNOWN_LIMITATIONS.md	8371	db38628fadcbeba94d9d973cd28ebe49630f7c584e69d073a3efef19e6f1c893			已知缺陷、口径差异与使用限制
-docs/REPRODUCIBILITY.md	6683	c3ebf5b5fdc1ebde2916a89aa575a40331e1f32efeef051b8a9a2c213037500f			复现说明：从原始数据到论文数字的流程与命令
-docs/VERIFICATION_REPORT.md	8440	853af1e7c095e2dce2610d09c9a05d5eaa50c0a6d6fdc1054d9d60d32b7d90be			完整性核验报告（行数、主键、哈希、跨表一致性）
+docs/CODEBOOK.md	5987	12e69d2102bf50771983d4c52734425a90c192d2e1de4b0e06bd3f88b046a559			编码手册：变量、事件类型、知识项、指标与证据等级
+docs/DATA_AVAILABILITY.md	2766	9d7eab8ae29f7ee29a9f963d480f2eb005079c7a382c31a6f360a1067c212be4			数据可得性声明：仓库内容、Release 内容、范围与约束
+docs/DATA_DICTIONARY.md	17418	d8dc5a7a362d8d68b3d744badf979974c23a843aa8ee07484c2fa61bd8351c33			数据字典：文件、字段、类型与取值
+docs/ETHICS_AND_RIGHTS.md	2337	2903f8b16704e61fa373921642ef6f51eb222cefac615419e81d4a53ec915e0f			研究伦理、版权与数据权利说明
+docs/KNOWN_LIMITATIONS.md	4690	073b38f4f7c1c451cf0961b9c217b4bdb14c919123dc1fe52b53c44d5c4cae78			已知缺陷、口径差异与使用限制
+docs/REPRODUCIBILITY.md	3990	3bf2b58b7c93e9619e2d143890d41fba4be934be266e5057902b7feb97c20c6d			复现说明：从原始数据到论文数字的流程与命令
+docs/VERIFICATION_REPORT.md	4657	58cb0add22b2f5507dafaac76a6ff286adb81371b1da61b83522db284aa8df9a			完整性核验报告（行数、主键、哈希、跨表一致性）
 tools/restore_fulltext.py	4882	8aa80da0565edd2a456a790703aecdf7768ecdaa0cce753160d3320272bde334			将 Release 分卷还原为 articles_full.parquet 并校验 SHA-256
 tools/verify_repo.py	2541	dea0f79006c052e2a2e05406a888e828bb736819487f0f4b3a8ffba69f7eb7c1			按 manifest 校验仓库文件 SHA-256 与行数

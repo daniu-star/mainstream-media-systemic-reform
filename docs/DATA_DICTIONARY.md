@@ -1,178 +1,245 @@
-# 数据字典
+# 数据字典（DATA DICTIONARY）
 
-本字典描述仓库中主要数据集的文件位置、粒度、字段与取值。完整文件清单（382 个文件、逐文件 SHA-256、行数/列数）见 [`../metadata/file_inventory.tsv`](../metadata/file_inventory.tsv) 与 [`../metadata/manifest.json`](../metadata/manifest.json)。
+本仓库公开三类数据：原始索引、主题筛选语料、研究派生数据。全库 2,220,249 篇正文见 Release（见 `data/fulltext/README.md`）。
 
-约定：所有 CSV 为 UTF-8（带 BOM），所有 Parquet 为 ZSTD 压缩；日期为 `YYYY-MM-DD` 字符串或日期类型；缺失一律为空 / null，**不以 0 代替未知**。
-
----
-
-## 1. 原始索引与统计（`data/raw/`）
-
-### 1.1 `全库索引.csv.xz`（40.3 MiB，2,220,249 行 × 6 列）
-全库刊发记录的轻量索引，不含正文；xz 压缩。字段：
-
-| 列 | 说明 |
-|---|---|
-| `publication_id` | 刊发记录唯一 ID（数值字符串，全库唯一） |
-| `日期` | 发布日期（2024-01-01 至 2026-10-31，越窗 0 行） |
-| `media_id` | 媒体 ID，对应 `media_199.csv`；177 家媒体有稿 |
-| `标题` | 报道标题 |
-| `路径` | 原始页面路径或 URL 路径 |
-| `内容形态` | `article`（2,173,724）或 `video`（46,525） |
-
-### 1.2 `全库索引.parquet`（74.5 MiB，2,220,249 行 × 7 列）
-同上索引的 Parquet 版本，增加 `ym`（年月，`YYYY-MM`）并把日期解析为 `pub_date`。字段：`publication_id, pub_date, media_id, title, path, content_kind, ym`。由交付 CSV 转换，字段一一对应。
-
-### 1.3 `media_199.csv`（199 行 × 11 列）
-媒体池元数据。字段：`media_id, official_name, media_type, level, level_status, region, province, city, supervisor, press_no, inclusion_reason`。
-- `media_type`：`newspaper`（114）、`website`（57）、`broadcast`（28）。
-- `level`：`central`（7）、`province`（64）、`city`（128）；**无县级机构**。
-- `level_status`：`inferred`（197，按媒体名录推断）、`verified`（2，经原始页面核实）。
-- `region`：`east`（56）、`west`（46）、`north`（34）、`central`（30）、`south`（26）、`national`（7）。
-- `inclusion_reason`：纳入媒体池的理由（分层抽样说明）。
-- 媒体池 199 家 = 在库有稿 177 家 + 无稿 22 家（无稿媒体在 `panel/media_map.parquet` 中 `in_library=false`）。
-
-### 1.4 `全库统计_按媒体.csv`（199 行 × 11 列）
-**注意：本文件表头列序已修正**（原始交付包表头第 7 列误标为「站点」，导致与数据列错位；原样文件见 `_as_delivered/全库统计_按媒体_原表头.csv`）。修正后字段：`media_id, 媒体, 类型, 层级, 大区, 省份, 篇数, 有稿天数, 最早日期, 最晚日期, 站点`。199 行 `篇数` 合计 2,220,249。
-
-### 1.5 `全库统计_按年月.csv`（34 行 × 3 列）
-`年月, 篇数, 有稿媒体数`；34 行合计 2,220,249。2024-01 为 105,228 篇 / 98 家，2024-06 为 56 家（覆盖谷底），2026-10 为 78,139 篇 / 138 家。
-
-### 1.6 `抓取任务状态.csv`（40 行 × 3 列）
-`状态, 最后错误, 任务数` 聚合计数；合计 3,500,317（done 2,943,721 / failed 556,579 / pending 17）。与原始 README 所记 3,502,433 存在 2,116 条差异，见 `docs/KNOWN_LIMITATIONS.md`。
-
-### 1.7 `全库总量统计.md`、`统计_筛选结果.md`、`主题规则_v6.md`、`主题规则_v6.json`、`lexicon/systemic-reform.yaml`
-原始交付包所附文字统计与规则文件。`主题规则_v6.json` 含词表（词、权重、子话题族）、匹配字段、`rules_hash=97ea45dff59acf7e`、词库版本 6；`lexicon/systemic-reform.yaml` 为 yaml 版词库。
-
-### 1.8 `samples/样本_A.csv`、`样本_B.csv`、`样本_C.csv`、`样本_W.csv`
-主题分层抽样各 50 条（A/B/C/W 四层），用于筛选精度审计；字段同 `筛选数据.csv` 的精简子集。
-
-### 1.9 `pipeline/`
-主题筛选与交付导出脚本副本：`topic.py`、`label_topic.py`、`export_handoff.py`、`emit_topic_rules.py`（原仓库 `scripts/`）。仅作口径留档，运行依赖采集系统环境。
+口径说明：所有文件均为 UTF-8；CSV 用逗号分隔、首行为表头（部分含 BOM）；日期为 `YYYY-MM-DD`；空值一律留空或 `null`，不做零填充。
 
 ---
 
-## 2. 主题筛选正文（`data/filtered/`）
+## 1. 原始数据（`data/raw/`）
 
-### 2.1 `筛选数据.csv`（92.6 MiB，6,716 行 × 25 列）与 `筛选数据.parquet`（20.5 MiB，6,716 行 × 26 列）
+### 1.1 `全库索引.csv.xz` / `全库索引.parquet`
+
+全库刊发记录的索引，**不含正文**。2,220,249 行，177 家媒体，日期 2024-01-01 至 2026-10-31。
 
 | 列 | 类型 | 说明 |
 |---|---|---|
-| `publication_id` | int/str | 刊发记录 ID，与全库索引一致 |
-| `tier` | str | 匹配精度层：`A`（2,677）、`B`（2,803）、`C`（560）、`W`（676，W 为印记词稿，语义最弱，分析中单列或作敏感性） |
-| `score` | int | 命中词权重得分（词库 v6） |
-| `thin` | bool | 是否为薄正文记录（135 条；正文短于阈值） |
-| `lexicon_version` | int | 词库版本，6 |
-| `terms` | str | 命中的主题词，多个以顿号分隔 |
-| `families` | str | 子话题族：总论、技术平台、内容生产、经营政务、治理导向、体制机制、国际传播等（可多值） |
-| `matched_fields` | str | 命中位置：`title`、`body`、`title+body` 等 |
-| `dup_sha` | str | 正文哈希前 12 位（用于同文归并） |
-| `media_id` | str | 媒体 ID |
-| `official_name` | str | 媒体官方名称 |
-| `media_type` | str | `newspaper` / `website` / `broadcast` |
-| `level` | str | `central` / `province` / `city` |
-| `region` | str | `east` / `west` / `north` / `central` / `south` / `national` |
-| `province` | str | 省份（中文） |
-| `publish_date` | date | 发布日期（时间分析统一用此字段） |
-| `title` | str | 标题 |
-| `author` | str | 作者署名（原始文本，可空） |
-| `source_label` | str | 来源标注（可空） |
-| `canonical_url` | str | 原始页面 URL |
-| `content_sha256_full` | str | `body_text` 的 SHA-256（全 64 位）；6,716 条与全库 `content_sha256` 完全一致 |
-| `content_kind` | str | `article` / `video` |
-| `text_kind` | str | 正文类型（可空） |
-| `date_source` | str | 日期来源（可空） |
-| `body_text` | str | 新闻正文全文（筛选记录 6,716 条，随本仓库公开） |
+| `publication_id` | int64 | 刊发记录主键，全库唯一；与 `articles_full.parquet` 一一对应 |
+| `日期` / `pub_date` | date | 刊发日期；`date_precision` 见 3.1 |
+| `media_id` | str | 媒体主键，对应 `media_199.csv` |
+| `标题` / `title` | str | 报道标题 |
+| `路径` / `path` | str | 若来源于站内栏目页则为栏目路径，否则为空 |
+| `内容形态` / `content_kind` | str | `article`（2,173,724 条）或 `video`（46,525 条） |
+| `ym` | str | 发布年月，`YYYY-MM`（34 个取值） |
 
-Parquet 版额外含 `body_len`（正文字符数）。`筛选数据_精简.csv`（4.2 MiB，6,716 行 × 22 列）为去掉长正文的浏览版，列名中文化（`记录ID, 媒体ID, 媒体名称, 媒体类型, 层级, 区域, 省份, 城市, 发布日期, 标题, 相关层级, 相关分数, 命中词, 子话题族, 命中位置, 薄正文, 去重哈希, 词库版本, 原文链接, 内容类型, 来源标注, 作者`）。
+`.parquet` 与 `.csv.xz` 内容等价，后者为交付原件（含表头），前者便于直接读取。
 
-### 2.2 `去重组/duplicate_groups.csv`（12.9 MiB，92,752 组 × 7 列）
-全库精确同文组表（按 `content_sha256` 归并），一组一行：`content_sha256, group_size, publication_ids（逗号分隔全部刊发记录 ID）, media_ids, first_date, last_date, representative_id`。用于跨篇同事实去重与转载分析；筛选语料的 6,716 条对应 5,792 个正文哈希（5,792 组）。
+### 1.2 `全库统计_按媒体.csv`
+
+199 家媒体的年度统计。列：`media_id, 媒体, 类型, 层级, 大区, 省份, 篇数, 有稿天数, 最早日期, 最晚日期, 站点`。
+
+> ⚠ 已知缺陷：交付原件（`data/raw/_as_delivered/`）中该表表头第 7 列为「站点」、第 8 列为「篇数」……与数据列序不一致。本仓库发布的为**修正表头版**（见 `docs/KNOWN_LIMITATIONS.md` 第 1 条）。`篇数` 合计 2,220,249，按类型/层级/大区汇总与 `全库总量统计.md` 完全一致。
+
+### 1.3 `全库统计_按年月.csv`
+
+34 行，列 `年月, 刊发记录数, 媒体数`；`刊发记录数` 合计 2,220,249。
+
+### 1.4 `抓取任务状态.csv`
+
+采集任务状态快照，40 行，列 `状态, 最后错误, 任务数`；合计 3,500,317（done 2,943,721 / failed 556,579 / pending 17）。与原始交付说明所记 3,502,433 差 2,116 条，差异原因见 `docs/KNOWN_LIMITATIONS.md` 第 2 条。
+
+### 1.5 `media_199.csv`
+
+媒体池。列：`media_id, official_name, media_type, level, level_status, region, province, city, supervisor, press_no, inclusion_reason`。
+
+- `media_type`：`newspaper` 114 / `website` 57 / `broadcast` 28。
+- `level`：`central` 7 / `province` 64 / `city` 128；`level_status` 为 `inferred`（197 家）或 `verified`（2 家）。
+- `region`：`east` 56 / `west` 46 / `north` 34 / `central` 30 / `south` 26 / `national` 7。
+
+### 1.6 词库与规则（`data/raw/lexicon/`、`data/raw/samples/`）
+
+- `主题规则_v6.json` / `主题规则_v6.md`：主题筛选词表（`lexicon_version=6`，`rules_hash=97ea45dff59acf7e`），含词条、所属子话题族、匹配字段与权重。
+- `样本_A.csv` / `样本_B.csv` / `样本_C.csv` / `样本_W.csv`：四层分层抽检样本各 50 篇，用于人工核验筛选精度（见 `docs/VERIFICATION_REPORT.md`）。
+
+---
+
+## 2. 主题筛选语料（`data/filtered/`）
+
+### 2.1 `筛选数据.csv` / `筛选数据.parquet`
+
+6,716 篇主题相关正文，144 家媒体，5,792 个唯一正文哈希。与 `articles_full.parquet` 的 6,716 条记录逐字段一致（标题、正文、日期、URL、哈希均已核验）。
+
+| 列 | 说明 |
+|---|---|
+| `publication_id` | 主键，6,716 个，互不重复 |
+| `tier` | 筛选层级：A 2,677 / B 2,803 / C 560 / W 676；A 精度最高，W 仅命中「印记词」 |
+| `score` | 词表匹配得分 |
+| `thin` | 是否为薄样本（正文短于阈值） |
+| `lexicon_version` | 词库版本，`6` |
+| `terms` | 命中的词条，`；`分隔 |
+| `families` | 命中的子话题族，`；`分隔（总论 3,768 / 技术平台 3,184 / 内容生产 497 / 经营政务 487 / 治理导向 260 / 体制机制 66 / 国际传播 33） |
+| `matched_fields` | 命中字段（`title`/`body`/`both`） |
+| `dup_sha` | 正文精确同文的短哈希（跨媒体重复时相同） |
+| `media_id` / `official_name` | 媒体主键与规范名 |
+| `media_type` / `level` / `region` / `province` | 媒体属性，取自 `media_199.csv` |
+| `publish_date` | 刊发日期 |
+| `title` | 标题 |
+| `author` | 署名 |
+| `source_label` | 来源标签 |
+| `canonical_url` | 规范网址 |
+| `content_sha256_full` | 正文全文 SHA-256（与 `articles_full.parquet.content_sha256` 一致） |
+| `content_kind` | `article` / `video` |
+| `text_kind` | 文本类型：正文 / 目录 / 名单等 |
+| `date_source` | 日期来源标记 |
+| `body_text` | 正文全文 |
+| `body_len` | 正文字符数（仅 parquet 提供） |
+
+### 2.2 `筛选数据_精简.csv`
+
+同上 22 列的精简版（中文列名，去掉正文与哈希细节），便于快速浏览。
+
+### 2.3 `统计_筛选结果.md`、`主题规则_v6.md`
+
+筛选统计与词表说明。
+
+### 2.4 去重组（`data/filtered/去重组/`）
+
+- `duplicate_groups.csv`：全库精确同文组 **92,752 组**，列 `content_sha256, group_size, publication_ids, media_ids, first_date, last_date, representative_id`；组内 `publication_ids` 以 `|` 分隔。注意此表基于**全库 222 万条**计算（不只 6,716 篇）。
+- `near_dup_clusters.parquet`：6,716 篇的 5-gram MinHash 近重复簇，6,716 行 × 5 列（`publication_id, cluster_id, cluster_size, is_representative, minhash_sig`）。
 
 ---
 
 ## 3. 全库正文（Release `v1.0-fulltext`）
 
-### 3.1 `articles_full.parquet`（2,220,249 行 × 28 列，2.4 GiB）
-全库刊发记录全字段，含 `body_text`。字段：
+### 3.1 `articles_full.parquet`
 
-`publication_id, media_id, channel_id, entry_id, site_article_id, original_url, canonical_url, title, subtitle, lead, author, source_label, published_at, date_precision, publish_date, body_text, content_sha256, fetched_at, content_kind, program_name, source_channel, broadcast_time, duration_seconds, media_url, transcript_state, date_source, text_kind, quality_state`
+2,220,249 行 × 28 列，全库刊发记录含正文。`publication_id` 唯一，日期范围与索引一致；`content_sha256` 唯一值 2,049,180（约 7.7% 为跨媒体同文）。
 
-要点：`body_text` 非空 2,218,668 条（空 1,581）；正文≥200 字 1,972,074 条（88.8%）；`published_at` 缺失率高（90.94%），时间分析用 `publish_date`；`content_sha256` 为正文 SHA-256，唯一值 2,049,180（重复主要来自转载与同稿多端发布）。
+| 列 | 说明 |
+|---|---|
+| `publication_id` | 主键 |
+| `media_id` | 媒体主键 |
+| `channel_id` / `entry_id` / `site_article_id` | 采集端栏目与条目编号（内部字段） |
+| `original_url` / `canonical_url` | 原始网址与规范网址 |
+| `title` / `subtitle` / `lead` | 标题、副题、导语 |
+| `author` | 署名 |
+| `source_label` | 来源标签 |
+| `published_at` / `publish_date` / `date_precision` / `date_source` | 发布时刻、刊发日期、日期精度与来源标记 |
+| `body_text` | 正文 |
+| `content_sha256` | 正文 SHA-256 |
+| `fetched_at` | 采集时间 |
+| `content_kind` | `article` / `video` |
+| `program_name` / `source_channel` / `broadcast_time` / `duration_seconds` / `media_url` / `transcript_state` | 广播电视类记录的栏目、频道、播出时间、时长、媒体地址、转录状态 |
+| `text_kind` | 文本类型 |
+| `quality_state` | 采集质量标记 |
 
-### 3.2 `raw_index.jsonl.gz`（91 MiB）
-精简索引 JSONL：每行一条刊发记录的 `publication_id, media_id, media_name, date, title, url`（2,103,982 条，历史导出批次，供与 `articles_full` 对照）。
+空值：`published_at` 缺失 90.9%（时间分析一律用 `publish_date`）；`original_url` 及部分采集端字段对历史批次为空。
 
-### 3.3 关于数据库转储
-采集系统与研究库的 PostgreSQL 备份（`pg_dump -Fc`，共 6.2 GiB）属内部备份，未随公开包发布；研究所需的 `publication`、`media`、`topic_label` 等表对应本仓库的 `articles_full.parquet`、`media_199.csv`、`筛选数据.csv` 及 `data/research/` 下各表，字段对照见本字典第 1—4 节。
+### 3.2 `raw_index.jsonl.gz`
 
----
-
-## 4. 研究派生表（`data/research/`）
-
-### 4.1 `staged/`（研究用共享表）
-
-| 文件 | 行 × 列 | 说明 |
-|---|---|---|
-| `events.parquet` | 162 × 54 | **事件账本**（核心表）。一行一条「项目—刊发—事件」。关键列见 4.1.1 |
-| `doc_level.parquet` | 614 × 15 | 文档级相关度与排除原因：`publication_id, projects_mentioned, doc_relevance, relevance_reason, is_duplicate_reprint, dup_group_id, has_adoption_language, n_events, shard, source_file, source_row, n_events_actual, n_events_counted, n_events_match, excluded_reason` |
-| `fact_ledger.parquet` | 134 × 30 | **事实账本**：按 `fact_group_key` 聚合的事件事实（134 事实；人读 `fact_key` 口径 115）。含 `fact_group_key, fact_key, fact_keys, project_id, n_evidence, evidence_ids, publication_ids, event_types, event_type_primary, statuses, subject_roles, receiver_granularities, receiver_names, providers, directions, evidence_tiers, first_event_date, last_event_date, first_publish_date, dup_group_ids, n_docs, n_named_external_adoption_evidence, has_adoption, max_confidence, needs_review, receiver_media_ids, receiver_media_ids_self, n_receiver_resolved_external, n_receiver_unresolved` |
-| `projects.parquet` | 60 × 21 | 冻结项目队列：`project_id, seq, category, category_short, project_name, applicant, recommender, note, recognition, recognition_source, applicant_media_id, applicant_media_name, map_method, map_score, alias_count, pre_candidate_docs, observability, parsed_at, script_version, candidate_docs, observability_note` |
-| `aliases.parquet` | 179 × 13 | 项目别名：`project_id, seq, alias, alias_type, risk_curated, source, note, title_hits, title_hits_other, body_hits_filtered, risk_data, risk_final, alias_shared_by_projects` |
-| `peer_cases.parquet` | 98 × 20 | 同期同类名单事件/条目：`list_id, list_name, list_level, list_type, organizer, list_date, recognition_source, source_title, source_date, reported_total, record_type, item_name, unit, category_in_list, recognition, note, peer_id, is_anchor_applicant, generated_at, script_version` |
-| `retrieval_log_v2.parquet` | 4,059 × 30 | 项目检索命中明细（主口径）：`candidate_id, publication_id, project_id, seq, match_type, matched_term, alias_type, field, snippet, char_start, char_end, recall_batch, batch_id, cooccur_ok, media_id, official_name, publish_date, title, thematic_group, has_plan_marker, has_sign_marker, has_neg_marker, dup_cluster, cluster_size, anchor_jaccard, created_at, alias_risk, is_anchor_self, in_main_caliber, caliber_batch_id` |
-| `near_dup_clusters.parquet` | 6,716 × 5 | 筛选语料近重复聚类：`publication_id, dup_cluster, cluster_size, anchor_jaccard, n_5gram` |
-| `receiver_org_map.parquet` | 50 × 17 | 接收方名称→机构映射：`receiver_org_name_raw, matched_official_name, media_id, score, method, needs_review, approximation, reason, fuzz_best_candidate, n_events_in_ledger, n_events_excluded, province, city, level, coverage_flag, in_library, is_eligible_2024h1` |
-
-**4.1.1 `events.parquet` 关键列**（54 列中）
-`event_id`（`<project>-<publication>-E<n>` 或 `-R<shard><n>`），`publication_id`，`project_id`，`event_type`（13 类），`event_subtype`，`status`（5 态），`subject_role`（`applicant_self` / `provider` / `adopter` / `third_party` / `unclear`），`receiver_org_name`，`receiver_media_id`（源文件为空），`receiver_media_id_resolved`（解析后），`receiver_granularity`（`named` / `collective` / `unknown`），`provider_org_name`，`direction`，`adoption_mode`（多值：`full_system` / `module` / `content_cooperation` / `training` / `consulting` / `none`），`evidence_tier`（`self_rnd_verbatim` / `joint_rnd` / `claim_only` / null），`event_date`, `date_source`, `date_range`, `evidence_quote`（≤120 字逐字连续）, `quote_char_start`, `quote_char_end`（半开区间，满足 `body_text[start:end]==quote`）, `fact_key`, `fact_group_key`, `dup_group_id`, `confidence`, `notes`, `event_month`, `publish_date`, `reception_class`, `is_adoption_type`, `is_innovation_type`, `in_ledger`, `receiver_pair_class`（`self` / `same_group` / `external` / `unresolved` / 无名），`receiver_match_method`, `receiver_match_score`, `receiver_is_self_pair` 等。
-
-### 4.2 `staged/panel/`（统一时间模块，10 张表）
-
-| 文件 | 行 × 列 | 说明 |
-|---|---|---|
-| `calendar.parquet` | 49 × ? | 34 个月 + 12 个季度（11 完整 + 2026Q4 截尾）+ 各年 1—10 月窗口与 30/90/180/365 天项目时钟定义 |
-| `publisher_month.parquet` | 6,766 × ? | 媒体 × 月 刊发计数（在库媒体；无稿月为观测 0） |
-| `coverage_curve.parquet` | 34 × 21 | 逐月覆盖：`month_id, n_docs, n_media_with_doc, n_media_in_library, n_filtered, n_filtered_abc, n_filtered_w, n_media_with_filtered, …, share_media_with_doc, is_coverage_trough, quarter_id` |
-| `event_time.parquet` | 40 × ? | 事件时间边界与 30/90/180/365 天、6/12 月窗口（相对 D0=2024-09-02） |
-| `project_clock.parquet` | 60 × ? | 60 个项目各自的项目时钟（D0 相对日期、窗口起止、截尾状态） |
-| `network_period.parquet` | 19 × ? | 网络期：11 个季度 + 6 个月等长窗口定义 |
-| `media_map.parquet` | 199 × 27 | 媒体池总表（层级/形态/区域/在库/覆盖/资格）：`media_id, official_name, media_type, level, level_status, region, province, city, supervisor, press_no, inclusion_reason, in_media_pool, in_library, coverage_flag, n_docs_total, n_docs_2024h1, n_docs_2024full, n_months_with_doc, first_doc_date, last_doc_date, n_projects_applicant, projects_as_applicant, is_eligible_2024h1, is_eligible_2024full, calendar_version, generated_at, n_rows` |
-| `reform_subject_map.parquet` | 93 × ? | 改革主体（申报单位/集团/项目主体）→ 媒体映射（刊发机构与改革主体严格分开） |
-| `org_function_period.parquet` | 3,480 × 24 | 58 个改革主体 × 5 功能 × 12 季（F5 预计算面板，`evidence_layer_status=null` 表示未做证据层实测） |
-| `eligible_org_panel.parquet` | 2,124 × 23 | 177 家媒体 × 12 季固定面板；`in_main_analysis=true` 共 1,947 行（177 × 11 完整季）；含 `baseline_output_quartile`（2024H1 发稿量四分位）与 `is_eligible_2024h1` |
-| `panel_manifest.json` | — | 10 表行数与 SHA-256 清单 |
-
-### 4.3 `extract/`（语义抽取池与分片）
-- `p2_pool.parquet`（614 × 21）：抽取池全量，含 `body_excerpt`（前 9,000 字）、`truncated`、`projects`、`in_r2`、`match_types`、`alias_types`、`cooccur`、`has_adoption_language`、`dup_group_id`。字段：`publication_id, shard, media_id, official_name, title, publish_date, body_len, body_excerpt, truncated, projects, n_projects, applicant_units, in_r2, match_types, alias_types, cooccur, has_adoption_language, dup_group_id, cluster_size, content_kind, text_kind`。
-- `p2_shard1—6.parquet`（101/102/102/102/102/103 行）：6 个编码分片。
-- `events_shard1—6.jsonl`（37/31/25/15/23/31 条 = 162）与 `doc_level_shard1—6.jsonl`（614 行）：原始编码产出（JSONL，一事件一行）。
-- `summary_shard1—6.json`：每分片汇总（`n_docs_read, n_events, by_event_type, by_status, citation_hit_rate, runtime_minutes, self_check` 等）。
-- `fix_report_shard1—6.md`：v1.2 补正说明（`adoption_mode` 补齐、`fact_key` 规范化、引文收缩）。
-- `pilot_pool.parquet` / `pilot_shards.parquet` / `pilot_projects.csv`：P1 小试 6 项目 63 篇；`pilot_v1/` 存 P1 原始产出与复核。
-- `EXTRACTION_SPEC_v1.md`、`v1.1`、`v1.2`：事件抽取规范三个版本（13 类事件类型、17 条硬规则、21 字段）。
-- `p1_project_ranking.csv` / `p1_project_tiers.json`：60 项项目可观测性分层与排名。
-
-### 4.4 `f1/`（知识项编码与聚合）
-- `f1_items_agg.parquet`（230 × 18）：知识项总表：`item_id, publication_id, project_id, item_class, item_subtype, statement, evidence_quote, quote_char_start, quote_char_end, specificity, transferability, notes, doc_relevance, publish_date, doc_chars_read, doc_chars_full, doc_truncated, has_howto_doc`。
-- `kitems_shard1—3.jsonl`（91/59/80 条 = 230）与 `doc_summary_shard1—3.jsonl`（54×3=162 行）：分片编码产出。
-- `f1_by_project.csv`（26 × 18）：项目级密度与均值；`f1_effects.json`：H1 效应（项目等权 bootstrap 1,000 次，seed 20261124）；`effects.md`、`findings.md`、`minimal.json`、`f1_pool_meta.json`、`f1_shard1—3.parquet`、`KNOWLEDGE_ITEM_SPEC_v1.md`。
-
-### 4.5 `f2/`—`f5/`
-- `f2/`：`events_v2_summary.json`（F2 描述性汇总：`n_pairs=6`、`n_pair_months=156`、`observable_share=0.8333`、`main_outcome=null`）、`events_by_month.csv`、`receiver_mapping_report.md`、`findings.md`、`minimal.json`。
-- `f3/`：`paths.json`（30 条采用类事件的三类路径计数与项目级明细）、`case_pairs.md`、`findings.md`、`minimal.json`、`build_paths.py`。
-- `f4/`：`edges_clean.parquet`（6 × 23，可验证供给边）、`control_group_map.csv`（10 行，供方→控制集团）、`edge_precision_judge.csv`（100 行 R1 判读）、`edge_precision_r2_judge.csv`（61 行）、`edge_precision_r3_judge.csv`（7 行）、`edge_precision_report.md`、`f4_verdict.md`、`f4_observability.md`、`network_summary.json`、`provider_lexicon.json`、`provider_edges_rules.parquet`、`provider_edges_r2.parquet`、`findings.md`、`minimal.json` 及抽样上下文文件。
-- `f5/`：`org_quarter_function_rules.parquet`（10,620 × 20，规则层）、`org_function_period_v2.parquet`（10,620 × 23，面板 v2）、`panel_v2_summary.json`、`rule_precision_judge.csv`（100 行判读）、`rule_precision_report.md`、`f5_reading_pack.parquet`（226 篇 300 篇判读包）、`f5_reading_index.json`、`function_lexicon.json`、`rule_layer_summary.json`、`findings.md`、`minimal.json`。
-
-### 4.6 `audit/` 与 `validate/`
-- `audit/`：`ingest_report.json`、`manifest_staged.json`、`capability_check.md` / `capability_check_v2.md`（能力七问）、`capability_stats.json`、`retrieval_stats.json`、`retrieval_lexicon.json`、`alias_conflicts.md`、`alias_precision_report.md` + `alias_precision_judged.csv`（50 行判读）、`alias_precision_sample.csv`、`recall_sample.csv`、`recall_judgment.csv`、`registry_report.json`、`peer_cases.md`。
-- `validate/`：`claim_ledger.csv`（**63 条 claim × 18 列**，正文数字唯一来源）、`claim_ledger_check.md`、`contract_report.md/json`（C1—C8 契约）、`g3_reconcile_v4.md/json`（全文数字对账，entries 336、match 193、mismatch 0）、`g2_ledger_report.md`、`five_minimal_analyses.md`、`c2_fix_plan.md`、`recite_failures.csv`、以及构建与对账脚本。
-- `config/`：`analysis_plan.yaml`（分析计划 v3，冻结，SHA-256 `7d0b2926…`）、`frozen/`（冻结清单、哈希、v2 版计划）。
-
-`claim_ledger.csv` 18 列：`claim_id, finding_id, claim_text, analysis_unit, sample_n, denominator, time_scale, window, panel_version, coverage_rule, estimate, ci, model_spec_id, table_path, figure_path, evidence_ids, source_scope, status`。`status` 取值：`confirmed`（34）、`exploratory`（11）、`limited`（18）、`pending_source`（0）。
+精简索引的 JSONL 导出，2,103,982 行（历史批次快照，少于全库 222 万条），每行含 `publication_id, media_id, media_name, date, title, url`。
 
 ---
 
-## 5. 论文材料（`data/paper/`）
+## 4. 研究派生数据（`data/research/`）
 
-`论文全文_v3.md`（62.7 KB）、`论文全文_v3.docx`（72.3 KB）、`分稿/00_摘要.md` … `05_结论.md`、`图表设计方案.md`（50.2 KB，五组图 × 12 字段）、`研究样本表.csv`（13 行 × 5 列：变量/取值/观测单位/规模/口径说明）、`图表/`（fig1—fig5 的 pdf、png、`figN_data.csv` 与 README）、`style_check.json`、`build_report.json`、`less_ai_tone_detect.json`。
+### 4.1 `staged/index_stage.parquet`
+
+2,220,249 行 × 7 列：`publication_id, pub_date, media_id, title, path, content_kind, ym`。数据接入层，与原始索引一致。
+
+### 4.2 `staged/documents.parquet`
+
+2,220,249 行 × 16 列：`publication_id, media_id, title, publish_date, date_precision, published_at, body_text, content_sha256, content_kind, text_kind, canonical_url, media_url, source_label, quality_state, body_len, ym`。全库正文的接入副本（与 `articles_full.parquet` 的 ID 集合完全相等，已核验）。
+
+### 4.3 事件账本 `staged/events.parquet`
+
+162 行 × 54 列。核心字段（抽取规范 v1.2，13 类事件）：
+
+| 列 | 说明 |
+|---|---|
+| `event_id` | 事件主键，`<project>-<publication_id>-E<n>`；交叉复核重抽者用 `-R<shard><n>` |
+| `publication_id` | 来源刊发记录 |
+| `project_id` | 项目主键（`p01`—`p60`） |
+| `event_type` | 13 类：`publicity, learning, intent, signed, deployed, operating, self_configured, independent_redevelopment, original_innovation, onward_supply, ended, institutional_establishment, product_launch` |
+| `event_subtype` | 事件子类型（如 `platform_access`, `award`, `joint` 等，见 `CODEBOOK.md`） |
+| `status` | `planned / reported_occurring / reported_completed / explicit_negative / unknown` |
+| `subject_role` | 主体角色：`applicant_self / provider / adopter / third_party / unclear` |
+| `receiver_org_name` / `receiver_media_id` / `receiver_media_id_resolved` | 接收方名称、媒体主键（抽取时多留空）、映射后的媒体主键 |
+| `receiver_granularity` | 接收方颗粒度：`named / collective / unknown` |
+| `provider_org_name` | 供给方名称 |
+| `direction` | 方向：`provider_to_receiver / joint / unclear` |
+| `adoption_mode` | 多值数组：`full_system / module / content_cooperation / training / consulting / none` |
+| `evidence_tier` | 证据等级：`self_rnd_verbatim / joint_rnd / claim_only` |
+| `event_date` / `date_source` / `date_range` | 事件日期、日期来源、日期区间 |
+| `evidence_quote` / `quote_char_start` / `quote_char_end` | 逐字引文与字符偏移（半开区间，`body_text[start:end]==quote` 已全量校验） |
+| `fact_key` / `fact_group_key` / `dup_group_id` / `fact_group_key` | 事实键与去重键（引文规范化后 SHA-1 前 12 位） |
+| `confidence` | 抽取置信度 0—1 |
+| `notes` | 判读说明 |
+| `receiver_match_method` / `receiver_match_score` / `receiver_match_needs_review` | 接收方映射方法、相似度与待复核标记 |
+| `receiver_is_party_gov_body` / `receiver_is_self_pair` / `receiver_pair_class` | 接收方性质：党政机构、自身配对、配对分类 |
+| 其余 | 质检列（`n_missing_core, enum_violations, excluded_reason, match_basis, pub_shard, reception_class, is_adoption_type, is_innovation_type, in_ledger` 等），复现校验用 |
+
+### 4.4 文档级相关度 `staged/doc_level.parquet`
+
+614 行 × 15 列，每篇抽取池文档一行：`publication_id, projects_mentioned[], doc_relevance, relevance_reason, is_duplicate_reprint, dup_group_id, has_adoption_language, n_events, shard, source_file, source_row, n_events_actual, n_events_counted, n_events_match, excluded_reason`。`doc_relevance`：`about_project 123 / partial 39 / mention_only 59 / false_positive 393`。
+
+### 4.5 事实账本 `staged/fact_ledger.parquet`
+
+134 行 × 30 列（134 个事实，人读口径的 `fact_key` 为 115 个）：事件按事实键归并后的账本，含 `fact_group_key, fact_key, fact_keys[], project_id, n_evidence, evidence_ids[], publication_ids[], event_types[], event_type_primary, statuses[], subject_roles[], receiver_granularities[], receiver_names[], providers[], directions[], evidence_tiers[], first_event_date, last_event_date, first_publish_date, n_docs, n_named_external_adoption_evidence, has_adoption, max_confidence, needs_review, receiver_media_ids[], n_receiver_resolved_external, n_receiver_unresolved`。
+
+### 4.6 项目队列 `staged/projects.parquet` 与 `staged/aliases.parquet`
+
+- `projects.parquet`：60 行 × 21 列，冻结项目队列（2024-09-02《广西日报》第四届中国报业深度融合发展创新案例名单）。列含 `project_id, project_name, category, applicant_org, applicant_media_id, eligibility_scope, recognition, recognition_source, traceability, docs_all, docs_curated, media_n, doc_tier, observable_high_med_low, alias_n` 等。
+- `aliases.parquet`：179 行 × 13 列，项目名别名：`project_id, alias, alias_type, risk_final, source, note` 等；`risk_final` 为别名误命中风险分级（`low/medium/high`）。
+
+### 4.7 检索与对照 `staged/retrieval_log_v2.parquet`、`staged/peer_cases.parquet`、`staged/receiver_org_map.parquet`
+
+- `retrieval_log_v2.parquet`：4,059 行 × 30 列，v2 口径（`exact + alias(low/medium)`，排除锚点自身）的检索命中记录，含 `publication_id, project_id, alias, alias_type, risk_final, match_type, matched_field, score, snippet` 等。
+- `peer_cases.parquet`：98 行 × 20 列，同期可比案例（12 份名单 + 86 条目）。
+- `receiver_org_map.parquet`：50 行 × 17 列，接收方 → 媒体映射结果（`receiver_name, media_id, method, score, needs_review, reason`）。
+
+### 4.8 时间模块 `staged/panel/`
+
+| 表 | 行数 | 内容 |
+|---|---|---|
+| `calendar.parquet` | 49 | 34 个月 + 11 个完整季度 + 2026Q4 部分；含 `is_complete, period_start, period_end` |
+| `publisher_month.parquet` | 6,766 | 媒体 × 月：`n_docs, has_doc`（观测为 0 与未观测分开记录） |
+| `coverage_curve.parquet` | 34 | 逐月覆盖：`n_media_active, n_media_in_library, coverage_ratio` |
+| `event_time.parquet` | 40 | 事件时间相对名单刊发日 D0=2024-09-02 的偏移 |
+| `project_clock.parquet` | 60 | 项目时钟：`d0_date, w30_end, w90_end, w180_end, w365_end, m6_end, m12_end, m18_end, m24_end` 及可得性 |
+| `network_period.parquet` | 19 | 网络期：11 个完整季 + 6 个月等长窗口 |
+| `media_map.parquet` | 199 | 媒体池（在库 177 + 库外 22） |
+| `reform_subject_map.parquet` | 93 | 改革主体映射 |
+| `org_function_period.parquet` | 3,480 | 机构 × 功能 × 季（58 主体 × 5 功能 × 12 季） |
+| `eligible_org_panel.parquet` | 2,124 | F5 固定面板：177 媒体 × 12 季；`in_main_analysis` 为 11 个完整季（1,947 行）；`is_eligible_2024h1` 标基期可观测 |
+
+### 4.9 语义抽取池 `extract/`
+
+`p2_pool.parquet`（614 行 × 21 列，v2 候选池）、`p2_shard1—6.parquet`（分片，每片 ≤103 篇、≤295k 字）、`pilot_pool.parquet` / `pilot_shards.parquet`（小试池 63 篇）、两份 `*_meta.json`；原始抽取输出为 `events_shard1—6.jsonl`、`doc_level_shard1—6.jsonl`（JSONL，每行一条事件/文档），规范见 `EXTRACTION_SPEC_v1.1.md`、`v1.2.md`。
+
+### 4.10 F1 知识项 `f1/`
+
+`f1_items_agg.parquet`：230 行 × 18 列（`item_id, publication_id, project_id, item_class, item_subtype, statement, evidence_quote, quote_char_start, quote_char_end, specificity, transferability, notes, doc_relevance, publish_date, doc_chars_read, doc_chars_full, doc_truncated, has_howto_doc`）。`item_class`：`outcome 96 / implementation 134`。
+
+`f1_effects.json`：知识项聚合与项目级配对差（bootstrap 1,000 次，seed 20261124），含密度、specificity、transferability 的差值与 95% CI。
+
+### 4.11 F2 / F3 / F4 / F5 `f2/ f3/ f4/ f5/`
+
+- `f2/events_v2_summary.json`：F2 事件构成与 `main_outcome=null` 说明；`f2/events_by_month.csv`；`f2/receiver_mapping_report.md`。
+- `f3/paths.json`：30 条采用类事件的路径分类（独立实施 12 / 联合研发 3 / 持续服务接入 13 / 不可归类 2）；`f3/case_pairs.md`、`f3/findings.md`。
+- `f4/provider_edges_rules.parquet`（7,476 行 × 候选边原始规则层）、`f4/provider_edges_r2.parquet`（R2 收紧层）、`f4/provider_edges_r3.parquet`（R3 结构主语层）、`f4/edges_clean.parquet`（6 行 × 23 列，可验证边）、`f4/edge_precision_*.csv`（人工判读）、`f4/f4_verdict.md`、`f4/f4_observability.md`、`f4/network_summary.json`。
+- `f5/org_function_period_v2.parquet`（10,620 行 × 23 列，177 机构 × 12 季 × 5 功能）、`f5/org_quarter_function_rules.parquet`（规则层 10,620 行 × 20 列）、`f5/f5_reading_pack.parquet`（226 篇待判读样本）、`f5/panel_v2_summary.json`。
+
+### 4.12 审计与校验 `audit/`、`validate/`
+
+- `audit/ingest_report.json`：数据接入对账（2,220,249 / 6,716 / 5,792 / 144 四基线，`verdict: PASS`）。
+- `audit/capability_check.md` / `capability_check_v2.md`：数据能力七问（三口径可观测性 27/39/41 项，traceable 2/9/10）。
+- `audit/alias_precision_*`：别名精确率实测（严格 22/50=0.44，收紧 R2 20/22=0.909，样本与判读表齐全）。
+- `audit/recall_sample.csv` / `recall_judgment.csv`：召回审计 100 篇抽样与判读（yes 0 / unsure 7 / no 93）。
+- `validate/claim_ledger.csv`：63 行 × 18 列的 claim 账本（`claim_id, finding_id, claim_text, analysis_unit, sample_n, denominator, time_scale, window, panel_version, coverage_rule, estimate, ci, model_spec_id, table_path, figure_path, evidence_ids, source_scope, status`）；论文正文每一个数字均对应其中一条。
+- `validate/g3_reconcile_v4.{md,json}`：全篇逐句数字对账（336 条表述、mismatch 0）。
+- `validate/contract_report.md` / `g2_ledger_report.md`：契约校验 C1—C8 全过。
+
+### 4.13 论文与图表 `data/paper/`
+
+`论文全文_v3.md`、`论文全文_v3.docx`、六节分稿、`研究样本表.csv`（13 行 × 5 列）、`图表设计方案.md`（五组图 × 12 字段）、`style_check.json`；v1、v2 版本见仓库 `paper/` 目录。
+
+---
+
+## 5. 覆盖与口径要点
+
+- 研究窗口 2024-01-01 至 2026-10-31，34 个月，11 个完整季度（2026Q4 截尾于 10-31）。
+- 月度活跃媒体覆盖：2024-01 98 家 → 2024-06 谷底 56 家 → 2026-10 138 家；跨期比较须附覆盖曲线。
+- 媒体层级无县级（县域融媒体中心在本语料中只作报道对象出现），层级比较止于市级。
+- 22 家媒体在窗口内无稿，观测记 `has_doc=false`，不记 0。
+- 项目队列 60 项为冻结队列；项目可观测性分高 5 / 中 15 / 低 40。

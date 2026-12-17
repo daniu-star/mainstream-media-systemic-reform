@@ -128,4 +128,4 @@ python tools/restore_fulltext.py --parts-dir release_parts --out articles_full.p
 
 数据问题、勘误或权利主张请通过 GitHub Issues 联系；如权利人对某条内容提出异议，我们将在核实后从仓库与 Release 中移除相应记录，并在 `CHANGELOG.md` 记录。
 
-**版本**：v1.0（2026-12-16）。仓库文件 382 个、260.9 MiB；Release `v1.0-fulltext` 资产见 [Release 页](https://github.com/daniu-star/mainstream-media-systemic-reform/releases/tag/v1.0-fulltext)。
+**版本**：v1.0（2026-12-16 发布，2026-12-17 完成 Release 上传与核验）。仓库文件 382 个、260.9 MiB，克隆含 `.git` 约 451 MiB；Release `v1.0-fulltext` 共 12 个资产（11 个正文分卷 + 精简索引），见 [Release 页](https://github.com/daniu-star/mainstream-media-systemic-reform/releases/tag/v1.0-fulltext)。

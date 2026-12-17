@@ -103,8 +103,8 @@ Parquet 版额外含 `body_len`（正文字符数）。`筛选数据_精简.csv`
 ### 3.2 `raw_index.jsonl.gz`（91 MiB）
 精简索引 JSONL：每行一条刊发记录的 `publication_id, media_id, media_name, date, title, url`（2,103,982 条，历史导出批次，供与 `articles_full` 对照）。
 
-### 3.3 `media_crawl_2026-11-22.dump` / `media_crawl_research_2026-11-22.dump`
-采集系统 PostgreSQL 数据库的 `pg_dump -Fc` 备份（3.3 GiB / 2.9 GiB），含 `publication`、`media`、`topic_label`、`crawl_task` 等 25 张表。仅在 Release 提供，供需要逐表复现采集/清洗流程者使用（`pg_restore`）。
+### 3.3 关于数据库转储
+采集系统与研究库的 PostgreSQL 备份（`pg_dump -Fc`，共 6.2 GiB）属内部备份，未随公开包发布；研究所需的 `publication`、`media`、`topic_label` 等表对应本仓库的 `articles_full.parquet`、`media_199.csv`、`筛选数据.csv` 及 `data/research/` 下各表，字段对照见本字典第 1—4 节。
 
 ---
 

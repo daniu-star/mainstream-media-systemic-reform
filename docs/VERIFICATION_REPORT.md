@@ -102,10 +102,8 @@ Release `v1.0-fulltext` 的资产以分卷发布，整文件哈希如下（分�
 |---|---|---|
 | `articles_full.parquet` | 2,543,965,417 | `5e60c3a04ef03b9ed4956262556203bb7d67b8b26e880d0b518ecd2489d5ddea` |
 | `raw_index.jsonl.gz` | 95,524,976 | `7de0b61de0612d7001d4b0753b97d143ab3e6108593fc409c01e2edc5e9af29f` |
-| `media_crawl_research_2026-11-22.dump` | 3,102,724,893 | `1655a2ee08f89e28c32ffd1ac8d4a4e998cafdeab792859298e55df0c6dc6982` |
-| `media_crawl_2026-11-22.dump` | 3,524,423,864 | `63f73e16469e04b7e0340b746a2f1cc260f3696b747a802f37d10139b8c9bddf` |
 
-分卷规则：`articles_full.parquet` 每卷 850,000,000 B（3 卷），两个 `.dump` 每卷 1,800,000,000 B（各 2 卷）。还原方式：`python tools/restore_fulltext.py --parts-dir release_parts --out articles_full.parquet`，脚本按顺序拼接分卷、还原为完整文件并核对上表 SHA-256 与 2,220,249 行；`--asset <名称>` 可还原其他资产。
+分卷规则：`articles_full.parquet` 每卷 250,000,000 B（共 11 卷，末卷 43,965,417 B）；每卷低于 GitHub 单资产 2 GiB 上限，也低于单连接 10 分钟上传窗口。逐卷 SHA-256 见 `metadata/release_manifest.json`。还原方式：`python tools/restore_fulltext.py --parts-dir release_parts --out articles_full.parquet`，脚本按顺序拼接分卷、还原为完整文件并核对上表 SHA-256 与 2,220,249 行。
 
 ## 8. 核验结论
 

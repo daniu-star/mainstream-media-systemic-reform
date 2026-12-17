@@ -38,8 +38,8 @@ python tools/restore_fulltext.py --parts-dir release_parts --out articles_full.p
 | 原始索引 | 全库 2,220,249 条刊发记录的标识、日期、媒体、标题、路径、形态（不含正文） | `data/raw/全库索引.csv.xz`（40.3 MiB）与 `全库索引.parquet`（74.5 MiB） | 2,220,249 行 × 6/7 列 |
 | 原始统计 | 199 家媒体逐家统计、34 个月逐月统计、采集任务状态、全库总量统计 | `data/raw/` | 见数据字典 |
 | 原始规则 | 主题词库（yaml）、主题规则 v6、分层样本 A/B/C/W | `data/raw/主题规则_v6.*`、`lexicon/`、`samples/` | — |
-| 原始全库正文 | `articles_full.parquet`：2,220,249 条 × 28 列，含 `body_text` | **Release `v1.0-fulltext`**（3 个分卷） | 2.4 GiB |
-| 原始库备份 | PostgreSQL 自定义格式转储两份、精简索引 `raw_index.jsonl.gz` | **Release `v1.0-fulltext`** | 见 Release 说明 |
+| 原始全库正文 | `articles_full.parquet`：2,220,249 条 × 28 列，含 `body_text` | **Release `v1.0-fulltext`**（11 个分卷，每卷 250 MB） | 2.4 GiB |
+| 精简索引 | `raw_index.jsonl.gz`：2,103,982 条历史导出（含 URL） | **Release `v1.0-fulltext`** | 91 MiB |
 | 清洗后正文 | 主题筛选 6,716 篇 × 25 列（含全文）、精简版、精确同文组 | `data/filtered/` | 129.8 MiB |
 | 研究派生表 | 事件、文档级相关度、知识项、项目登记、别名、检索日志、机构季度面板、供给边、F1—F5 输出、审计与校验 | `data/research/` | 242 文件，13.8 MiB |
 | 论文材料 | 论文全文（md/docx）、分稿、图表、图表设计方案、研究样本表 | `data/paper/` | 26 文件，1.2 MiB |

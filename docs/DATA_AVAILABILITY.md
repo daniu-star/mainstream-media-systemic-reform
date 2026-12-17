@@ -20,10 +20,10 @@
 | 论文、分稿、图表、图表设计方案 | 仓库 `data/paper/` | 1.2 MiB | v3 工作稿 |
 | 代码与测试 | 仓库 `code/` | 0.8 MiB | 研究代码 + 151 项 pytest |
 | 文档与清单元数据 | 仓库 `docs/`、`metadata/`、`tools/` | < 0.2 MiB | 数据字典、编码手册、核验、清单 |
-| **全库 222 万篇正文** `articles_full.parquet` | **Release `v1.0-fulltext`**（3 分卷） | 2.4 GiB | SHA-256 `5e60c3a0…9d5ddea`；还原见 `tools/restore_fulltext.py` |
+| **全库 222 万篇正文** `articles_full.parquet` | **Release `v1.0-fulltext`**（11 分卷，每卷 250 MB） | 2.4 GiB | SHA-256 `5e60c3a0…9d5ddea`；还原见 `tools/restore_fulltext.py` |
 | 精简索引 `raw_index.jsonl.gz` | **Release `v1.0-fulltext`** | 91 MiB | 2,103,982 条历史导出 |
-| 研究库转储 `media_crawl_research_2026-11-22.dump` | **Release `v1.0-fulltext`**（4 分卷） | 2,959 MiB | `pg_dump -Fc` |
-| 采集系统库转储 `media_crawl_2026-11-22.dump` | **Release `v1.0-fulltext`**（5 分卷） | 3,361 MiB | `pg_dump -Fc`，含 `crawl_task` 等 25 张表 |
+
+> 两份 PostgreSQL 数据库转储（`media_crawl_2026-11-22.dump`、`media_crawl_research_2026-11-22.dump`，共 6.2 GiB）属内部备份，未随公开包发布；研究所需的全部表已以 CSV/Parquet 形式公开，理由见第 4 节。
 
 **仓库工作树**：382 个文件、约 260.9 MiB（逐文件大小见 `metadata/manifest.json`）；克隆后含 `.git` 历史仍小于 1 GB。
 
@@ -42,6 +42,7 @@
 | 数据库凭据、Cookie、API Key、`.env` | 属敏感信息，按数据公开原则不发布；代码中已改为环境变量占位。 |
 | 模型调用缓存与 Agent 运行日志（含本机路径） | 非研究证据；编码结果、引文与复核记录已完整公开，可逐条回原核验。 |
 | 原始 HTML 快照与视频/音频媒体文件 | 采集时未作为研究数据保留（仅解析后的文本与元数据）。 |
+| 两份 PostgreSQL 数据库转储（6.2 GiB） | 属采集系统与内部研究库的运维备份，含代理配置、逐条任务日志等运行信息；研究所需的 `publication`、`media`、`topic_label` 等表已全部以 CSV/Parquet 完整公开，按数据最小化原则不发布转储文件。 |
 
 ## 5. 使用与再分发
 
@@ -52,7 +53,7 @@
 
 ## 6. 持久化与版本
 
-- 仓库与 Release 由 GitHub 托管；仓库内 `metadata/manifest.json` + `SHA256SUMS` 提供文件级校验，Release 的每个资产附 `.sha256`。
+- 仓库与 Release 由 GitHub 托管；仓库内 `metadata/manifest.json` + `SHA256SUMS` 提供文件级校验，Release 分卷的逐卷与整文件 SHA-256 见 `metadata/release_manifest.json`。
 - 数据版本以 `CHANGELOG.md` 为准；有任何删改（含权利人请求）都会记录在该文件中并更新 `metadata/` 哈希。
 - 仓库没有启用 LFS，全部 git 跟踪文件均在普通提交内（<1 GB 约束）。
 

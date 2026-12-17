@@ -5,7 +5,7 @@ CHANGELOG.md	1525	bcf3002742e0388663982449d28ad67dca70ac07a6c75b5368b82287994aca
 CITATION.cff	1188	852da376cfde8fd62961324d504fef105f7be72eda60850d7ed686e1decde0a6			引用信息
 DATA_LICENSE.md	2361	0e9ab01ad9301dc07a6ff720dc58d9a5de6daae82cb7a81bfcbbb42b3cebadaf			数据许可与权利声明
 LICENSE	1067	b6d22fdad6d9c057b6f4d61654ecbf58a5fbb26f358dc566b98d2417bab9d0ca			代码许可（MIT）
-README.md	12832	fc0d4b570cbfa5f053c5112635e408c60cc461880d9cf7669fc245568c58f378			数据仓库总说明
+README.md	12821	73be6435981e49063a7815b83c227949cd60dd53e23e6ff9ce9737b4d5c7c937			数据仓库总说明
 code/README.md	1522	51d4283d70576206efb9c7eb8e4ffb314400a1fcda3ff06dbdee1af78753f171			研究代码（见 code/README.md）
 code/research/build_ledger.py	22020	fc8fb4a896a90f60296a10b39a67fd8498ab334a8b6897e5e1195d3904161c23			研究代码（见 code/README.md）
 code/research/build_p2_shards.py	5773	4dd29e78e4fe78ea0c58a5421618c0ab26f45e9d0c2bee34a81f55227905fe32			研究代码（见 code/README.md）
@@ -80,7 +80,7 @@ data/filtered/去重组/duplicate_groups.csv	13442608	82f6d0915affd6d953f22c0ba8
 data/filtered/筛选数据.csv	97118916	fe3f143a0ed7013b77686565f950ee005ddf3d16b8027fc900d31b4d4a57f613	6716	25	主题筛选正文 6,716 条 × 25 列（含 body_text）
 data/filtered/筛选数据.parquet	21050945	b104fa7985eb5db5bb4def2ae11e28071457ba86166ab096f781c95795015e90	6716	26	同上 parquet 版（6,716 × 25）
 data/filtered/筛选数据_精简.csv	4484516	98b8d4bb340753c587418545ba67bcee5449d1fd49387095c87a9bf0f2324042	16538	22	筛选正文精简版（去掉长正文）
-data/fulltext/README.md	3723	793565dc47645d22e347a49015540fbf1e3668c2736372cf7d3c8f1f4a8598a2			全库 222 万篇正文（Release 资产）说明与还原方法
+data/fulltext/README.md	3000	c0f896378398d90682e39aa5dd6c31edd39df8e7904989b0cc7a7dfcdb068162			全库 222 万篇正文（Release 资产）说明与还原方法
 data/paper/build_report.json	283	5da9f9d9548099998823a574ce44fd6c77494d65ef5c5bfcb04491c4384fc921			
 data/paper/less_ai_tone_detect.json	7500	5dcc74c776f4e2c65dd37151557b03e3c4fbfc4d1fd2d63467293e745c5ec6b0			
 data/paper/style_check.json	2339	aa2ff27b46392fdb86e10f6c3694ddc84e9b80276a3b69516683d485698fc184			
@@ -373,11 +373,11 @@ data/research/validate/render_g3_reconcile.py	13431	196e5a5b4e598b5be1268f0f9c11
 data/research/validate/render_g3_reconcile_v3.py	8881	944154cc14e9435bb74e394754d17fcbd31b5c6f3737015d583487d7d624f0ef			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
 data/research/validate/render_g3_reconcile_v4.py	12323	5a44da39ca093b6736cd89d8119f21e4aba3d96c01b5e4e88ea0461c03fdf0eb			研究派生表/中间产物（见 docs/DATA_DICTIONARY.md）
 docs/CODEBOOK.md	13184	b449c1862da566c2d12e8fdb69bf8200c27af634ee4421c4a750dca88ed612c9			编码手册：变量、事件类型、知识项、指标与证据等级
-docs/DATA_AVAILABILITY.md	4892	d6094441cbe1b9a489df982e1469ef170c08ea5631faa8ab85b63606acb77623			数据可得性声明：仓库内容、Release 内容、范围与约束
-docs/DATA_DICTIONARY.md	19906	8a912213965d7ff0e2c275681250422a9b17a82edefb9068722485de71fbcc59			数据字典：文件、字段、类型与取值
+docs/DATA_AVAILABILITY.md	5218	9393c657cf8436fa9a0d37f9efa586c11c69e7bce3218746dfb5a299a899b02f			数据可得性声明：仓库内容、Release 内容、范围与约束
+docs/DATA_DICTIONARY.md	19942	74d8e3780e6f75769dfdb6f167a749669b1633dec6f35dbe9f4fb47282611bef			数据字典：文件、字段、类型与取值
 docs/ETHICS_AND_RIGHTS.md	4110	52bb84f2ed53cf37822ab350662aab5e6c189d48a9fe0fb9e422ce35a0b6b5a5			研究伦理、版权与数据权利说明
 docs/KNOWN_LIMITATIONS.md	8371	db38628fadcbeba94d9d973cd28ebe49630f7c584e69d073a3efef19e6f1c893			已知缺陷、口径差异与使用限制
 docs/REPRODUCIBILITY.md	6683	c3ebf5b5fdc1ebde2916a89aa575a40331e1f32efeef051b8a9a2c213037500f			复现说明：从原始数据到论文数字的流程与命令
-docs/VERIFICATION_REPORT.md	8616	ad85e073aeb43048102e486144b337f40bb9cdee178818d237ceb5e06f3782b8			完整性核验报告（行数、主键、哈希、跨表一致性）
-tools/restore_fulltext.py	5574	3bdb5cff139a0ad9ef0354c5d008c5469ab1ba723f9e9940b0e45601ff44fd95			将 Release 分卷还原为 articles_full.parquet 并校验 SHA-256
+docs/VERIFICATION_REPORT.md	8440	853af1e7c095e2dce2610d09c9a05d5eaa50c0a6d6fdc1054d9d60d32b7d90be			完整性核验报告（行数、主键、哈希、跨表一致性）
+tools/restore_fulltext.py	4882	8aa80da0565edd2a456a790703aecdf7768ecdaa0cce753160d3320272bde334			将 Release 分卷还原为 articles_full.parquet 并校验 SHA-256
 tools/verify_repo.py	2541	dea0f79006c052e2a2e05406a888e828bb736819487f0f4b3a8ffba69f7eb7c1			按 manifest 校验仓库文件 SHA-256 与行数

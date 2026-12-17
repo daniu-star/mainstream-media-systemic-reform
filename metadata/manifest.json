@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T17:00:03+0800",
+ "generated_at": "2026-12-17T12:16:18+0800",
  "repo_files": 382,
- "repo_bytes": 273562191,
+ "repo_bytes": 273560951,
  "repo_mib": 260.9,
  "files": [
   {
@@ -42,8 +42,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 12832,
-   "sha256": "fc0d4b570cbfa5f053c5112635e408c60cc461880d9cf7669fc245568c58f378",
+   "bytes": 12821,
+   "sha256": "73be6435981e49063a7815b83c227949cd60dd53e23e6ff9ce9737b4d5c7c937",
    "description": "数据仓库总说明"
   },
   {
@@ -528,8 +528,8 @@
   },
   {
    "path": "data/fulltext/README.md",
-   "bytes": 3723,
-   "sha256": "793565dc47645d22e347a49015540fbf1e3668c2736372cf7d3c8f1f4a8598a2",
+   "bytes": 3000,
+   "sha256": "c0f896378398d90682e39aa5dd6c31edd39df8e7904989b0cc7a7dfcdb068162",
    "description": "全库 222 万篇正文（Release 资产）说明与还原方法"
   },
   {
@@ -3458,14 +3458,14 @@
   },
   {
    "path": "docs/DATA_AVAILABILITY.md",
-   "bytes": 4892,
-   "sha256": "d6094441cbe1b9a489df982e1469ef170c08ea5631faa8ab85b63606acb77623",
+   "bytes": 5218,
+   "sha256": "9393c657cf8436fa9a0d37f9efa586c11c69e7bce3218746dfb5a299a899b02f",
    "description": "数据可得性声明：仓库内容、Release 内容、范围与约束"
   },
   {
    "path": "docs/DATA_DICTIONARY.md",
-   "bytes": 19906,
-   "sha256": "8a912213965d7ff0e2c275681250422a9b17a82edefb9068722485de71fbcc59",
+   "bytes": 19942,
+   "sha256": "74d8e3780e6f75769dfdb6f167a749669b1633dec6f35dbe9f4fb47282611bef",
    "description": "数据字典：文件、字段、类型与取值"
   },
   {
@@ -3488,14 +3488,14 @@
   },
   {
    "path": "docs/VERIFICATION_REPORT.md",
-   "bytes": 8616,
-   "sha256": "ad85e073aeb43048102e486144b337f40bb9cdee178818d237ceb5e06f3782b8",
+   "bytes": 8440,
+   "sha256": "853af1e7c095e2dce2610d09c9a05d5eaa50c0a6d6fdc1054d9d60d32b7d90be",
    "description": "完整性核验报告（行数、主键、哈希、跨表一致性）"
   },
   {
    "path": "tools/restore_fulltext.py",
-   "bytes": 5574,
-   "sha256": "3bdb5cff139a0ad9ef0354c5d008c5469ab1ba723f9e9940b0e45601ff44fd95",
+   "bytes": 4882,
+   "sha256": "8aa80da0565edd2a456a790703aecdf7768ecdaa0cce753160d3320272bde334",
    "description": "将 Release 分卷还原为 articles_full.parquet 并校验 SHA-256"
   },
   {
@@ -3515,16 +3515,6 @@
    "name": "raw_index.jsonl.gz",
    "bytes": 95524976,
    "sha256": "7de0b61de0612d7001d4b0753b97d143ab3e6108593fc409c01e2edc5e9af29f"
-  },
-  {
-   "name": "media_crawl_research_2026-11-22.dump",
-   "bytes": 3102724893,
-   "sha256": "1655a2ee08f89e28c32ffd1ac8d4a4e998cafdeab792859298e55df0c6dc6982"
-  },
-  {
-   "name": "media_crawl_2026-11-22.dump",
-   "bytes": 3524423864,
-   "sha256": "63f73e16469e04b7e0340b746a2f1cc260f3696b747a802f37d10139b8c9bddf"
   }
  ]
 }

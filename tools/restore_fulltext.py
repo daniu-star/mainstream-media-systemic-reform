@@ -3,9 +3,10 @@
 """Restore a full-text asset from GitHub Release split parts and verify it.
 
 The full corpus (articles_full.parquet, 2.4 GiB) is published as byte-split
-parts (<name>.part0000, .part0001, ...) in Release `v1.0-fulltext` so that
-each asset stays well under GitHub's 2 GiB per-asset limit and the git
-repository itself stays under 1 GB.
+parts (<name>.part0000 ... .part0010, 250 MB each) in Release `v1.0-fulltext`
+so that each asset stays well under GitHub's 2 GiB per-asset limit, each
+upload fits the connection window, and the git repository itself stays under
+1 GB.
 
 Usage
 -----
@@ -20,10 +21,7 @@ Usage
     # verify an existing file only
     python tools/restore_fulltext.py --verify-only articles_full.parquet
 
-Other Release assets can be restored with --asset, e.g.
-    --asset raw_index.jsonl.gz
-    --asset media_crawl_2026-11-22.dump
-    --asset media_crawl_research_2026-11-22.dump
+The slim index can be restored with --asset raw_index.jsonl.gz.
 
 The script uses only the Python standard library (row count is checked with
 pyarrow when available; otherwise the file size + SHA-256 check still applies).
@@ -41,25 +39,13 @@ ASSETS = {
         "bytes": 2543965417,
         "sha256": "5e60c3a04ef03b9ed4956262556203bb7d67b8b26e880d0b518ecd2489d5ddea",
         "rows": 2220249,
-        "parts": ["articles_full.parquet.part0000", "articles_full.parquet.part0001", "articles_full.parquet.part0002"],
+        "parts": [f"articles_full.parquet.part{i:04d}" for i in range(11)],
     },
     "raw_index.jsonl.gz": {
         "bytes": 95524976,
         "sha256": "7de0b61de0612d7001d4b0753b97d143ab3e6108593fc409c01e2edc5e9af29f",
         "rows": None,
         "parts": ["raw_index.jsonl.gz"],
-    },
-    "media_crawl_research_2026-11-22.dump": {
-        "bytes": 3102724893,
-        "sha256": "1655a2ee08f89e28c32ffd1ac8d4a4e998cafdeab792859298e55df0c6dc6982",
-        "rows": None,
-        "parts": ["media_crawl_research_2026-11-22.dump.part0000", "media_crawl_research_2026-11-22.dump.part0001"],
-    },
-    "media_crawl_2026-11-22.dump": {
-        "bytes": 3524423864,
-        "sha256": "63f73e16469e04b7e0340b746a2f1cc260f3696b747a802f37d10139b8c9bddf",
-        "rows": None,
-        "parts": ["media_crawl_2026-11-22.dump.part0000", "media_crawl_2026-11-22.dump.part0001"],
     },
 }
 
